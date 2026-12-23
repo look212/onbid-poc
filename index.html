@@ -142,6 +142,16 @@ dialog::backdrop{background:rgba(12,20,14,.55);backdrop-filter:blur(2px)}
 .calc .row{display:grid;grid-template-columns:1fr 150px;gap:10px;align-items:center;margin-bottom:9px;font-size:14px}
 .calc input{padding:9px 11px;border:1px solid var(--line);border-radius:9px;width:100%;font:inherit}
 .total{font-size:17px;font-weight:800;margin-top:12px;color:var(--green)}
+.calc .hint{font-size:12.5px;color:var(--muted);line-height:1.6;margin:-4px 0 12px}
+.stages{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:14px}
+.stage{border:1px solid var(--line);border-radius:14px;padding:13px 14px;background:#f7f8f3}
+.stage.base{border-color:#a7c796;background:#eef6e6}
+.stage small{display:block;font-size:12px;font-weight:800;color:var(--muted);letter-spacing:.04em}
+.stage b{display:block;font-size:18px;margin:4px 0 6px;letter-spacing:-.01em}
+.stage span{display:block;font-size:12px;color:var(--muted);line-height:1.55}
+.verdict{margin-top:12px;font-size:14px;font-weight:700;line-height:1.65;border-radius:12px;padding:12px 14px;background:var(--amberbg);color:var(--amber)}
+.verdict.ok{background:#e7f5d8;color:var(--green)}
+@media(max-width:600px){.stages{grid-template-columns:1fr}}
 .checks label{display:flex;gap:10px;align-items:flex-start;font-size:14px;margin-bottom:10px;line-height:1.5;cursor:pointer}
 .checks input{width:18px;height:18px;flex:none;margin-top:2px;accent-color:var(--green2)}
 @media(max-width:600px){
@@ -379,6 +389,23 @@ function openDetail(c){
     <div class="row"><span>기타 예비비 (원)</span><input type="number" id="cExtra" value="0"></div>
     <div class="total" id="cTotal"></div>
   </div>
+  <div class="calc" id="bidCalc">
+    <h4>적정입찰가 계산 (가정값 기준 상한)</h4>
+    <p class="hint">예상 매도가는 시세 근거 미연동 상태라 감정가를 가정값으로 채웠습니다. 실제 시세를 확인해 바꾸세요. 아래 상한은 입력한 가정에서 목표 수익률을 지키는 한계 가격일 뿐, 낙찰이나 수익을 보장하지 않습니다.</p>
+    <div class="row"><span>예상 매도가 (만원)</span><input type="number" id="bSale"></div>
+    <div class="row"><span>목표 수익률 (%)</span><input type="number" id="bProfit" step="1"></div>
+    <div class="row"><span>취득세율 (%)</span><input type="number" id="bTax" step="0.1"></div>
+    <div class="row"><span>법무비 (만원)</span><input type="number" id="bLegal"></div>
+    <div class="row"><span>명도·소송비 (만원)</span><input type="number" id="bEvict"></div>
+    <div class="row"><span>수리비 (만원)</span><input type="number" id="bRepair"></div>
+    <div class="row"><span>보유기간 (개월)</span><input type="number" id="bMonths"></div>
+    <div class="row"><span>연 이자율 (%)</span><input type="number" id="bRate" step="0.1"></div>
+    <div class="row"><span>양도세 예상액 (만원)</span><input type="number" id="bGainTax"></div>
+    ${c.share==="Y"?'<div class="row"><span>부당이득금 수입 (만원)</span><input type="number" id="bRent"></div><p class="hint">부당이득금은 예상 매도가 × 연 2.5% × 보유연수로 자동 계산되며, 직접 수정할 수 있습니다.</p>':""}
+    <div class="stages" id="bStages"></div>
+    <div class="verdict" id="bVerdict"></div>
+    <p class="hint" style="margin-top:10px">보유이자는 상한 금액 전액을 빌린 것으로 보고 근사 계산했습니다. 실제 대출 비율과 이자 조건에 따라 달라집니다.</p>
+  </div>
   <div class="checks">
     <h4>입찰 전 확인 체크리스트</h4>
     ${CHECKS.map((t,i)=>`<label><input type="checkbox" data-i="${i}" ${saved.includes(i)?"checked":""}> ${t}</label>`).join("")}
@@ -387,6 +414,56 @@ function openDetail(c){
     const total=bid*(1+(+$("cTax").value||0)/100)+(+$("cRepair").value||0)+(+$("cExtra").value||0);
     $("cTotal").textContent="예상 총비용 "+won(Math.round(total))};
   ["cBid","cTax","cRepair","cExtra"].forEach(id=>$(id).oninput=calc);calc();
+  // 적정입찰가 계산기 (가정값 기준 상한)
+  const BID_IDS=["bSale","bProfit","bTax","bLegal","bEvict","bRepair","bMonths","bRate","bGainTax",...(c.share==="Y"?["bRent"]:[])];
+  const bidDefaults={bSale:Math.round((c.appraisal||0)/10000),bProfit:20,
+    bTax:isLand(c)?4.6:1.1,bLegal:50,bEvict:c.share==="Y"?170:20,
+    bRepair:0,bMonths:12,bRate:5,bGainTax:0,bRent:null};
+  let bidSaved={};
+  try{bidSaved=JSON.parse(localStorage.getItem("bidcalc:"+c.id)||"{}")}catch(e){}
+  for(const id of BID_IDS)$(id).value=bidSaved[id]??bidDefaults[id]??"";
+  let rentManual=bidSaved.bRent!=null;
+  const autoRent=()=>{if(c.share==="Y"&&!rentManual)
+    $("bRent").value=Math.round((+$("bSale").value||0)*0.025*((+$("bMonths").value||0)/12))};
+  const capFor=(saleMan,profitPct)=>{
+    const v=id=>+$(id).value||0;
+    const fixed=(v("bLegal")+v("bEvict")+v("bRepair")+v("bGainTax")-(c.share==="Y"?v("bRent"):0))*10000;
+    const interestRate=v("bRate")/100*(v("bMonths")/12);
+    return (saleMan*10000/(1+profitPct/100)-fixed)/(1+v("bTax")/100+interestRate);
+  };
+  const bidCalc=()=>{
+    autoRent();
+    const sale=+$("bSale").value||0, profit=+$("bProfit").value||0;
+    const stages=[
+      ["보수",capFor(sale*0.9,profit+5),"매도가 90% · 수익률 +5%p"],
+      ["기준",capFor(sale,profit),"입력 가정 그대로"],
+      ["공격",capFor(sale*1.05,Math.max(profit-5,0)),"매도가 105% · 수익률 −5%p, 마진 얇음"],
+    ];
+    $("bStages").innerHTML=stages.map(([label,cap,note])=>`
+      <div class="stage${label==="기준"?" base":""}"><small>${label} 상한</small>
+      <b>${cap>0?won(Math.round(cap)):"상한 없음"}</b>
+      <span>${note}</span>
+      <span>감정가의 ${c.appraisal&&cap>0?Math.round(cap/c.appraisal*100)+"%":"—"} · 최저입찰가의 ${c.minBid&&cap>0?Math.round(cap/c.minBid*100)+"%":"—"}</span></div>`).join("");
+    const base=stages[1][1], verdict=$("bVerdict");
+    if(base<=0){
+      verdict.className="verdict";
+      verdict.textContent="기준 상한이 0원 이하입니다. 입력한 가정에서는 목표 수익률을 지킬 수 있는 입찰가가 없습니다.";
+    }else if(c.minBid&&base<c.minBid){
+      const rounds=Math.ceil(Math.log(base/c.minBid)/Math.log(0.9));
+      verdict.className="verdict";
+      verdict.textContent=`지금 회차는 상한 초과입니다. 기준 상한 ${won(Math.round(base))}이 최저입찰가 ${won(c.minBid)}보다 낮아, 회당 10% 하락을 가정하면 약 ${rounds}회 유찰 뒤에 진입 범위에 들어옵니다. 유찰 대기를 검토하세요.`;
+    }else{
+      verdict.className="verdict ok";
+      verdict.textContent=`기준 상한 ${won(Math.round(base))}이 최저입찰가 ${won(c.minBid)}보다 ${won(Math.round(base-(c.minBid||0)))} 높습니다. 가정값 기준으로는 최저가 대비 여유가 있는 구간입니다.`;
+    }
+    const store={};for(const id of BID_IDS)store[id]=$(id).value;
+    localStorage.setItem("bidcalc:"+c.id,JSON.stringify(store));
+  };
+  for(const id of BID_IDS)$(id).addEventListener("input",()=>{
+    if(id==="bRent")rentManual=true;
+    bidCalc();
+  });
+  bidCalc();
   $("sheet").querySelectorAll(".checks input").forEach(cb=>cb.onchange=()=>{
     const cur=[...$("sheet").querySelectorAll(".checks input:checked")].map(x=>+x.dataset.i);
     localStorage.setItem("checks:"+c.id,JSON.stringify(cur));
