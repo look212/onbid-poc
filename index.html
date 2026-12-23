@@ -145,6 +145,8 @@ dialog::backdrop{background:rgba(12,20,14,.55);backdrop-filter:blur(2px)}
 .market td:last-child,.market th:last-child{text-align:right}
 .btn.small{padding:8px 13px;font-size:13px;margin-top:10px;border:none;cursor:pointer;font:inherit;font-weight:750}
 .btn{display:inline-block;background:var(--green);color:#fff;text-decoration:none;padding:12px 18px;border-radius:12px;font-weight:750;font-size:14.5px;margin-top:16px}
+.btn.ghost{background:#fff;color:var(--green);border:1.5px solid var(--green);cursor:pointer;font:inherit;margin-left:8px}
+.btn.ghost:active{background:#f0fdf4}
 .btn:hover{background:var(--green2)}
 .calc,.checks{margin-top:20px;border-top:1px solid var(--line);padding-top:16px}
 .calc h4,.checks h4{margin:0 0 12px;font-size:15px}
@@ -403,7 +405,7 @@ function openDetail(c){
   </div>
   ${c.share==="Y"?'<p class="notice share">지분 물건입니다. 전체가 아니라 일부 지분만 취득하게 되므로, 다른 공유자가 누구인지, 분할 청구나 협의가 가능한지, 실제로 사용할 수 있는 범위가 어디까지인지 원문과 등기부로 확인이 필요합니다.</p>':""}
   ${marketHtml(c)}
-  <a class="btn" href="${esc(c.detailUrl)}" target="_blank" rel="noopener">온비드 원문 열기</a>
+  <a class="btn" href="${esc(c.detailUrl)}" target="_blank" rel="noopener">온비드 원문 열기</a><button class="btn ghost" id="shareBtn" type="button">이 물건 공유하기</button>
   <div class="calc">
     <h4>총비용 계산기</h4>
     <div class="row"><span>입찰가 (원)</span><input type="number" id="cBid" value="${c.minBid||0}"></div>
@@ -498,8 +500,24 @@ function openDetail(c){
     const cur=[...$("sheet").querySelectorAll(".checks input:checked")].map(x=>+x.dataset.i);
     localStorage.setItem("checks:"+c.id,JSON.stringify(cur));
   });
+  const shareUrl=location.origin+location.pathname+"?id="+encodeURIComponent(c.id);
+  history.replaceState(null,"",shareUrl);
+  $("shareBtn").onclick=async()=>{
+    const text=`${c.name.trim()} · 최저입찰가 ${won(c.minBid)} · 마감 ${fmtDate(c.bidEnd)}`;
+    if(navigator.share){
+      try{await navigator.share({title:"온비드 공매 후보",text,url:shareUrl});}catch(e){}
+    }else{
+      try{await navigator.clipboard.writeText(shareUrl);
+        $("shareBtn").textContent="링크 복사됨";
+        setTimeout(()=>$("shareBtn").textContent="이 물건 공유하기",1800);
+      }catch(e){prompt("아래 링크를 복사하세요",shareUrl);}
+    }
+  };
   $("detail").showModal();
 }
+$("detail").addEventListener("close",()=>{
+  history.replaceState(null,"",location.origin+location.pathname);
+});
 async function init(){
   try{
     DATA=await (await fetch("data.json",{cache:"no-store"})).json();
@@ -531,6 +549,12 @@ async function init(){
   for(const id of["fRegion","fUse","fPrice","fRatio","fDays","fShareOnly","fSort"])
     $(id).addEventListener("input",render);
   render();
+  const sharedId=new URLSearchParams(location.search).get("id");
+  if(sharedId){
+    const target=DATA.candidates.find(c=>c.id===sharedId)
+      ||(DATA.excludedExamples||[]).find(c=>c.id===sharedId);
+    if(target)openDetail(target);
+  }
 }
 init();
 </script>
