@@ -384,6 +384,43 @@ function marketHtml(c){
     ${rows?`<table><thead><tr><th>거래일</th><th>동</th><th>면적</th><th>거래금액</th></tr></thead><tbody>${rows}</tbody></table>`:""}
   </div>`;
 }
+function bidSummaryHtml(c){
+  let sale=c.market?c.market.estPrice:(c.appraisal||0);
+  let saleLabel=c.market?"실거래 기준 예상가":"감정가(시세 근거 없음)";
+  if(c.market&&c.appraisal&&sale>c.appraisal*2){
+    saleLabel=`감정가(실거래 예상가가 감정가의 ${(c.market.estPrice/c.appraisal).toFixed(1)}배라 과대평가 가능, 보수적으로 감정가 사용)`;
+    sale=c.appraisal;
+  }
+  const tax=isLand(c)?4.6:1.1, evict=c.share==="Y"?170:20;
+  const cap=(saleMul,profit)=>{
+    const rent=c.share==="Y"?sale*saleMul*0.025:0;
+    const fixed=(50+evict)*10000-rent;
+    return (sale*saleMul/(1+profit/100)-fixed)/(1+tax/100+0.05);
+  };
+  const cons=cap(0.9,25), base=cap(1,20), agg=cap(1.05,15);
+  const min=c.minBid||0;
+  const pct=v=>min?Math.round(v/min*100)+"%":"—";
+  let head,cls;
+  if(base<min){
+    const rounds=Math.max(1,Math.ceil(Math.log(base/min)/Math.log(0.9)));
+    head=`지금 회차 최저가(${won(min)})가 기준 상한보다 높아요. 약 ${rounds}회 유찰 뒤 진입 범위에 들어옵니다.`;
+    cls="verdict";
+  }else{
+    head=`최저가 ${won(min)}부터 기준 상한 ${won(Math.round(base))} 사이가 계산상 진입 구간이에요.`;
+    cls="verdict ok";
+  }
+  return `<div class="calc" style="margin-top:16px">
+    <h4>얼마까지 입찰할까</h4>
+    <p class="hint">${saleLabel} ${won(sale)} · 목표 수익률 20% · 보유 12개월 · 취득세 ${tax}% · 법무 50만원 · ${c.share==="Y"?"소송 170만원":"명도 20만원"} 기준 자동 계산. 아래 계산기에서 가정을 바꿀 수 있어요.</p>
+    <div class="stages">
+      <div class="stage"><small>보수 상한</small><b>${won(Math.round(cons))}</b><small>최저가의 ${pct(cons)}</small></div>
+      <div class="stage base"><small>기준 상한</small><b>${won(Math.round(base))}</b><small>최저가의 ${pct(base)}</small></div>
+      <div class="stage"><small>공격 상한</small><b>${won(Math.round(agg))}</b><small>최저가의 ${pct(agg)}</small></div>
+    </div>
+    <div class="${cls}">${head}</div>
+    <p class="hint">가정값 기준 계산이며 수익을 보장하지 않습니다. 권리관계와 현장 확인 후 판단하세요.</p>
+  </div>`;
+}
 function openDetail(c){
   const d=dday(c.bidEnd);
   const saved=JSON.parse(localStorage.getItem("checks:"+c.id)||"[]");
@@ -404,6 +441,7 @@ function openDetail(c){
     ${risks(c).map(r=>`<span class="badge">${esc(r)}</span>`).join("")}
   </div>
   ${c.share==="Y"?'<p class="notice share">지분 물건입니다. 전체가 아니라 일부 지분만 취득하게 되므로, 다른 공유자가 누구인지, 분할 청구나 협의가 가능한지, 실제로 사용할 수 있는 범위가 어디까지인지 원문과 등기부로 확인이 필요합니다.</p>':""}
+  ${bidSummaryHtml(c)}
   ${marketHtml(c)}
   <a class="btn" href="${esc(c.detailUrl)}" target="_blank" rel="noopener">온비드 원문 열기</a><button class="btn ghost" id="shareBtn" type="button">이 물건 공유하기</button>
   <div class="calc">
