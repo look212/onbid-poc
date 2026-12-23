@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>온비드 공매 후보 — 토지·지분 위주</title>
-<meta name="description" content="수도권 토지와 지분 물건을 중심으로, 조건에 맞는 온비드 공매 후보와 제외 이유, 확인 필요 항목을 빠르게 보는 POC">
+<meta name="description" content="전국 토지와 지분 물건을 중심으로, 조건에 맞는 온비드 공매 후보와 제외 이유, 확인 필요 항목을 빠르게 보는 POC">
 <style>
 :root{
   --bg:#f4f5f1;--card:#fff;--ink:#191c17;--muted:#6f7468;--line:#e3e6dc;
@@ -58,7 +58,7 @@ header .lead{margin:0;max-width:620px;color:#cfe3c8;font-size:16px;line-height:1
 .sortwrap{margin-left:auto;display:flex;align-items:center;gap:8px;font-size:13.5px;color:var(--muted)}
 select{appearance:none;-webkit-appearance:none;
   background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='%2364748b' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
-  background-repeat:no-repeat;background-position:right 14px center;background-size:14px}
+  background-repeat:no-repeat;background-position:right 18px center;background-size:14px}
 .sortwrap select{font:inherit;font-weight:600;color:var(--ink);border:1px solid var(--line);
   background-color:var(--card);border-radius:999px;padding:8px 38px 8px 16px;cursor:pointer}
 
@@ -165,9 +165,9 @@ dialog::backdrop{background:rgba(12,20,14,.55);backdrop-filter:blur(2px)}
 <body>
 <header>
   <div class="wrap hero">
-    <span class="eyebrow">온비드 공매 · 수도권</span>
+    <span class="eyebrow">온비드 공매 · 전국</span>
     <h1>토지부터 보는<br>오늘의 <em>공매 후보</em></h1>
-    <p class="lead">수도권 토지와 지분 물건을 중심으로, 조건에 맞는 후보와 제외 이유, 입찰 전에 확인해야 할 항목을 한 화면에서 봅니다.</p>
+    <p class="lead">전국 토지와 지분 물건을 중심으로, 조건에 맞는 후보와 제외 이유, 입찰 전에 확인해야 할 항목을 한 화면에서 봅니다.</p>
     <div class="stats" id="stats"></div>
     <div class="meta" id="meta">데이터 불러오는 중…</div>
   </div>
@@ -198,7 +198,7 @@ dialog::backdrop{background:rgba(12,20,14,.55);backdrop-filter:blur(2px)}
     <h2>내 조건</h2>
     <div class="filters">
       <label>지역
-        <select id="fRegion"><option value="">수도권 전체</option></select>
+        <select id="fRegion"><option value="">전국 전체</option></select>
       </label>
       <label>용도
         <select id="fUse"><option value="">전체 용도</option></select>
