@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>온비드 공매 후보 — 경매·공매 POC</title>
+<meta name="description" content="초보자가 조건에 맞는 온비드 공매 후보와 제외 이유, 위험 신호를 빠르게 확인하는 POC">
+<style>
+:root{--bg:#f6f7f9;--card:#fff;--text:#16181d;--muted:#6b7280;--line:#e5e7eb;--accent:#1d4ed8;--warn:#b45309;--warnbg:#fef3c7;--ok:#047857;--okbg:#d1fae5;--radius:14px}
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Malgun Gothic",sans-serif;background:var(--bg);color:var(--text)}
+header{background:#111827;color:#fff;padding:28px 20px 22px}
+.wrap{max-width:1100px;margin:0 auto;padding:0 16px}
+header h1{margin:0 0 6px;font-size:26px}
+header p{margin:0;color:#cbd5e1;font-size:14px;line-height:1.5}
+.meta{margin-top:12px;font-size:13px;color:#93c5fd}
+main{padding:20px 0 60px}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:16px;margin-bottom:16px}
+.panel h2{margin:0 0 12px;font-size:16px}
+.filters{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+label{font-size:13px;color:var(--muted);display:block}
+select,input[type=number]{width:100%;margin-top:6px;padding:9px 10px;border:1px solid var(--line);border-radius:9px;font-size:14px;background:#fff;color:var(--text)}
+.check{display:flex;align-items:center;gap:8px;margin-top:26px;font-size:14px;color:var(--text)}
+.check input{width:18px;height:18px}
+.summary{font-size:14px;color:var(--muted);margin:4px 2px 14px}
+.summary b{color:var(--text)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;cursor:pointer;text-align:left;padding:0;font:inherit;color:inherit;width:100%}
+.card:hover{border-color:#c7d2fe;box-shadow:0 4px 18px rgba(17,24,39,.08)}
+.thumb{width:100%;height:170px;object-fit:cover;background:#e5e7eb;display:block}
+.body{padding:14px 16px 16px}
+.name{font-weight:700;font-size:15px;line-height:1.45;min-height:44px}
+.sub{font-size:13px;color:var(--muted);margin-top:4px}
+.prices{display:flex;gap:16px;margin-top:12px;flex-wrap:wrap}
+.price small{display:block;color:var(--muted);font-size:12px}
+.price b{font-size:17px}
+.ratio{color:var(--accent)}
+.badges{display:flex;gap:6px;flex-wrap:wrap;margin-top:12px}
+.badge{font-size:12px;padding:3px 8px;border-radius:999px;background:#eef2ff;color:#3730a3}
+.badge.warn{background:var(--warnbg);color:var(--warn)}
+.badge.ok{background:var(--okbg);color:var(--ok)}
+.why{font-size:13px;color:#374151;margin-top:10px;line-height:1.55}
+details{margin-top:22px}
+summary{cursor:pointer;font-weight:700;padding:10px 2px}
+.excluded .card{opacity:.75}
+.reason{font-size:13px;color:var(--warn);font-weight:600;margin-top:8px}
+dialog{border:none;border-radius:16px;padding:0;max-width:640px;width:calc(100% - 32px);max-height:90vh}
+dialog::backdrop{background:rgba(17,24,39,.55)}
+.sheet{padding:20px;overflow:auto;max-height:90vh}
+.sheet h3{margin:0 32px 6px 0;font-size:18px;line-height:1.45}
+.close{position:sticky;float:right;border:none;background:#f3f4f6;border-radius:999px;width:32px;height:32px;font-size:16px;cursor:pointer}
+.kv{display:grid;grid-template-columns:130px 1fr;gap:8px 12px;font-size:14px;margin:16px 0}
+.kv dt{color:var(--muted)} .kv dd{margin:0}
+.notice{background:#fffbeb;border:1px solid #fde68a;border-radius:10px;padding:12px;font-size:13px;line-height:1.6}
+.btn{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;padding:11px 16px;border-radius:10px;font-weight:700;font-size:14px;margin-top:14px}
+.calc{margin-top:18px;border-top:1px solid var(--line);padding-top:14px}
+.calc h4,.checks h4{margin:0 0 10px;font-size:15px}
+.calc .row{display:grid;grid-template-columns:1fr 140px;gap:10px;align-items:center;margin-bottom:8px;font-size:14px}
+.calc input{padding:8px;border:1px solid var(--line);border-radius:8px;width:100%}
+.total{font-size:16px;font-weight:800;margin-top:10px}
+.checks{margin-top:18px;border-top:1px solid var(--line);padding-top:14px}
+.checks label{display:flex;gap:9px;align-items:flex-start;color:var(--text);font-size:14px;margin-bottom:9px;line-height:1.45}
+.checks input{width:18px;height:18px;flex:none;margin-top:1px}
+footer{font-size:12px;color:var(--muted);line-height:1.7;padding:0 16px 40px;max-width:1100px;margin:0 auto}
+.terms{font-size:13px;line-height:1.8;color:#374151}
+.terms b{color:var(--text)}
+@media(max-width:560px){.grid{grid-template-columns:1fr}header h1{font-size:22px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <h1>오늘의 온비드 공매 후보</h1>
+    <p>수도권 주거용 공매 물건을 조건으로 거르고, 왜 후보인지와 무엇을 확인해야 하는지를 같이 보여줍니다.</p>
+    <div class="meta" id="meta">데이터 불러오는 중…</div>
+  </div>
+</header>
+<main class="wrap">
+  <section class="panel" aria-label="조건 설정">
+    <h2>내 조건</h2>
+    <div class="filters">
+      <label>지역
+        <select id="fRegion"><option value="">수도권 전체</option></select>
+      </label>
+      <label>용도
+        <select id="fUse"><option value="">주거용 전체</option></select>
+      </label>
+      <label>최저입찰가 상한 (만원)
+        <input type="number" id="fPrice" value="70000" min="0" step="1000">
+      </label>
+      <label>감정가 대비 비율 상한 (%)
+        <input type="number" id="fRatio" value="80" min="0" max="200" step="5">
+      </label>
+      <label>마감까지 최소 일수
+        <input type="number" id="fDays" value="0" min="0" step="1">
+      </label>
+      <label class="check"><input type="checkbox" id="fNoShare" checked> 지분 물건 제외</label>
+    </div>
+  </section>
+  <p class="summary" id="summary"></p>
+  <section class="grid" id="cards" aria-label="후보 목록"></section>
+  <details>
+    <summary id="excludedTitle">제외된 물건과 이유</summary>
+    <section class="grid excluded" id="excluded"></section>
+  </details>
+  <section class="panel" style="margin-top:22px">
+    <h2>용어 도움말</h2>
+    <div class="terms">
+      <b>유찰</b> — 입찰자가 없어 팔리지 않은 횟수입니다. 많을수록 최저입찰가가 내려가지만, 안 팔리는 이유가 있을 수 있어 확인이 필요합니다.<br>
+      <b>감정가</b> — 감정평가사가 매긴 가격입니다. 시세가 아니며, 평가 시점에 따라 현재 시세와 다를 수 있습니다.<br>
+      <b>최저입찰가</b> — 이 금액 이상으로 써내야 유효한 입찰이 됩니다. 낙찰가는 경쟁에 따라 더 높아질 수 있습니다.<br>
+      <b>대항력</b> — 임차인이 낙찰자에게도 임대차 권리를 주장할 수 있는 힘입니다. 있으면 보증금 인수 여부를 반드시 확인해야 합니다.<br>
+      <b>말소기준권리</b> — 낙찰로 사라지는 권리와 남는 권리를 가르는 기준이 되는 권리입니다.
+    </div>
+  </section>
+</main>
+<footer>
+  이 화면은 조건에 맞는 후보를 정리한 POC이며, 특정 물건의 매수를 권유하지 않습니다.
+  감정가는 시세가 아니고, 시세 근거(실거래가)는 아직 연동 전입니다.
+  입찰 전에는 온비드 원문 공고와 등기부, 임차인 현황을 직접 확인하고 필요하면 전문가 검토를 받으세요.
+  데이터 출처: 한국자산관리공사 온비드 부동산 물건목록 OpenAPI (공공데이터포털).
+</footer>
+<dialog id="detail"><div class="sheet" id="sheet"></div></dialog>
+<script>
+const $=id=>document.getElementById(id);
+const won=n=>n==null?"—":(n>=100000000?(n/100000000).toFixed(n%100000000?2:0)+"억":Math.round(n/10000).toLocaleString()+"만")+"원";
+const fmtDate=s=>s&&s.length>=8?`${s.slice(0,4)}-${s.slice(4,6)}-${s.slice(6,8)}`:"일정 미정";
+const dday=s=>{if(!s||s.startsWith("2999"))return null;const end=new Date(+s.slice(0,4),+s.slice(4,6)-1,+s.slice(6,8));const now=new Date();now.setHours(0,0,0,0);return Math.round((end-now)/86400000)};
+let DATA={candidates:[],excludedExamples:[]};
+const CHECKS=["온비드 원문 공고에서 입찰 일정과 보증금 확인","등기부등본에서 소유권과 근저당 등 권리 확인","임차인 현황과 보증금 인수 여부 확인","현장 방문으로 상태와 주변 시세 확인","취득세, 수리비, 명도 비용까지 총비용 계산","입찰가 상한을 정하고 그 이상은 쓰지 않기로 결정"];
+function risks(c){const r=[];if(c.failed>=5)r.push("유찰 "+c.failed+"회 — 이유 확인 필요");if(c.ratio!=null&&c.ratio<=0.3)r.push("감정가 대비 매우 낮음 — 권리 확인 필요");if(c.name.includes("지하"))r.push("지하층");if(c.share==="Y")r.push("지분 물건");if(c.propertyType==="압류재산")r.push("압류재산 — 임차인·조세채권 원문 확인 필요");const d=dday(c.bidEnd);if(d!=null&&d<=7)r.push("마감 임박");return r}
+function why(c){const w=[];if(c.ratio!=null)w.push("최저입찰가가 감정가의 "+Math.round(c.ratio*100)+"%");if(c.failed>0)w.push("유찰 "+c.failed+"회로 가격이 내려온 상태");else w.push("첫 입찰 예정");const d=dday(c.bidEnd);if(d!=null)w.push("마감까지 "+d+"일");return w.join(" · ")}
+function card(c,reason){
+  const d=dday(c.bidEnd);
+  const el=document.createElement("button");el.className="card";el.type="button";
+  el.innerHTML=`${c.thumb?`<img class="thumb" src="${c.thumb}" alt="" loading="lazy" onerror="this.remove()">`:""}
+  <div class="body">
+    <div class="name">${c.name}</div>
+    <div class="sub">${c.use} · 건물 ${c.area??"—"}㎡ · ${c.propertyType} · ${c.org}</div>
+    <div class="prices">
+      <div class="price"><small>감정가</small><b>${won(c.appraisal)}</b></div>
+      <div class="price"><small>최저입찰가</small><b>${won(c.minBid)}</b></div>
+      <div class="price"><small>감정가 대비</small><b class="ratio">${c.ratio!=null?Math.round(c.ratio*100)+"%":"—"}</b></div>
+    </div>
+    <div class="sub" style="margin-top:10px">입찰 마감 ${fmtDate(c.bidEnd)}${d!=null?` · D-${d}`:""} · 유찰 ${c.failed}회 · ${c.status}</div>
+    ${reason?`<div class="reason">제외 이유: ${reason}</div>`:`<div class="why">${why(c)}</div>`}
+    <div class="badges">${risks(c).map(r=>`<span class="badge warn">${r}</span>`).join("")}</div>
+  </div>`;
+  el.onclick=()=>openDetail(c);
+  return el;
+}
+function exclusionReason(c,f){
+  if(c.useMid!=="주거용건물")return c.useMid==="토지"?"토지 물건":"주거용이 아님 ("+c.useMid+")";
+  if(f.noShare&&c.share==="Y")return "지분 물건";
+  if(f.region&&c.region!==f.region)return "지역 조건 밖";
+  if(f.use&&c.use!==f.use)return "용도 조건 밖";
+  if(c.minBid>f.price)return "예산 상한 초과";
+  if(c.ratio!=null&&c.ratio>f.ratio)return "감정가 대비 비율 상한 초과";
+  const d=dday(c.bidEnd);if(d!=null&&d<f.days)return "마감까지 남은 기간 부족";
+  return null;
+}
+function render(){
+  const f={region:$("fRegion").value,use:$("fUse").value,price:(+$("fPrice").value||0)*10000,ratio:(+$("fRatio").value||0)/100,days:+$("fDays").value||0,noShare:$("fNoShare").checked};
+  const all=[...DATA.candidates,...DATA.excludedExamples];
+  const ok=[],no=[];
+  for(const c of all){const r=exclusionReason(c,f);(r?no:ok).push([c,r])}
+  ok.sort((a,b)=>String(a[0].bidEnd).localeCompare(String(b[0].bidEnd)));
+  $("summary").innerHTML=`조건에 맞는 후보 <b>${ok.length}건</b> · 제외 <b>${no.length}건</b>`;
+  $("cards").replaceChildren(...ok.map(([c])=>card(c)));
+  if(!ok.length)$("cards").innerHTML='<p class="summary">조건에 맞는 후보가 없습니다. 상한을 넓혀보세요.</p>';
+  $("excludedTitle").textContent=`제외된 물건과 이유 (${no.length}건)`;
+  $("excluded").replaceChildren(...no.map(([c,r])=>card(c,r)));
+}
+function openDetail(c){
+  const d=dday(c.bidEnd);
+  const saved=JSON.parse(localStorage.getItem("checks:"+c.id)||"[]");
+  $("sheet").innerHTML=`
+  <button class="close" onclick="document.getElementById('detail').close()" aria-label="닫기">✕</button>
+  <h3>${c.name}</h3>
+  <div class="sub">${c.use} · ${c.propertyType} · 공고기관 ${c.org}</div>
+  <dl class="kv">
+    <dt>감정가</dt><dd>${won(c.appraisal)}</dd>
+    <dt>최저입찰가</dt><dd>${won(c.minBid)} (감정가의 ${c.ratio!=null?Math.round(c.ratio*100)+"%":"—"})</dd>
+    <dt>유찰 횟수</dt><dd>${c.failed}회</dd>
+    <dt>입찰 기간</dt><dd>${fmtDate(c.bidStart)} ~ ${fmtDate(c.bidEnd)}${d!=null?` (D-${d})`:""}</dd>
+    <dt>면적</dt><dd>건물 ${c.area??"—"}㎡${c.landArea?` · 토지 ${c.landArea}㎡`:""}</dd>
+    <dt>물건관리번호</dt><dd>${c.id}</dd>
+  </dl>
+  <div class="badges">${risks(c).map(r=>`<span class="badge warn">${r}</span>`).join("")}</div>
+  <p class="notice" style="margin-top:14px">시세 근거는 아직 연동 전입니다. 감정가는 시세가 아닙니다. 임차인, 권리관계, 체납 등은 이 화면에서 단정할 수 없으니 원문 확인이 필요합니다.</p>
+  <a class="btn" href="${c.detailUrl}" target="_blank" rel="noopener">온비드 원문 열기</a>
+  <div class="calc">
+    <h4>총비용 계산기</h4>
+    <div class="row"><span>입찰가 (원)</span><input type="number" id="cBid" value="${c.minBid||0}"></div>
+    <div class="row"><span>취득세율 (%)</span><input type="number" id="cTax" value="1.1" step="0.1"></div>
+    <div class="row"><span>수리비 (원)</span><input type="number" id="cRepair" value="0"></div>
+    <div class="row"><span>명도·기타 예비비 (원)</span><input type="number" id="cExtra" value="0"></div>
+    <div class="total" id="cTotal"></div>
+  </div>
+  <div class="checks">
+    <h4>입찰 전 확인 체크리스트</h4>
+    ${CHECKS.map((t,i)=>`<label><input type="checkbox" data-i="${i}" ${saved.includes(i)?"checked":""}> ${t}</label>`).join("")}
+  </div>`;
+  const calc=()=>{const bid=+$("cBid").value||0;const total=bid*(1+(+$("cTax").value||0)/100)+(+$("cRepair").value||0)+(+$("cExtra").value||0);$("cTotal").textContent="예상 총비용 "+won(Math.round(total))};
+  ["cBid","cTax","cRepair","cExtra"].forEach(id=>$(id).oninput=calc);calc();
+  $("sheet").querySelectorAll(".checks input").forEach(cb=>cb.onchange=()=>{
+    const cur=[...$("sheet").querySelectorAll(".checks input:checked")].map(x=>+x.dataset.i);
+    localStorage.setItem("checks:"+c.id,JSON.stringify(cur));
+  });
+  $("detail").showModal();
+}
+async function init(){
+  try{
+    DATA=await (await fetch("data.json",{cache:"no-store"})).json();
+  }catch(e){
+    $("meta").textContent="데이터를 불러오지 못했습니다.";
+    return;
+  }
+  $("meta").textContent=`온비드 실데이터 · ${DATA.fetchedAt} 수집 · 출처: ${DATA.source} · 실시간이 아닌 수집 시점 스냅샷입니다`;
+  const regions=[...new Set(DATA.candidates.map(c=>c.region))];
+  const uses=[...new Set(DATA.candidates.map(c=>c.use))];
+  for(const r of regions)$("fRegion").insertAdjacentHTML("beforeend",`<option>${r}</option>`);
+  for(const u of uses)$("fUse").insertAdjacentHTML("beforeend",`<option>${u}</option>`);
+  for(const id of["fRegion","fUse","fPrice","fRatio","fDays","fNoShare"])$(id).addEventListener("input",render);
+  render();
+}
+init();
+</script>
+</body>
+</html>
