@@ -3,78 +3,182 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>온비드 공매 후보 — 경매·공매 POC</title>
-<meta name="description" content="초보자가 조건에 맞는 온비드 공매 후보와 제외 이유, 위험 신호를 빠르게 확인하는 POC">
+<title>온비드 공매 후보 — 토지·지분 위주</title>
+<meta name="description" content="수도권 토지와 지분 물건을 중심으로, 조건에 맞는 온비드 공매 후보와 제외 이유, 확인 필요 항목을 빠르게 보는 POC">
 <style>
-:root{--bg:#f6f7f9;--card:#fff;--text:#16181d;--muted:#6b7280;--line:#e5e7eb;--accent:#1d4ed8;--warn:#b45309;--warnbg:#fef3c7;--ok:#047857;--okbg:#d1fae5;--radius:14px}
+:root{
+  --bg:#f4f5f1;--card:#fff;--ink:#191c17;--muted:#6f7468;--line:#e3e6dc;
+  --green:#166534;--green2:#15803d;--lime:#84cc16;--amber:#b45309;--amberbg:#fef3c7;
+  --violet:#6d28d9;--violetbg:#ede9fe;--red:#b91c1c;--radius:18px;
+  --shadow:0 1px 2px rgba(25,28,23,.05),0 8px 24px rgba(25,28,23,.06);
+}
 *{box-sizing:border-box}
-body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Malgun Gothic",sans-serif;background:var(--bg);color:var(--text)}
-header{background:#111827;color:#fff;padding:28px 20px 22px}
-.wrap{max-width:1100px;margin:0 auto;padding:0 16px}
-header h1{margin:0 0 6px;font-size:26px}
-header p{margin:0;color:#cbd5e1;font-size:14px;line-height:1.5}
-.meta{margin-top:12px;font-size:13px;color:#93c5fd}
-main{padding:20px 0 60px}
-.panel{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:16px;margin-bottom:16px}
-.panel h2{margin:0 0 12px;font-size:16px}
-.filters{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
-label{font-size:13px;color:var(--muted);display:block}
-select,input[type=number]{width:100%;margin-top:6px;padding:9px 10px;border:1px solid var(--line);border-radius:9px;font-size:14px;background:#fff;color:var(--text)}
-.check{display:flex;align-items:center;gap:8px;margin-top:26px;font-size:14px;color:var(--text)}
-.check input{width:18px;height:18px}
-.summary{font-size:14px;color:var(--muted);margin:4px 2px 14px}
-.summary b{color:var(--text)}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:14px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;cursor:pointer;text-align:left;padding:0;font:inherit;color:inherit;width:100%}
-.card:hover{border-color:#c7d2fe;box-shadow:0 4px 18px rgba(17,24,39,.08)}
-.thumb{width:100%;height:170px;object-fit:cover;background:#e5e7eb;display:block}
-.body{padding:14px 16px 16px}
-.name{font-weight:700;font-size:15px;line-height:1.45;min-height:44px}
-.sub{font-size:13px;color:var(--muted);margin-top:4px}
-.prices{display:flex;gap:16px;margin-top:12px;flex-wrap:wrap}
-.price small{display:block;color:var(--muted);font-size:12px}
-.price b{font-size:17px}
-.ratio{color:var(--accent)}
-.badges{display:flex;gap:6px;flex-wrap:wrap;margin-top:12px}
-.badge{font-size:12px;padding:3px 8px;border-radius:999px;background:#eef2ff;color:#3730a3}
-.badge.warn{background:var(--warnbg);color:var(--warn)}
-.badge.ok{background:var(--okbg);color:var(--ok)}
-.why{font-size:13px;color:#374151;margin-top:10px;line-height:1.55}
-details{margin-top:22px}
-summary{cursor:pointer;font-weight:700;padding:10px 2px}
-.excluded .card{opacity:.75}
-.reason{font-size:13px;color:var(--warn);font-weight:600;margin-top:8px}
-dialog{border:none;border-radius:16px;padding:0;max-width:640px;width:calc(100% - 32px);max-height:90vh}
-dialog::backdrop{background:rgba(17,24,39,.55)}
-.sheet{padding:20px;overflow:auto;max-height:90vh}
-.sheet h3{margin:0 32px 6px 0;font-size:18px;line-height:1.45}
-.close{position:sticky;float:right;border:none;background:#f3f4f6;border-radius:999px;width:32px;height:32px;font-size:16px;cursor:pointer}
-.kv{display:grid;grid-template-columns:130px 1fr;gap:8px 12px;font-size:14px;margin:16px 0}
-.kv dt{color:var(--muted)} .kv dd{margin:0}
-.notice{background:#fffbeb;border:1px solid #fde68a;border-radius:10px;padding:12px;font-size:13px;line-height:1.6}
-.btn{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;padding:11px 16px;border-radius:10px;font-weight:700;font-size:14px;margin-top:14px}
-.calc{margin-top:18px;border-top:1px solid var(--line);padding-top:14px}
-.calc h4,.checks h4{margin:0 0 10px;font-size:15px}
-.calc .row{display:grid;grid-template-columns:1fr 140px;gap:10px;align-items:center;margin-bottom:8px;font-size:14px}
-.calc input{padding:8px;border:1px solid var(--line);border-radius:8px;width:100%}
-.total{font-size:16px;font-weight:800;margin-top:10px}
-.checks{margin-top:18px;border-top:1px solid var(--line);padding-top:14px}
-.checks label{display:flex;gap:9px;align-items:flex-start;color:var(--text);font-size:14px;margin-bottom:9px;line-height:1.45}
-.checks input{width:18px;height:18px;flex:none;margin-top:1px}
-footer{font-size:12px;color:var(--muted);line-height:1.7;padding:0 16px 40px;max-width:1100px;margin:0 auto}
-.terms{font-size:13px;line-height:1.8;color:#374151}
-.terms b{color:var(--text)}
-@media(max-width:560px){.grid{grid-template-columns:1fr}header h1{font-size:22px}}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:"Pretendard",-apple-system,BlinkMacSystemFont,"Segoe UI","Malgun Gothic",sans-serif;
+  -webkit-font-smoothing:antialiased}
+.wrap{max-width:1160px;margin:0 auto;padding:0 18px}
+
+/* ---------- hero ---------- */
+header{position:relative;overflow:hidden;color:#f2f7ec;
+  background:radial-gradient(900px 420px at 85% -10%,rgba(132,204,22,.35),transparent 60%),
+             radial-gradient(700px 380px at -10% 110%,rgba(21,128,61,.5),transparent 55%),
+             linear-gradient(135deg,#0c1f12 0%,#12351d 55%,#1a4a28 100%)}
+.hero{padding:52px 0 40px}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;font-weight:700;letter-spacing:.08em;
+  color:#bef264;border:1px solid rgba(190,242,100,.4);border-radius:999px;padding:5px 12px}
+.eyebrow::before{content:"";width:7px;height:7px;border-radius:50%;background:#a3e635}
+header h1{margin:18px 0 10px;font-size:clamp(30px,5vw,46px);line-height:1.15;letter-spacing:-.02em;font-weight:800}
+header h1 em{font-style:normal;color:#bef264}
+header .lead{margin:0;max-width:620px;color:#cfe3c8;font-size:16px;line-height:1.65}
+.stats{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.stat{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:14px;
+  padding:12px 18px;min-width:118px;backdrop-filter:blur(4px)}
+.stat b{display:block;font-size:24px;letter-spacing:-.01em}
+.stat span{font-size:12.5px;color:#b9d2ae}
+.meta{margin-top:18px;font-size:12.5px;color:#9dbb92;line-height:1.6}
+
+/* ---------- sticky bar ---------- */
+.bar{position:sticky;top:0;z-index:20;background:rgba(244,245,241,.88);backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line)}
+.bar-in{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:12px 0}
+.tabs{display:flex;background:#e7eadf;border-radius:999px;padding:4px;gap:2px}
+.tab{border:none;background:transparent;font:inherit;font-weight:700;font-size:14.5px;color:#4b5145;
+  padding:8px 20px;border-radius:999px;cursor:pointer;transition:.15s}
+.tab:hover{color:var(--ink)}
+.tab[aria-selected="true"]{background:var(--green);color:#fff;box-shadow:0 2px 8px rgba(22,101,52,.35)}
+.tab .n{font-weight:600;opacity:.75;font-size:12.5px;margin-left:4px}
+.toggle{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:600;cursor:pointer;
+  border:1px solid var(--line);background:var(--card);border-radius:999px;padding:8px 14px 8px 10px;user-select:none}
+.toggle input{appearance:none;width:36px;height:20px;border-radius:999px;background:#d4d8ca;position:relative;cursor:pointer;transition:.15s;flex:none;margin:0}
+.toggle input::after{content:"";position:absolute;top:2px;left:2px;width:16px;height:16px;border-radius:50%;background:#fff;transition:.15s;box-shadow:0 1px 3px rgba(0,0,0,.25)}
+.toggle input:checked{background:var(--violet)}
+.toggle input:checked::after{left:18px}
+.toggle.on{border-color:#c4b5fd;background:var(--violetbg);color:var(--violet)}
+.sortwrap{margin-left:auto;display:flex;align-items:center;gap:8px;font-size:13.5px;color:var(--muted)}
+.sortwrap select{font:inherit;font-weight:600;color:var(--ink);border:1px solid var(--line);
+  background:var(--card);border-radius:999px;padding:8px 12px;cursor:pointer}
+
+main{padding:22px 0 64px}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;box-shadow:var(--shadow)}
+.panel h2{margin:0 0 14px;font-size:15px;letter-spacing:-.01em}
+.filters{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:14px}
+.filters label{font-size:12.5px;font-weight:600;color:var(--muted);display:block}
+.filters select,.filters input{width:100%;margin-top:6px;padding:10px 12px;border:1px solid var(--line);
+  border-radius:11px;font:inherit;font-size:14.5px;background:#fbfcfa;color:var(--ink)}
+.filters select:focus,.filters input:focus{outline:2px solid #bbf7d0;border-color:var(--green2)}
+.summary{font-size:14.5px;color:var(--muted);margin:20px 2px 14px}
+.summary b{color:var(--ink);font-size:16px}
+
+/* ---------- cards ---------- */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  cursor:pointer;text-align:left;padding:0;font:inherit;color:inherit;width:100%;box-shadow:var(--shadow);
+  transition:transform .15s,box-shadow .15s,border-color .15s;display:flex;flex-direction:column}
+.card:hover{transform:translateY(-3px);border-color:#c9d6bd;box-shadow:0 4px 8px rgba(25,28,23,.06),0 16px 36px rgba(25,28,23,.12)}
+.thumbwrap{position:relative;height:176px;background:linear-gradient(135deg,#dfe8d2,#c3d4ae)}
+.thumb{width:100%;height:176px;object-fit:cover;display:block}
+.thumbwrap .ph{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;
+  font-size:15px;font-weight:700;color:#5b6b4c;letter-spacing:.04em}
+.chips{position:absolute;top:10px;left:10px;display:flex;gap:6px;flex-wrap:wrap}
+.chip{font-size:12px;font-weight:800;padding:4px 10px;border-radius:999px;background:rgba(12,31,18,.78);color:#e7f5d8;backdrop-filter:blur(3px)}
+.chip.share{background:var(--violet);color:#fff}
+.chip.dday{position:absolute;top:10px;right:10px;background:#fff;color:var(--ink)}
+.chip.dday.urgent{background:var(--red);color:#fff}
+.body{padding:16px 18px 18px;display:flex;flex-direction:column;flex:1}
+.name{font-weight:750;font-size:16px;line-height:1.45;letter-spacing:-.01em;
+  display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:46px}
+.sub{font-size:13px;color:var(--muted);margin-top:5px;line-height:1.5}
+.area{margin-top:10px;font-size:13.5px;font-weight:650;color:#3f4a38}
+.area .py{color:var(--green2)}
+.prices{display:flex;align-items:flex-end;gap:18px;margin-top:14px;flex-wrap:wrap}
+.price small{display:block;color:var(--muted);font-size:11.5px;font-weight:600;margin-bottom:2px}
+.price b{font-size:16px;letter-spacing:-.01em}
+.price.main b{font-size:21px;color:var(--green)}
+.ratiobar{margin-top:12px}
+.ratiobar .track{height:8px;border-radius:999px;background:#ecefe4;overflow:hidden}
+.ratiobar .fill{height:100%;border-radius:999px;background:linear-gradient(90deg,var(--lime),var(--green2))}
+.ratiobar .fill.low{background:linear-gradient(90deg,#f59e0b,#d97706)}
+.ratiobar .cap{display:flex;justify-content:space-between;font-size:12px;color:var(--muted);margin-top:5px}
+.ratiobar .cap b{color:var(--ink)}
+.why{font-size:13px;color:#454b40;margin-top:12px;line-height:1.6}
+.badges{display:flex;gap:6px;flex-wrap:wrap;margin-top:auto;padding-top:14px}
+.badge{font-size:12px;font-weight:650;padding:4px 9px;border-radius:999px;background:var(--amberbg);color:var(--amber)}
+.badge.share{background:var(--violetbg);color:var(--violet)}
+.reason{font-size:13px;color:var(--amber);font-weight:700;margin-top:10px}
+details{margin-top:26px}
+summary{cursor:pointer;font-weight:750;font-size:15px;padding:12px 2px;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::before{content:"▸ ";color:var(--green2)}
+details[open] summary::before{content:"▾ "}
+.excluded .card{opacity:.72}
+.empty{background:var(--card);border:1px dashed #c9d0bc;border-radius:var(--radius);padding:36px 20px;text-align:center;color:var(--muted);font-size:14.5px;line-height:1.7}
+
+/* ---------- terms / footer ---------- */
+.terms{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.term{background:#f7f8f3;border:1px solid var(--line);border-radius:14px;padding:14px 16px;font-size:13.5px;line-height:1.65;color:#454b40}
+.term b{display:block;color:var(--ink);font-size:14.5px;margin-bottom:4px}
+footer{font-size:12.5px;color:var(--muted);line-height:1.75;padding:0 18px 44px;max-width:1160px;margin:0 auto}
+
+/* ---------- detail sheet ---------- */
+dialog{border:none;border-radius:20px;padding:0;max-width:660px;width:calc(100% - 32px);max-height:92vh;box-shadow:0 24px 64px rgba(0,0,0,.3)}
+dialog::backdrop{background:rgba(12,20,14,.55);backdrop-filter:blur(2px)}
+.sheet{padding:24px;overflow:auto;max-height:92vh}
+.sheet h3{margin:0 36px 6px 0;font-size:19px;line-height:1.45;letter-spacing:-.01em}
+.close{position:sticky;float:right;border:none;background:#eef0e8;border-radius:999px;width:34px;height:34px;font-size:15px;cursor:pointer}
+.close:hover{background:#e2e6d8}
+.kv{display:grid;grid-template-columns:128px 1fr;gap:9px 14px;font-size:14.5px;margin:18px 0}
+.kv dt{color:var(--muted);font-weight:600}.kv dd{margin:0}
+.notice{background:#fffbeb;border:1px solid #fde68a;border-radius:12px;padding:13px 15px;font-size:13.5px;line-height:1.65;margin-top:14px}
+.notice.share{background:var(--violetbg);border-color:#c4b5fd}
+.btn{display:inline-block;background:var(--green);color:#fff;text-decoration:none;padding:12px 18px;border-radius:12px;font-weight:750;font-size:14.5px;margin-top:16px}
+.btn:hover{background:var(--green2)}
+.calc,.checks{margin-top:20px;border-top:1px solid var(--line);padding-top:16px}
+.calc h4,.checks h4{margin:0 0 12px;font-size:15px}
+.calc .row{display:grid;grid-template-columns:1fr 150px;gap:10px;align-items:center;margin-bottom:9px;font-size:14px}
+.calc input{padding:9px 11px;border:1px solid var(--line);border-radius:9px;width:100%;font:inherit}
+.total{font-size:17px;font-weight:800;margin-top:12px;color:var(--green)}
+.checks label{display:flex;gap:10px;align-items:flex-start;font-size:14px;margin-bottom:10px;line-height:1.5;cursor:pointer}
+.checks input{width:18px;height:18px;flex:none;margin-top:2px;accent-color:var(--green2)}
+@media(max-width:600px){
+  .grid{grid-template-columns:1fr}
+  .hero{padding:38px 0 30px}
+  .sortwrap{margin-left:0}
+  .stat{min-width:calc(50% - 6px)}
+}
 </style>
 </head>
 <body>
 <header>
-  <div class="wrap">
-    <h1>오늘의 온비드 공매 후보</h1>
-    <p>수도권 주거용 공매 물건을 조건으로 거르고, 왜 후보인지와 무엇을 확인해야 하는지를 같이 보여줍니다.</p>
+  <div class="wrap hero">
+    <span class="eyebrow">온비드 공매 · 수도권</span>
+    <h1>토지부터 보는<br>오늘의 <em>공매 후보</em></h1>
+    <p class="lead">수도권 토지와 지분 물건을 중심으로, 조건에 맞는 후보와 제외 이유, 입찰 전에 확인해야 할 항목을 한 화면에서 봅니다.</p>
+    <div class="stats" id="stats"></div>
     <div class="meta" id="meta">데이터 불러오는 중…</div>
   </div>
 </header>
+
+<div class="bar">
+  <div class="wrap bar-in">
+    <div class="tabs" role="tablist" aria-label="물건 종류">
+      <button class="tab" role="tab" data-tab="land" aria-selected="true">토지</button>
+      <button class="tab" role="tab" data-tab="home" aria-selected="false">주거</button>
+      <button class="tab" role="tab" data-tab="all" aria-selected="false">전체</button>
+    </div>
+    <label class="toggle" id="shareToggle"><input type="checkbox" id="fShareOnly"> 지분만 보기</label>
+    <div class="sortwrap">
+      <label for="fSort">정렬</label>
+      <select id="fSort">
+        <option value="deadline">마감 가까운 순</option>
+        <option value="ratio">감정가 대비 낮은 순</option>
+        <option value="priceAsc">최저입찰가 낮은 순</option>
+        <option value="priceDesc">최저입찰가 높은 순</option>
+      </select>
+    </div>
+  </div>
+</div>
+
 <main class="wrap">
   <section class="panel" aria-label="조건 설정">
     <h2>내 조건</h2>
@@ -83,7 +187,7 @@ footer{font-size:12px;color:var(--muted);line-height:1.7;padding:0 16px 40px;max
         <select id="fRegion"><option value="">수도권 전체</option></select>
       </label>
       <label>용도
-        <select id="fUse"><option value="">주거용 전체</option></select>
+        <select id="fUse"><option value="">전체 용도</option></select>
       </label>
       <label>최저입찰가 상한 (만원)
         <input type="number" id="fPrice" value="70000" min="0" step="1000">
@@ -94,64 +198,123 @@ footer{font-size:12px;color:var(--muted);line-height:1.7;padding:0 16px 40px;max
       <label>마감까지 최소 일수
         <input type="number" id="fDays" value="0" min="0" step="1">
       </label>
-      <label class="check"><input type="checkbox" id="fNoShare" checked> 지분 물건 제외</label>
     </div>
   </section>
+
   <p class="summary" id="summary"></p>
   <section class="grid" id="cards" aria-label="후보 목록"></section>
+
   <details>
     <summary id="excludedTitle">제외된 물건과 이유</summary>
     <section class="grid excluded" id="excluded"></section>
   </details>
-  <section class="panel" style="margin-top:22px">
+
+  <section class="panel" style="margin-top:26px">
     <h2>용어 도움말</h2>
     <div class="terms">
-      <b>유찰</b> — 입찰자가 없어 팔리지 않은 횟수입니다. 많을수록 최저입찰가가 내려가지만, 안 팔리는 이유가 있을 수 있어 확인이 필요합니다.<br>
-      <b>감정가</b> — 감정평가사가 매긴 가격입니다. 시세가 아니며, 평가 시점에 따라 현재 시세와 다를 수 있습니다.<br>
-      <b>최저입찰가</b> — 이 금액 이상으로 써내야 유효한 입찰이 됩니다. 낙찰가는 경쟁에 따라 더 높아질 수 있습니다.<br>
-      <b>대항력</b> — 임차인이 낙찰자에게도 임대차 권리를 주장할 수 있는 힘입니다. 있으면 보증금 인수 여부를 반드시 확인해야 합니다.<br>
-      <b>말소기준권리</b> — 낙찰로 사라지는 권리와 남는 권리를 가르는 기준이 되는 권리입니다.
+      <div class="term"><b>지분 물건</b>전체가 아니라 일부 지분(예: 1/2)만 파는 물건입니다. 다른 공유자와의 관계, 분할 가능성, 실제 사용 가능 범위를 원문과 등기부로 확인해야 합니다.</div>
+      <div class="term"><b>유찰</b>입찰자가 없어 팔리지 않은 횟수입니다. 많을수록 최저입찰가가 내려가지만, 안 팔리는 이유가 있을 수 있어 확인이 필요합니다.</div>
+      <div class="term"><b>감정가</b>감정평가사가 매긴 가격입니다. 시세가 아니며, 평가 시점에 따라 현재 시세와 다를 수 있습니다.</div>
+      <div class="term"><b>최저입찰가</b>이 금액 이상으로 써내야 유효한 입찰이 됩니다. 낙찰가는 경쟁에 따라 더 높아질 수 있습니다.</div>
+      <div class="term"><b>대항력</b>임차인이 낙찰자에게도 임대차 권리를 주장할 수 있는 힘입니다. 있으면 보증금 인수 여부를 반드시 확인해야 합니다.</div>
+      <div class="term"><b>말소기준권리</b>낙찰로 사라지는 권리와 남는 권리를 가르는 기준이 되는 권리입니다.</div>
     </div>
   </section>
 </main>
+
 <footer>
   이 화면은 조건에 맞는 후보를 정리한 POC이며, 특정 물건의 매수를 권유하지 않습니다.
   감정가는 시세가 아니고, 시세 근거(실거래가)는 아직 연동 전입니다.
+  지분 물건은 공유 관계와 분할·사용 범위를, 토지는 용도지역과 개발 제한을 원문에서 확인하세요.
   입찰 전에는 온비드 원문 공고와 등기부, 임차인 현황을 직접 확인하고 필요하면 전문가 검토를 받으세요.
   데이터 출처: 한국자산관리공사 온비드 부동산 물건목록 OpenAPI (공공데이터포털).
 </footer>
+
 <dialog id="detail"><div class="sheet" id="sheet"></div></dialog>
+
 <script>
 const $=id=>document.getElementById(id);
+const esc=s=>String(s??"").replace(/[&<>"']/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[m]));
 const won=n=>n==null?"—":(n>=100000000?(n/100000000).toFixed(n%100000000?2:0)+"억":Math.round(n/10000).toLocaleString()+"만")+"원";
-const fmtDate=s=>s&&s.length>=8?`${s.slice(0,4)}-${s.slice(4,6)}-${s.slice(6,8)}`:"일정 미정";
+const fmtDate=s=>s&&s.length>=8&&!s.startsWith("2999")?`${s.slice(0,4)}-${s.slice(4,6)}-${s.slice(6,8)}`:"일정 미정";
 const dday=s=>{if(!s||s.startsWith("2999"))return null;const end=new Date(+s.slice(0,4),+s.slice(4,6)-1,+s.slice(6,8));const now=new Date();now.setHours(0,0,0,0);return Math.round((end-now)/86400000)};
+const pyeong=m2=>m2?Math.round(m2/3.3058):null;
+const isLand=c=>c.useMid==="토지";
 let DATA={candidates:[],excludedExamples:[]};
-const CHECKS=["온비드 원문 공고에서 입찰 일정과 보증금 확인","등기부등본에서 소유권과 근저당 등 권리 확인","임차인 현황과 보증금 인수 여부 확인","현장 방문으로 상태와 주변 시세 확인","취득세, 수리비, 명도 비용까지 총비용 계산","입찰가 상한을 정하고 그 이상은 쓰지 않기로 결정"];
-function risks(c){const r=[];if(c.failed>=5)r.push("유찰 "+c.failed+"회 — 이유 확인 필요");if(c.ratio!=null&&c.ratio<=0.3)r.push("감정가 대비 매우 낮음 — 권리 확인 필요");if(c.name.includes("지하"))r.push("지하층");if(c.share==="Y")r.push("지분 물건");if(c.propertyType==="압류재산")r.push("압류재산 — 임차인·조세채권 원문 확인 필요");const d=dday(c.bidEnd);if(d!=null&&d<=7)r.push("마감 임박");return r}
-function why(c){const w=[];if(c.ratio!=null)w.push("최저입찰가가 감정가의 "+Math.round(c.ratio*100)+"%");if(c.failed>0)w.push("유찰 "+c.failed+"회로 가격이 내려온 상태");else w.push("첫 입찰 예정");const d=dday(c.bidEnd);if(d!=null)w.push("마감까지 "+d+"일");return w.join(" · ")}
+let TAB="land";
+const CHECKS=["온비드 원문 공고에서 입찰 일정과 보증금 확인","등기부등본에서 소유권과 근저당 등 권리 확인","지분 물건이면 공유자 현황과 분할·사용 범위 확인","토지면 용도지역, 개발 제한, 맹지 여부 확인","현장 방문으로 상태와 주변 시세 확인","취득세와 기타 비용까지 총비용 계산","입찰가 상한을 정하고 그 이상은 쓰지 않기로 결정"];
+
+function risks(c){
+  const r=[];
+  if(c.failed>=5)r.push("유찰 "+c.failed+"회 — 이유 확인 필요");
+  if(c.ratio!=null&&c.ratio<=0.3)r.push("감정가 대비 매우 낮음 — 권리 확인 필요");
+  if(c.name.includes("지하"))r.push("지하층");
+  if(c.propertyType==="압류재산")r.push("압류재산 — 임차인·조세채권 원문 확인 필요");
+  return r;
+}
+function why(c){
+  const w=[];
+  if(c.share==="Y")w.push("지분 물건이라 진입 금액이 낮아진 상태");
+  if(c.ratio!=null)w.push("최저입찰가가 감정가의 "+Math.round(c.ratio*100)+"%");
+  if(c.failed>0)w.push("유찰 "+c.failed+"회");
+  else w.push("첫 입찰 예정");
+  return w.join(" · ");
+}
+function areaText(c){
+  if(isLand(c)&&c.landArea){
+    const py=pyeong(c.landArea);
+    const perPy=c.minBid&&py?" · 평당 약 "+won(Math.round(c.minBid/py)):"";
+    return `토지 ${Number(c.landArea).toLocaleString()}㎡ <span class="py">(${py.toLocaleString()}평)</span>${perPy}`;
+  }
+  const parts=[];
+  if(c.area)parts.push(`건물 ${c.area}㎡ (${pyeong(c.area)}평)`);
+  if(c.landArea)parts.push(`토지 ${Number(c.landArea).toLocaleString()}㎡ (${pyeong(c.landArea).toLocaleString()}평)`);
+  return parts.join(" · ")||"면적 정보 없음";
+}
 function card(c,reason){
   const d=dday(c.bidEnd);
+  const pct=c.ratio!=null?Math.round(c.ratio*100):null;
   const el=document.createElement("button");el.className="card";el.type="button";
-  el.innerHTML=`${c.thumb?`<img class="thumb" src="${c.thumb}" alt="" loading="lazy" onerror="this.remove()">`:""}
-  <div class="body">
-    <div class="name">${c.name}</div>
-    <div class="sub">${c.use} · 건물 ${c.area??"—"}㎡ · ${c.propertyType} · ${c.org}</div>
-    <div class="prices">
-      <div class="price"><small>감정가</small><b>${won(c.appraisal)}</b></div>
-      <div class="price"><small>최저입찰가</small><b>${won(c.minBid)}</b></div>
-      <div class="price"><small>감정가 대비</small><b class="ratio">${c.ratio!=null?Math.round(c.ratio*100)+"%":"—"}</b></div>
+  el.innerHTML=`
+  <div class="thumbwrap">
+    <div class="ph">${esc(c.use)}</div>
+    ${c.thumb?`<img class="thumb" src="${esc(c.thumb)}" alt="" loading="lazy" onerror="this.remove()">`:""}
+    <div class="chips">
+      <span class="chip">${esc(c.use)}</span>
+      ${c.share==="Y"?'<span class="chip share">지분</span>':""}
     </div>
-    <div class="sub" style="margin-top:10px">입찰 마감 ${fmtDate(c.bidEnd)}${d!=null?` · D-${d}`:""} · 유찰 ${c.failed}회 · ${c.status}</div>
-    ${reason?`<div class="reason">제외 이유: ${reason}</div>`:`<div class="why">${why(c)}</div>`}
-    <div class="badges">${risks(c).map(r=>`<span class="badge warn">${r}</span>`).join("")}</div>
+    ${d!=null?`<span class="chip dday${d<=7?" urgent":""}">D-${d}</span>`:""}
+  </div>
+  <div class="body">
+    <div class="name">${esc(c.name.trim())}</div>
+    <div class="sub">${esc(c.region)} ${esc(c.district)} · ${esc(c.propertyType)} · ${esc(c.org)}</div>
+    <div class="area">${areaText(c)}</div>
+    <div class="prices">
+      <div class="price main"><small>최저입찰가</small><b>${won(c.minBid)}</b></div>
+      <div class="price"><small>감정가</small><b>${won(c.appraisal)}</b></div>
+    </div>
+    ${pct!=null?`<div class="ratiobar">
+      <div class="track"><div class="fill${pct<=30?" low":""}" style="width:${Math.min(pct,100)}%"></div></div>
+      <div class="cap"><span>감정가 대비</span><b>${pct}%</b></div>
+    </div>`:""}
+    <div class="sub" style="margin-top:10px">입찰 마감 ${fmtDate(c.bidEnd)} · 유찰 ${c.failed}회 · ${esc(c.status)}</div>
+    ${reason?`<div class="reason">제외 이유: ${esc(reason)}</div>`:`<div class="why">${esc(why(c))}</div>`}
+    <div class="badges">
+      ${c.share==="Y"?'<span class="badge share">지분 — 공유 관계 확인 필요</span>':""}
+      ${risks(c).map(r=>`<span class="badge">${esc(r)}</span>`).join("")}
+    </div>
   </div>`;
   el.onclick=()=>openDetail(c);
   return el;
 }
+function tabMatch(c){
+  if(TAB==="land")return isLand(c);
+  if(TAB==="home")return c.useMid==="주거용건물";
+  return true;
+}
 function exclusionReason(c,f){
-  if(c.useMid!=="주거용건물")return c.useMid==="토지"?"토지 물건":"주거용이 아님 ("+c.useMid+")";
-  if(f.noShare&&c.share==="Y")return "지분 물건";
+  if(!tabMatch(c))return TAB==="land"?"토지 탭 조건 밖 ("+c.useMid+")":TAB==="home"?"주거 탭 조건 밖 ("+c.useMid+")":"조건 밖";
+  if(f.shareOnly&&c.share!=="Y")return "지분이 아닌 물건";
   if(f.region&&c.region!==f.region)return "지역 조건 밖";
   if(f.use&&c.use!==f.use)return "용도 조건 밖";
   if(c.minBid>f.price)return "예산 상한 초과";
@@ -160,14 +323,25 @@ function exclusionReason(c,f){
   return null;
 }
 function render(){
-  const f={region:$("fRegion").value,use:$("fUse").value,price:(+$("fPrice").value||0)*10000,ratio:(+$("fRatio").value||0)/100,days:+$("fDays").value||0,noShare:$("fNoShare").checked};
+  const f={region:$("fRegion").value,use:$("fUse").value,
+    price:(+$("fPrice").value||0)*10000,ratio:(+$("fRatio").value||0)/100,
+    days:+$("fDays").value||0,shareOnly:$("fShareOnly").checked};
+  $("shareToggle").classList.toggle("on",f.shareOnly);
   const all=[...DATA.candidates,...DATA.excludedExamples];
   const ok=[],no=[];
   for(const c of all){const r=exclusionReason(c,f);(r?no:ok).push([c,r])}
-  ok.sort((a,b)=>String(a[0].bidEnd).localeCompare(String(b[0].bidEnd)));
-  $("summary").innerHTML=`조건에 맞는 후보 <b>${ok.length}건</b> · 제외 <b>${no.length}건</b>`;
-  $("cards").replaceChildren(...ok.map(([c])=>card(c)));
-  if(!ok.length)$("cards").innerHTML='<p class="summary">조건에 맞는 후보가 없습니다. 상한을 넓혀보세요.</p>';
+  const sort=$("fSort").value;
+  const by={
+    deadline:(a,b)=>String(a[0].bidEnd).localeCompare(String(b[0].bidEnd)),
+    ratio:(a,b)=>(a[0].ratio??9)-(b[0].ratio??9),
+    priceAsc:(a,b)=>(a[0].minBid??9e15)-(b[0].minBid??9e15),
+    priceDesc:(a,b)=>(b[0].minBid??0)-(a[0].minBid??0),
+  }[sort];
+  ok.sort(by);
+  const shareN=ok.filter(([c])=>c.share==="Y").length;
+  $("summary").innerHTML=`조건에 맞는 후보 <b>${ok.length}건</b>${shareN?` · 그중 지분 <b>${shareN}건</b>`:""} · 제외 ${no.length}건`;
+  if(ok.length)$("cards").replaceChildren(...ok.map(([c])=>card(c)));
+  else $("cards").innerHTML='<div class="empty">조건에 맞는 후보가 없습니다.<br>예산이나 비율 상한을 넓혀보세요.</div>';
   $("excludedTitle").textContent=`제외된 물건과 이유 (${no.length}건)`;
   $("excluded").replaceChildren(...no.map(([c,r])=>card(c,r)));
 }
@@ -176,32 +350,38 @@ function openDetail(c){
   const saved=JSON.parse(localStorage.getItem("checks:"+c.id)||"[]");
   $("sheet").innerHTML=`
   <button class="close" onclick="document.getElementById('detail').close()" aria-label="닫기">✕</button>
-  <h3>${c.name}</h3>
-  <div class="sub">${c.use} · ${c.propertyType} · 공고기관 ${c.org}</div>
+  <h3>${esc(c.name.trim())}</h3>
+  <div class="sub">${esc(c.use)} · ${esc(c.propertyType)} · 공고기관 ${esc(c.org)}${c.share==="Y"?" · 지분 물건":""}</div>
   <dl class="kv">
     <dt>감정가</dt><dd>${won(c.appraisal)}</dd>
     <dt>최저입찰가</dt><dd>${won(c.minBid)} (감정가의 ${c.ratio!=null?Math.round(c.ratio*100)+"%":"—"})</dd>
+    <dt>면적</dt><dd>${areaText(c)}</dd>
     <dt>유찰 횟수</dt><dd>${c.failed}회</dd>
     <dt>입찰 기간</dt><dd>${fmtDate(c.bidStart)} ~ ${fmtDate(c.bidEnd)}${d!=null?` (D-${d})`:""}</dd>
-    <dt>면적</dt><dd>건물 ${c.area??"—"}㎡${c.landArea?` · 토지 ${c.landArea}㎡`:""}</dd>
-    <dt>물건관리번호</dt><dd>${c.id}</dd>
+    <dt>물건관리번호</dt><dd>${esc(c.id)}</dd>
   </dl>
-  <div class="badges">${risks(c).map(r=>`<span class="badge warn">${r}</span>`).join("")}</div>
-  <p class="notice" style="margin-top:14px">시세 근거는 아직 연동 전입니다. 감정가는 시세가 아닙니다. 임차인, 권리관계, 체납 등은 이 화면에서 단정할 수 없으니 원문 확인이 필요합니다.</p>
-  <a class="btn" href="${c.detailUrl}" target="_blank" rel="noopener">온비드 원문 열기</a>
+  <div class="badges" style="padding-top:0">
+    ${c.share==="Y"?'<span class="badge share">지분 — 공유 관계 확인 필요</span>':""}
+    ${risks(c).map(r=>`<span class="badge">${esc(r)}</span>`).join("")}
+  </div>
+  ${c.share==="Y"?'<p class="notice share">지분 물건입니다. 전체가 아니라 일부 지분만 취득하게 되므로, 다른 공유자가 누구인지, 분할 청구나 협의가 가능한지, 실제로 사용할 수 있는 범위가 어디까지인지 원문과 등기부로 확인이 필요합니다.</p>':""}
+  <p class="notice">시세 근거는 아직 연동 전입니다. 감정가는 시세가 아닙니다. 임차인, 권리관계, 체납, 토지의 용도지역과 개발 제한 등은 이 화면에서 단정할 수 없으니 원문 확인이 필요합니다.</p>
+  <a class="btn" href="${esc(c.detailUrl)}" target="_blank" rel="noopener">온비드 원문 열기</a>
   <div class="calc">
     <h4>총비용 계산기</h4>
     <div class="row"><span>입찰가 (원)</span><input type="number" id="cBid" value="${c.minBid||0}"></div>
     <div class="row"><span>취득세율 (%)</span><input type="number" id="cTax" value="1.1" step="0.1"></div>
-    <div class="row"><span>수리비 (원)</span><input type="number" id="cRepair" value="0"></div>
-    <div class="row"><span>명도·기타 예비비 (원)</span><input type="number" id="cExtra" value="0"></div>
+    <div class="row"><span>수리·정리비 (원)</span><input type="number" id="cRepair" value="0"></div>
+    <div class="row"><span>기타 예비비 (원)</span><input type="number" id="cExtra" value="0"></div>
     <div class="total" id="cTotal"></div>
   </div>
   <div class="checks">
     <h4>입찰 전 확인 체크리스트</h4>
     ${CHECKS.map((t,i)=>`<label><input type="checkbox" data-i="${i}" ${saved.includes(i)?"checked":""}> ${t}</label>`).join("")}
   </div>`;
-  const calc=()=>{const bid=+$("cBid").value||0;const total=bid*(1+(+$("cTax").value||0)/100)+(+$("cRepair").value||0)+(+$("cExtra").value||0);$("cTotal").textContent="예상 총비용 "+won(Math.round(total))};
+  const calc=()=>{const bid=+$("cBid").value||0;
+    const total=bid*(1+(+$("cTax").value||0)/100)+(+$("cRepair").value||0)+(+$("cExtra").value||0);
+    $("cTotal").textContent="예상 총비용 "+won(Math.round(total))};
   ["cBid","cTax","cRepair","cExtra"].forEach(id=>$(id).oninput=calc);calc();
   $("sheet").querySelectorAll(".checks input").forEach(cb=>cb.onchange=()=>{
     const cur=[...$("sheet").querySelectorAll(".checks input:checked")].map(x=>+x.dataset.i);
@@ -216,12 +396,29 @@ async function init(){
     $("meta").textContent="데이터를 불러오지 못했습니다.";
     return;
   }
+  const land=DATA.candidates.filter(isLand).length;
+  const home=DATA.candidates.filter(c=>c.useMid==="주거용건물").length;
+  const share=DATA.candidates.filter(c=>c.share==="Y").length;
+  $("stats").innerHTML=`
+    <div class="stat"><b>${land}건</b><span>토지 후보</span></div>
+    <div class="stat"><b>${share}건</b><span>지분 물건</span></div>
+    <div class="stat"><b>${home}건</b><span>주거 후보</span></div>
+    <div class="stat"><b>${esc(DATA.fetchedAt)}</b><span>수집일</span></div>`;
   $("meta").textContent=`온비드 실데이터 · ${DATA.fetchedAt} 수집 · 출처: ${DATA.source} · 실시간이 아닌 수집 시점 스냅샷입니다`;
+  document.querySelector('[data-tab="land"]').innerHTML=`토지<span class="n">${land}</span>`;
+  document.querySelector('[data-tab="home"]').innerHTML=`주거<span class="n">${home}</span>`;
+  document.querySelector('[data-tab="all"]').innerHTML=`전체<span class="n">${DATA.candidates.length}</span>`;
   const regions=[...new Set(DATA.candidates.map(c=>c.region))];
   const uses=[...new Set(DATA.candidates.map(c=>c.use))];
-  for(const r of regions)$("fRegion").insertAdjacentHTML("beforeend",`<option>${r}</option>`);
-  for(const u of uses)$("fUse").insertAdjacentHTML("beforeend",`<option>${u}</option>`);
-  for(const id of["fRegion","fUse","fPrice","fRatio","fDays","fNoShare"])$(id).addEventListener("input",render);
+  for(const r of regions)$("fRegion").insertAdjacentHTML("beforeend",`<option>${esc(r)}</option>`);
+  for(const u of uses)$("fUse").insertAdjacentHTML("beforeend",`<option>${esc(u)}</option>`);
+  document.querySelectorAll(".tab").forEach(t=>t.addEventListener("click",()=>{
+    TAB=t.dataset.tab;
+    document.querySelectorAll(".tab").forEach(x=>x.setAttribute("aria-selected",x===t?"true":"false"));
+    render();
+  }));
+  for(const id of["fRegion","fUse","fPrice","fRatio","fDays","fShareOnly","fSort"])
+    $(id).addEventListener("input",render);
   render();
 }
 init();
