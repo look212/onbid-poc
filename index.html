@@ -135,6 +135,15 @@ dialog::backdrop{background:rgba(12,20,14,.55);backdrop-filter:blur(2px)}
 .kv dt{color:var(--muted);font-weight:600}.kv dd{margin:0}
 .notice{background:#fffbeb;border:1px solid #fde68a;border-radius:12px;padding:13px 15px;font-size:13.5px;line-height:1.65;margin-top:14px}
 .notice.share{background:var(--violetbg);border-color:#c4b5fd}
+.market{margin-top:20px;border-top:1px solid var(--line);padding-top:16px}
+.market h4{margin:0 0 10px;font-size:15px}
+.market .src{font-size:12.5px;color:var(--muted);line-height:1.6;margin-bottom:10px}
+.market .est{font-size:16px;font-weight:800;color:var(--green);margin:8px 0}
+.market table{width:100%;border-collapse:collapse;font-size:13px;margin-top:8px}
+.market th,.market td{text-align:left;padding:7px 6px;border-bottom:1px solid var(--line)}
+.market th{color:var(--muted);font-weight:650}
+.market td:last-child,.market th:last-child{text-align:right}
+.btn.small{padding:8px 13px;font-size:13px;margin-top:10px;border:none;cursor:pointer;font:inherit;font-weight:750}
 .btn{display:inline-block;background:var(--green);color:#fff;text-decoration:none;padding:12px 18px;border-radius:12px;font-weight:750;font-size:14.5px;margin-top:16px}
 .btn:hover{background:var(--green2)}
 .calc,.checks{margin-top:20px;border-top:1px solid var(--line);padding-top:16px}
@@ -238,7 +247,7 @@ dialog::backdrop{background:rgba(12,20,14,.55);backdrop-filter:blur(2px)}
 
 <footer>
   이 화면은 조건에 맞는 후보를 정리한 POC이며, 특정 물건의 매수를 권유하지 않습니다.
-  감정가는 시세가 아니고, 시세 근거(실거래가)는 아직 연동 전입니다.
+  감정가는 시세가 아니며, 시세 근거(국토교통부 실거래가)는 연동된 물건에 한해 주변 거래 중앙값으로 표시됩니다.
   지분 물건은 공유 관계와 분할·사용 범위를, 토지는 용도지역과 개발 제한을 원문에서 확인하세요.
   입찰 전에는 온비드 원문 공고와 등기부, 임차인 현황을 직접 확인하고 필요하면 전문가 검토를 받으세요.
   데이터 출처: 한국자산관리공사 온비드 부동산 물건목록 OpenAPI (공공데이터포털).
@@ -359,6 +368,20 @@ function render(){
   $("excludedTitle").textContent=`제외된 물건과 이유 (${no.length}건)`;
   $("excluded").replaceChildren(...no.map(([c,r])=>card(c,r)));
 }
+function marketHtml(c){
+  const m=c.market;
+  if(!m)return `<p class="notice">시세 근거는 아직 연동 전입니다. 감정가는 시세가 아닙니다. 임차인, 권리관계, 체납, 토지의 용도지역과 개발 제한 등은 이 화면에서 단정할 수 없으니 원문 확인이 필요합니다.</p>`;
+  const rows=(m.examples||[]).map(e=>`<tr><td>${esc(e.date)}</td><td>${esc(e.dong)}</td><td>${Number(e.area).toLocaleString()}㎡</td><td>${won(e.price)}</td></tr>`).join("");
+  return `<div class="market">
+    <h4>시세 근거 — 실거래가</h4>
+    <div class="src">출처: ${esc(m.source)} · 조회 기간 ${esc(m.months)} · ${esc(m.scope||"")} 거래 ${m.count}건 기준. 감정가는 시세가 아니며, 아래 값은 주변 거래의 중앙값이라 이 물건의 실제 시세와 다를 수 있습니다. 임차인, 권리관계, 체납, 용도지역과 개발 제한은 원문 확인이 필요합니다.</div>
+    <dl class="kv" style="margin:0">
+      <dt>평당 중앙값</dt><dd>약 ${Number(m.medianPerPyeong).toLocaleString()}만원/평 (㎡당 ${won(m.medianPerSqm)})</dd>
+      ${m.estPrice?`<dt>면적 기준 예상가</dt><dd><span class="est">${won(m.estPrice)}</span>${c.share==="Y"?" (전체 면적 기준 — 지분 비율만큼 나눠 봐야 합니다)":""}</dd>`:""}
+    </dl>
+    ${rows?`<table><thead><tr><th>거래일</th><th>동</th><th>면적</th><th>거래금액</th></tr></thead><tbody>${rows}</tbody></table>`:""}
+  </div>`;
+}
 function openDetail(c){
   const d=dday(c.bidEnd);
   const saved=JSON.parse(localStorage.getItem("checks:"+c.id)||"[]");
@@ -379,7 +402,7 @@ function openDetail(c){
     ${risks(c).map(r=>`<span class="badge">${esc(r)}</span>`).join("")}
   </div>
   ${c.share==="Y"?'<p class="notice share">지분 물건입니다. 전체가 아니라 일부 지분만 취득하게 되므로, 다른 공유자가 누구인지, 분할 청구나 협의가 가능한지, 실제로 사용할 수 있는 범위가 어디까지인지 원문과 등기부로 확인이 필요합니다.</p>':""}
-  <p class="notice">시세 근거는 아직 연동 전입니다. 감정가는 시세가 아닙니다. 임차인, 권리관계, 체납, 토지의 용도지역과 개발 제한 등은 이 화면에서 단정할 수 없으니 원문 확인이 필요합니다.</p>
+  ${marketHtml(c)}
   <a class="btn" href="${esc(c.detailUrl)}" target="_blank" rel="noopener">온비드 원문 열기</a>
   <div class="calc">
     <h4>총비용 계산기</h4>
@@ -391,8 +414,11 @@ function openDetail(c){
   </div>
   <div class="calc" id="bidCalc">
     <h4>적정입찰가 계산 (가정값 기준 상한)</h4>
-    <p class="hint">예상 매도가는 시세 근거 미연동 상태라 감정가를 가정값으로 채웠습니다. 실제 시세를 확인해 바꾸세요. 아래 상한은 입력한 가정에서 목표 수익률을 지키는 한계 가격일 뿐, 낙찰이나 수익을 보장하지 않습니다.</p>
+    <p class="hint">${c.market&&c.market.estPrice
+      ?"예상 매도가는 감정가를 가정값으로 채웠습니다. 위 시세 근거의 실거래 기준값으로 바꿔볼 수 있습니다."
+      :"예상 매도가는 시세 근거 미연동 상태라 감정가를 가정값으로 채웠습니다. 실제 시세를 확인해 바꾸세요."} 아래 상한은 입력한 가정에서 목표 수익률을 지키는 한계 가격일 뿐, 낙찰이나 수익을 보장하지 않습니다.</p>
     <div class="row"><span>예상 매도가 (만원)</span><input type="number" id="bSale"></div>
+    ${c.market&&c.market.estPrice?'<button type="button" class="btn small" id="bUseMarket">실거래 기준값으로 채우기</button>':""}
     <div class="row"><span>목표 수익률 (%)</span><input type="number" id="bProfit" step="1"></div>
     <div class="row"><span>취득세율 (%)</span><input type="number" id="bTax" step="0.1"></div>
     <div class="row"><span>법무비 (만원)</span><input type="number" id="bLegal"></div>
@@ -463,6 +489,10 @@ function openDetail(c){
     if(id==="bRent")rentManual=true;
     bidCalc();
   });
+  if($("bUseMarket"))$("bUseMarket").onclick=()=>{
+    $("bSale").value=Math.round(c.market.estPrice/10000);
+    bidCalc();
+  };
   bidCalc();
   $("sheet").querySelectorAll(".checks input").forEach(cb=>cb.onchange=()=>{
     const cur=[...$("sheet").querySelectorAll(".checks input:checked")].map(x=>+x.dataset.i);
