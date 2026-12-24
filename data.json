@@ -1,62 +1,62 @@
 {
- "fetchedAt": "2026-12-24",
+ "fetchedAt": "2026-12-25",
  "source": "온비드 부동산 물건목록 OpenAPI (공공데이터포털 15157207)",
  "candidates": [
   {
-   "id": "2025-13592-009",
-   "pbctCdtnNo": 6222740,
-   "name": "강원특별자치도 춘천시 남면 후동리 산31-1  ",
+   "id": "2026-1100-060949",
+   "pbctCdtnNo": 6271652,
+   "name": "강원특별자치도 동해시 발한동 497-1 주차장",
    "region": "강원특별자치도",
-   "district": "춘천시",
-   "dong": "남면",
-   "lawd": "51110",
-   "use": "임야",
+   "district": "동해시",
+   "dong": "발한동",
+   "lawd": "51170",
+   "use": "주차장",
    "useMid": "토지",
    "useMidId": "10100",
    "market": {
     "source": "국토교통부 실거래가",
     "months": "2026-07~2026-12",
-    "scope": "시군구·같은 지목",
-    "count": 187,
-    "medianPerSqm": 30371,
-    "medianPerPyeong": 10.0,
+    "scope": "같은 동",
+    "count": 59,
+    "medianPerSqm": 259259,
+    "medianPerPyeong": 85.7,
     "examples": [
      {
-      "date": "2026-12-21",
-      "dong": "신북읍 산천리",
-      "area": 2556.0,
-      "price": 6700000
+      "date": "2026-12-16",
+      "dong": "발한동",
+      "area": 3.3,
+      "price": 1000000
      },
      {
-      "date": "2026-12-21",
-      "dong": "동면 상걸리",
-      "area": 4760.0,
-      "price": 28000000
+      "date": "2026-12-16",
+      "dong": "발한동",
+      "area": 11.0,
+      "price": 3000000
      },
      {
-      "date": "2026-12-21",
-      "dong": "동면 상걸리",
-      "area": 595.0,
-      "price": 2000000
+      "date": "2026-11-30",
+      "dong": "발한동",
+      "area": 132.2,
+      "price": 9200000
      }
     ],
-    "estPrice": 3310461,
+    "estPrice": 57296296,
     "share": "N"
    },
-   "propertyType": "압류재산",
-   "org": "한국자산관리공사",
-   "appraisal": 3815000,
-   "minBid": 1908000,
-   "ratio": 0.5,
-   "failed": 0,
-   "bidStart": "202701041400",
-   "bidEnd": "202701061700",
+   "propertyType": "기타일반재산",
+   "org": "신영부동산신탁(주)",
+   "appraisal": 1219212000,
+   "minBid": 647941000,
+   "ratio": 0.531,
+   "failed": 5,
+   "bidStart": "202612280900",
+   "bidEnd": "202612311800",
    "status": "입찰준비중",
    "share": "N",
-   "area": 0,
-   "landArea": 109,
-   "thumb": "https://www.onbid.co.kr/op/cm/syc/filemng/filemngprcs/FileMngPrcsController/dnldFile.do?atchFileLstNo=17100610&atchSn=2&hashCrpsNo=APJAONJNCNOIBNOKBHAJOOGOFIBJHGFBLDFCINIKIFNAOCEPJJPBNHFOIINCDDGN&downloadImageKind=THNL_NM",
-   "detailUrl": "https://www.onbid.co.kr/op/cltrpbancinf/cltrdtl/CltrDtlController/mvmnCltrDtl.do?onbidCltrno=2007352&onbidPbancNo=907408&pbctNo=10096569&pbctCdtnNo=6222740"
+   "area": null,
+   "landArea": 221,
+   "thumb": "https://www.onbid.co.kr/op/cm/syc/filemng/filemngprcs/FileMngPrcsController/dnldFile.do?atchFileLstNo=17123965&atchSn=1&hashCrpsNo=NEFCHEOONMLGIEPGAEBPJBGFAIEJHBODLLAAJADPGLFEKKFGOFHOKOMBHJPGEMDP&downloadImageKind=THNL_NM",
+   "detailUrl": "https://www.onbid.co.kr/op/cltrpbancinf/cltrdtl/CltrDtlController/mvmnCltrDtl.do?onbidCltrno=2077122&onbidPbancNo=912659&pbctNo=10116919&pbctCdtnNo=6271652"
   },
   {
    "id": "2026-10475-001",
@@ -449,62 +449,6 @@
    "detailUrl": "https://www.onbid.co.kr/op/cltrpbancinf/cltrdtl/CltrDtlController/mvmnCltrDtl.do?onbidCltrno=2018657&onbidPbancNo=909289&pbctNo=10096569&pbctCdtnNo=6242714"
   },
   {
-   "id": "2026-08960-002",
-   "pbctCdtnNo": 6248180,
-   "name": "경기도 연천군 연천읍 현가리 314-1  [토지]",
-   "region": "경기도",
-   "district": "연천군",
-   "dong": "연천읍",
-   "lawd": "41800",
-   "use": "대지",
-   "useMid": "토지",
-   "useMidId": "10100",
-   "market": {
-    "source": "국토교통부 실거래가",
-    "months": "2026-07~2026-12",
-    "scope": "시군구 전체",
-    "count": 772,
-    "medianPerSqm": 47000,
-    "medianPerPyeong": 15.5,
-    "examples": [
-     {
-      "date": "2026-12-22",
-      "dong": "전곡읍 은대리",
-      "area": 3107.0,
-      "price": 236130000
-     },
-     {
-      "date": "2026-12-22",
-      "dong": "전곡읍 은대리",
-      "area": 2976.0,
-      "price": 226180000
-     },
-     {
-      "date": "2026-12-21",
-      "dong": "미산면 삼화리",
-      "area": 703.0,
-      "price": 53250000
-     }
-    ],
-    "estPrice": 716761,
-    "share": "Y"
-   },
-   "propertyType": "압류재산",
-   "org": "한국자산관리공사",
-   "appraisal": 1692750,
-   "minBid": 847000,
-   "ratio": 0.5,
-   "failed": 1,
-   "bidStart": "202701041400",
-   "bidEnd": "202701061700",
-   "status": "입찰준비중",
-   "share": "Y",
-   "area": 0,
-   "landArea": 15.25,
-   "thumb": "https://www.onbid.co.kr/op/cm/syc/filemng/filemngprcs/FileMngPrcsController/dnldFile.do?atchFileLstNo=17114155&atchSn=2&hashCrpsNo=APJAONJNCNOIBNOKBHAJOOGOFIBJHGFBLDFCINIKIFNAOCEPJJPBNHFOIINCDDGN&downloadImageKind=THNL_NM",
-   "detailUrl": "https://www.onbid.co.kr/op/cltrpbancinf/cltrdtl/CltrDtlController/mvmnCltrDtl.do?onbidCltrno=2023153&onbidPbancNo=909855&pbctNo=10096594&pbctCdtnNo=6248180"
-  },
-  {
    "id": "2023-05960-005",
    "pbctCdtnNo": 6248176,
    "name": "경기도 양주시 광적면 광석리 430-10  ",
@@ -519,10 +463,16 @@
     "source": "국토교통부 실거래가",
     "months": "2026-07~2026-12",
     "scope": "시군구·같은 지목",
-    "count": 9,
-    "medianPerSqm": 455508,
-    "medianPerPyeong": 150.6,
+    "count": 10,
+    "medianPerSqm": 452872,
+    "medianPerPyeong": 149.7,
     "examples": [
+     {
+      "date": "2026-12-23",
+      "dong": "회암동",
+      "area": 211.0,
+      "price": 95000000
+     },
      {
       "date": "2026-12-02",
       "dong": "은현면 운암리",
@@ -534,15 +484,9 @@
       "dong": "남면 신산리",
       "area": 55.33,
       "price": 62300000
-     },
-     {
-      "date": "2026-11-11",
-      "dong": "남면 상수리",
-      "area": 107.65,
-      "price": 110000000
      }
     ],
-    "estPrice": 19495762,
+    "estPrice": 19382952,
     "share": "Y"
    },
    "propertyType": "압류재산",
@@ -631,30 +575,30 @@
     "source": "국토교통부 실거래가",
     "months": "2026-07~2026-12",
     "scope": "시군구·같은 지목",
-    "count": 234,
-    "medianPerSqm": 903495,
-    "medianPerPyeong": 298.7,
+    "count": 236,
+    "medianPerSqm": 897110,
+    "medianPerPyeong": 296.6,
     "examples": [
+     {
+      "date": "2026-12-24",
+      "dong": "진접읍 내각리",
+      "area": 1729.0,
+      "price": 273400000
+     },
+     {
+      "date": "2026-12-24",
+      "dong": "진접읍 내각리",
+      "area": 747.0,
+      "price": 126600000
+     },
      {
       "date": "2026-12-21",
       "dong": "화도읍 구암리",
       "area": 129.0,
       "price": 22200000
-     },
-     {
-      "date": "2026-12-18",
-      "dong": "수동면 송천리",
-      "area": 1.0,
-      "price": 300000
-     },
-     {
-      "date": "2026-12-17",
-      "dong": "화도읍 마석우리",
-      "area": 210.0,
-      "price": 42500000
      }
     ],
-    "estPrice": 33971430,
+    "estPrice": 33731361,
     "share": "Y"
    },
    "propertyType": "압류재산",
@@ -687,9 +631,9 @@
     "source": "국토교통부 실거래가",
     "months": "2026-07~2026-12",
     "scope": "시군구·같은 지목",
-    "count": 229,
-    "medianPerSqm": 74405,
-    "medianPerPyeong": 24.6,
+    "count": 232,
+    "medianPerSqm": 75771,
+    "medianPerPyeong": 25.0,
     "examples": [
      {
       "date": "2026-12-23",
@@ -698,19 +642,19 @@
       "price": 270000000
      },
      {
-      "date": "2026-12-20",
-      "dong": "영북면 운천리",
-      "area": 1898.0,
-      "price": 43000000
+      "date": "2026-12-21",
+      "dong": "가산면 마전리",
+      "area": 669.0,
+      "price": 133000000
      },
      {
-      "date": "2026-12-19",
-      "dong": "내촌면 진목리",
-      "area": 344.0,
-      "price": 60000000
+      "date": "2026-12-21",
+      "dong": "가산면 마전리",
+      "area": 130.5,
+      "price": 17000000
      }
     ],
-    "estPrice": 12832151,
+    "estPrice": 13067700,
     "share": "Y"
    },
    "propertyType": "압류재산",
@@ -743,10 +687,16 @@
     "source": "국토교통부 실거래가",
     "months": "2026-07~2026-12",
     "scope": "같은 동",
-    "count": 9,
-    "medianPerSqm": 125000,
-    "medianPerPyeong": 41.3,
+    "count": 10,
+    "medianPerSqm": 112500,
+    "medianPerPyeong": 37.2,
     "examples": [
+     {
+      "date": "2026-12-08",
+      "dong": "천송동",
+      "area": 195.57,
+      "price": 560000
+     },
      {
       "date": "2026-11-11",
       "dong": "천송동",
@@ -758,15 +708,9 @@
       "dong": "천송동",
       "area": 5.0,
       "price": 660000
-     },
-     {
-      "date": "2026-11-11",
-      "dong": "천송동",
-      "area": 16.0,
-      "price": 2000000
      }
     ],
-    "estPrice": 114437500,
+    "estPrice": 102993750,
     "share": "Y"
    },
    "propertyType": "압류재산",
@@ -783,6 +727,62 @@
    "landArea": 915.5,
    "thumb": "https://www.onbid.co.kr/op/cm/syc/filemng/filemngprcs/FileMngPrcsController/dnldFile.do?atchFileLstNo=17101418&atchSn=2&hashCrpsNo=APJAONJNCNOIBNOKBHAJOOGOFIBJHGFBLDFCINIKIFNAOCEPJJPBNHFOIINCDDGN&downloadImageKind=THNL_NM",
    "detailUrl": "https://www.onbid.co.kr/op/cltrpbancinf/cltrdtl/CltrDtlController/mvmnCltrDtl.do?onbidCltrno=2000263&onbidPbancNo=907425&pbctNo=10096487&pbctCdtnNo=6224002"
+  },
+  {
+   "id": "2026-06487-001",
+   "pbctCdtnNo": 6223741,
+   "name": "경기도 남양주시 조안면 삼봉리 171  ",
+   "region": "경기도",
+   "district": "남양주시",
+   "dong": "조안면",
+   "lawd": "41360",
+   "use": "전",
+   "useMid": "토지",
+   "useMidId": "10100",
+   "market": {
+    "source": "국토교통부 실거래가",
+    "months": "2026-07~2026-12",
+    "scope": "시군구·같은 지목",
+    "count": 236,
+    "medianPerSqm": 897110,
+    "medianPerPyeong": 296.6,
+    "examples": [
+     {
+      "date": "2026-12-24",
+      "dong": "진접읍 내각리",
+      "area": 1729.0,
+      "price": 273400000
+     },
+     {
+      "date": "2026-12-24",
+      "dong": "진접읍 내각리",
+      "area": 747.0,
+      "price": 126600000
+     },
+     {
+      "date": "2026-12-21",
+      "dong": "화도읍 구암리",
+      "area": 129.0,
+      "price": 22200000
+     }
+    ],
+    "estPrice": 296584793,
+    "share": "Y"
+   },
+   "propertyType": "압류재산",
+   "org": "한국자산관리공사",
+   "appraisal": 82553580,
+   "minBid": 41277000,
+   "ratio": 0.5,
+   "failed": 0,
+   "bidStart": "202701041400",
+   "bidEnd": "202701061700",
+   "status": "입찰준비중",
+   "share": "Y",
+   "area": 0,
+   "landArea": 330.6,
+   "thumb": "https://www.onbid.co.kr/op/cm/syc/filemng/filemngprcs/FileMngPrcsController/dnldFile.do?atchFileLstNo=17101108&atchSn=2&hashCrpsNo=APJAONJNCNOIBNOKBHAJOOGOFIBJHGFBLDFCINIKIFNAOCEPJJPBNHFOIINCDDGN&downloadImageKind=THNL_NM",
+   "detailUrl": "https://www.onbid.co.kr/op/cltrpbancinf/cltrdtl/CltrDtlController/mvmnCltrDtl.do?onbidCltrno=2003972&onbidPbancNo=907401&pbctNo=10096525&pbctCdtnNo=6223741"
   },
   {
    "id": "2025-0600-044339",
@@ -936,30 +936,30 @@
     "source": "국토교통부 실거래가",
     "months": "2026-07~2026-12",
     "scope": "시군구·같은 지목",
-    "count": 280,
-    "medianPerSqm": 24180,
+    "count": 287,
+    "medianPerSqm": 24134,
     "medianPerPyeong": 8.0,
     "examples": [
      {
-      "date": "2026-12-23",
-      "dong": "마리면 말흘리",
-      "area": 4151.0,
-      "price": 125000000
+      "date": "2026-12-24",
+      "dong": "북상면 소정리",
+      "area": 2043.1,
+      "price": 36000000
+     },
+     {
+      "date": "2026-12-24",
+      "dong": "위천면 상천리",
+      "area": 1508.0,
+      "price": 23000000
      },
      {
       "date": "2026-12-23",
-      "dong": "마리면 말흘리",
-      "area": 4350.0,
-      "price": 131000000
-     },
-     {
-      "date": "2026-12-23",
-      "dong": "웅양면 동호리",
-      "area": 1235.0,
-      "price": 11200000
+      "dong": "북상면 월성리",
+      "area": 1828.0,
+      "price": 25000000
      }
     ],
-    "estPrice": 12138551,
+    "estPrice": 12115576,
     "share": "N"
    },
    "propertyType": "압류재산",
@@ -1032,62 +1032,6 @@
    "landArea": 2637.5,
    "thumb": "https://www.onbid.co.kr/op/cm/syc/filemng/filemngprcs/FileMngPrcsController/dnldFile.do?atchFileLstNo=17101241&atchSn=2&hashCrpsNo=APJAONJNCNOIBNOKBHAJOOGOFIBJHGFBLDFCINIKIFNAOCEPJJPBNHFOIINCDDGN&downloadImageKind=THNL_NM",
    "detailUrl": "https://www.onbid.co.kr/op/cltrpbancinf/cltrdtl/CltrDtlController/mvmnCltrDtl.do?onbidCltrno=2024670&onbidPbancNo=907410&pbctNo=10096580&pbctCdtnNo=6223443"
-  },
-  {
-   "id": "2026-15136-001",
-   "pbctCdtnNo": 6224889,
-   "name": "경상남도 양산시 하북면 지산리 504-48  ",
-   "region": "경상남도",
-   "district": "양산시",
-   "dong": "하북면",
-   "lawd": "48330",
-   "use": "답",
-   "useMid": "토지",
-   "useMidId": "10100",
-   "market": {
-    "source": "국토교통부 실거래가",
-    "months": "2026-07~2026-12",
-    "scope": "시군구·같은 지목",
-    "count": 110,
-    "medianPerSqm": 199780,
-    "medianPerPyeong": 66.0,
-    "examples": [
-     {
-      "date": "2026-12-21",
-      "dong": "상북면 좌삼리",
-      "area": 87.0,
-      "price": 30000000
-     },
-     {
-      "date": "2026-12-11",
-      "dong": "상북면 좌삼리",
-      "area": 68.2,
-      "price": 12300000
-     },
-     {
-      "date": "2026-12-11",
-      "dong": "하북면 순지리",
-      "area": 43.0,
-      "price": 3250000
-     }
-    ],
-    "estPrice": 7431833,
-    "share": "N"
-   },
-   "propertyType": "압류재산",
-   "org": "한국자산관리공사",
-   "appraisal": 18190800,
-   "minBid": 9096000,
-   "ratio": 0.5,
-   "failed": 1,
-   "bidStart": "202701041400",
-   "bidEnd": "202701061700",
-   "status": "입찰준비중",
-   "share": "N",
-   "area": 0,
-   "landArea": 37.2,
-   "thumb": "https://www.onbid.co.kr/op/cm/syc/filemng/filemngprcs/FileMngPrcsController/dnldFile.do?atchFileLstNo=17101384&atchSn=2&hashCrpsNo=APJAONJNCNOIBNOKBHAJOOGOFIBJHGFBLDFCINIKIFNAOCEPJJPBNHFOIINCDDGN&downloadImageKind=THNL_NM",
-   "detailUrl": "https://www.onbid.co.kr/op/cltrpbancinf/cltrdtl/CltrDtlController/mvmnCltrDtl.do?onbidCltrno=2035907&onbidPbancNo=907420&pbctNo=10096460&pbctCdtnNo=6224889"
   },
   {
    "id": "2026-17318-001",
@@ -1200,6 +1144,62 @@
    "landArea": 73.9047,
    "thumb": "https://www.onbid.co.kr/op/cm/syc/filemng/filemngprcs/FileMngPrcsController/dnldFile.do?atchFileLstNo=17101372&atchSn=2&hashCrpsNo=APJAONJNCNOIBNOKBHAJOOGOFIBJHGFBLDFCINIKIFNAOCEPJJPBNHFOIINCDDGN&downloadImageKind=THNL_NM",
    "detailUrl": "https://www.onbid.co.kr/op/cltrpbancinf/cltrdtl/CltrDtlController/mvmnCltrDtl.do?onbidCltrno=2011191&onbidPbancNo=907420&pbctNo=10096460&pbctCdtnNo=6224876"
+  },
+  {
+   "id": "2026-17010-006",
+   "pbctCdtnNo": 6223465,
+   "name": "경상남도 함양군 안의면 월림리 980 ",
+   "region": "경상남도",
+   "district": "함양군",
+   "dong": "안의면",
+   "lawd": "48870",
+   "use": "대지",
+   "useMid": "토지",
+   "useMidId": "10100",
+   "market": {
+    "source": "국토교통부 실거래가",
+    "months": "2026-07~2026-12",
+    "scope": "시군구 전체",
+    "count": 438,
+    "medianPerSqm": 18583,
+    "medianPerPyeong": 6.1,
+    "examples": [
+     {
+      "date": "2026-12-23",
+      "dong": "휴천면 송전리",
+      "area": 396.0,
+      "price": 3000000
+     },
+     {
+      "date": "2026-12-22",
+      "dong": "유림면 웅평리",
+      "area": 294.0,
+      "price": 20130000
+     },
+     {
+      "date": "2026-12-22",
+      "dong": "병곡면 광평리",
+      "area": 12358.0,
+      "price": 50000000
+     }
+    ],
+    "estPrice": 6820254,
+    "share": "N"
+   },
+   "propertyType": "압류재산",
+   "org": "한국자산관리공사",
+   "appraisal": 22717300,
+   "minBid": 11359000,
+   "ratio": 0.5,
+   "failed": 0,
+   "bidStart": "202701041400",
+   "bidEnd": "202701061700",
+   "status": "입찰준비중",
+   "share": "N",
+   "area": 0,
+   "landArea": 367,
+   "thumb": "https://www.onbid.co.kr/op/cm/syc/filemng/filemngprcs/FileMngPrcsController/dnldFile.do?atchFileLstNo=17101201&atchSn=2&hashCrpsNo=APJAONJNCNOIBNOKBHAJOOGOFIBJHGFBLDFCINIKIFNAOCEPJJPBNHFOIINCDDGN&downloadImageKind=THNL_NM",
+   "detailUrl": "https://www.onbid.co.kr/op/cltrpbancinf/cltrdtl/CltrDtlController/mvmnCltrDtl.do?onbidCltrno=2049706&onbidPbancNo=907410&pbctNo=10096580&pbctCdtnNo=6223465"
   },
   {
    "id": "2026-04859-002",
@@ -1353,10 +1353,16 @@
     "source": "국토교통부 실거래가",
     "months": "2026-07~2026-12",
     "scope": "시군구·같은 지목",
-    "count": 111,
-    "medianPerSqm": 16645,
-    "medianPerPyeong": 5.5,
+    "count": 117,
+    "medianPerSqm": 17604,
+    "medianPerPyeong": 5.8,
     "examples": [
+     {
+      "date": "2026-12-24",
+      "dong": "호명읍 금능리",
+      "area": 208.0,
+      "price": 10000000
+     },
      {
       "date": "2026-12-23",
       "dong": "호명읍 직산리",
@@ -1365,18 +1371,12 @@
      },
      {
       "date": "2026-12-22",
-      "dong": "감천면 돈산리",
-      "area": 7306.0,
-      "price": 100000000
-     },
-     {
-      "date": "2026-12-21",
-      "dong": "감천면 유리",
-      "area": 2012.0,
-      "price": 25500000
+      "dong": "용궁면 가야리",
+      "area": 1323.0,
+      "price": 24000000
      }
     ],
-    "estPrice": 4467670,
+    "estPrice": 4724936,
     "share": "Y"
    },
    "propertyType": "압류재산",
@@ -1409,8 +1409,8 @@
     "source": "국토교통부 실거래가",
     "months": "2026-07~2026-12",
     "scope": "시군구·같은 지목",
-    "count": 137,
-    "medianPerSqm": 70085,
+    "count": 138,
+    "medianPerSqm": 70110,
     "medianPerPyeong": 23.2,
     "examples": [
      {
@@ -1432,7 +1432,7 @@
       "price": 54000000
      }
     ],
-    "estPrice": 3322051,
+    "estPrice": 3323242,
     "share": "Y"
    },
    "propertyType": "압류재산",
@@ -1465,8 +1465,8 @@
     "source": "국토교통부 실거래가",
     "months": "2026-07~2026-12",
     "scope": "시군구·같은 지목",
-    "count": 137,
-    "medianPerSqm": 70085,
+    "count": 138,
+    "medianPerSqm": 70110,
     "medianPerPyeong": 23.2,
     "examples": [
      {
@@ -1488,7 +1488,7 @@
       "price": 54000000
      }
     ],
-    "estPrice": 11564102,
+    "estPrice": 11568250,
     "share": "Y"
    },
    "propertyType": "압류재산",
@@ -1577,7 +1577,7 @@
     "source": "국토교통부 실거래가",
     "months": "2026-07~2026-12",
     "scope": "시군구·같은 지목",
-    "count": 251,
+    "count": 253,
     "medianPerSqm": 60446,
     "medianPerPyeong": 20.0,
     "examples": [
@@ -1635,7 +1635,7 @@
    "appraisal": 180729730,
    "minBid": 89100000,
    "ratio": 0.493,
-   "failed": 1,
+   "failed": 2,
    "bidStart": "202612301000",
    "bidEnd": "202612301700",
    "status": "입찰준비중",
@@ -2090,6 +2090,33 @@
    "detailUrl": "https://www.onbid.co.kr/op/cltrpbancinf/cltrdtl/CltrDtlController/mvmnCltrDtl.do?onbidCltrno=2037963&onbidPbancNo=920802&pbctNo=10111859&pbctCdtnNo=6333290"
   },
   {
+   "id": "2026-1100-063776",
+   "pbctCdtnNo": 6334459,
+   "name": "대구광역시 수성구 지산동 761 103동 1205호 아파트",
+   "region": "대구광역시",
+   "district": "수성구",
+   "dong": "지산동",
+   "lawd": null,
+   "use": "아파트",
+   "useMid": "주거용건물",
+   "useMidId": "10200",
+   "market": null,
+   "propertyType": "기타일반재산",
+   "org": "한국은행 대구경북본부",
+   "appraisal": null,
+   "minBid": 330000000,
+   "ratio": null,
+   "failed": 1,
+   "bidStart": "202612241100",
+   "bidEnd": "202701281700",
+   "status": "입찰진행중",
+   "share": "N",
+   "area": 84.96,
+   "landArea": 47.111,
+   "thumb": "https://www.onbid.co.kr/op/cm/syc/filemng/filemngprcs/FileMngPrcsController/dnldFile.do?atchFileLstNo=17131050&atchSn=1&hashCrpsNo=PDCOMOCDKHHAMMNDEHOKIPLDFEOHLNFAKFKHLLGDHMNEIPNIHOOCMOHGPMJLBMNN&downloadImageKind=THNL_NM",
+   "detailUrl": "https://www.onbid.co.kr/op/cltrpbancinf/cltrdtl/CltrDtlController/mvmnCltrDtl.do?onbidCltrno=2081856&onbidPbancNo=920855&pbctNo=10134517&pbctCdtnNo=6334459"
+  },
+  {
    "id": "2024-17659-001",
    "pbctCdtnNo": 6275430,
    "name": "대전광역시 중구 문화동 588-27  ",
@@ -2200,12 +2227,12 @@
    "detailUrl": "https://www.onbid.co.kr/op/cltrpbancinf/cltrdtl/CltrDtlController/mvmnCltrDtl.do?onbidCltrno=2010126&onbidPbancNo=907406&pbctNo=10096505&pbctCdtnNo=6222330"
   },
   {
-   "id": "2026-01266-011",
-   "pbctCdtnNo": 6258933,
-   "name": "대전광역시 유성구 봉명동 612-2 봉명정한드리미아 제3층 제303호",
+   "id": "2026-01263-004",
+   "pbctCdtnNo": 6258940,
+   "name": "대전광역시 유성구 구암동 627-1 초롱마을아파트 제3동 제13층 제1303호",
    "region": "대전광역시",
    "district": "유성구",
-   "dong": "봉명동",
+   "dong": "구암동",
    "lawd": "30200",
    "use": "아파트",
    "useMid": "주거용건물",
@@ -2214,54 +2241,54 @@
     "source": "국토교통부 실거래가",
     "months": "2026-07~2026-12",
     "scope": "같은 동",
-    "count": 248,
-    "medianPerSqm": 3923557,
-    "medianPerPyeong": 1297.0,
+    "count": 16,
+    "medianPerSqm": 2949106,
+    "medianPerPyeong": 974.9,
     "examples": [
      {
       "date": "2026-12-23",
-      "dong": "봉명동",
-      "area": 24.624,
-      "price": 70000000
+      "dong": "구암동",
+      "area": 84.9737,
+      "price": 190000000
      },
      {
-      "date": "2026-12-22",
-      "dong": "봉명동",
-      "area": 29.64,
-      "price": 110000000
+      "date": "2026-12-21",
+      "dong": "구암동",
+      "area": 84.61,
+      "price": 210000000
      },
      {
-      "date": "2026-12-18",
-      "dong": "봉명동",
-      "area": 35.955,
-      "price": 80000000
+      "date": "2026-12-16",
+      "dong": "구암동",
+      "area": 59.34,
+      "price": 180000000
      }
     ],
-    "estPrice": 104114739,
+    "estPrice": 250585608,
     "share": "N"
    },
    "propertyType": "압류재산",
    "org": "한국자산관리공사",
-   "appraisal": 61000000,
-   "minBid": 36600000,
-   "ratio": 0.6,
-   "failed": 3,
+   "appraisal": 267000000,
+   "minBid": 240300000,
+   "ratio": 0.9,
+   "failed": 0,
    "bidStart": "202701041400",
    "bidEnd": "202701061700",
    "status": "입찰준비중",
    "share": "N",
-   "area": 26.5358,
-   "landArea": 6.0073,
-   "thumb": "https://www.onbid.co.kr/op/cm/syc/filemng/filemngprcs/FileMngPrcsController/dnldFile.do?atchFileLstNo=17118696&atchSn=2&hashCrpsNo=APJAONJNCNOIBNOKBHAJOOGOFIBJHGFBLDFCINIKIFNAOCEPJJPBNHFOIINCDDGN&downloadImageKind=THNL_NM",
-   "detailUrl": "https://www.onbid.co.kr/op/cltrpbancinf/cltrdtl/CltrDtlController/mvmnCltrDtl.do?onbidCltrno=2008617&onbidPbancNo=911254&pbctNo=10096505&pbctCdtnNo=6258933"
+   "area": 84.97,
+   "landArea": 46.1269,
+   "thumb": "https://www.onbid.co.kr/op/cm/syc/filemng/filemngprcs/FileMngPrcsController/dnldFile.do?atchFileLstNo=17118675&atchSn=2&hashCrpsNo=APJAONJNCNOIBNOKBHAJOOGOFIBJHGFBLDFCINIKIFNAOCEPJJPBNHFOIINCDDGN&downloadImageKind=THNL_NM",
+   "detailUrl": "https://www.onbid.co.kr/op/cltrpbancinf/cltrdtl/CltrDtlController/mvmnCltrDtl.do?onbidCltrno=2025309&onbidPbancNo=911254&pbctNo=10096505&pbctCdtnNo=6258940"
   },
   {
-   "id": "2026-11344-001",
-   "pbctCdtnNo": 6239844,
-   "name": "대전광역시 중구 태평동 554 쌍용예가 제106동 제16층 제1603호",
+   "id": "2026-12785-001",
+   "pbctCdtnNo": 6275444,
+   "name": "대전광역시 중구 목동 362 올리브힐 제107동 제10층 제1004호",
    "region": "대전광역시",
    "district": "중구",
-   "dong": "태평동",
+   "dong": "목동",
    "lawd": "30140",
    "use": "아파트",
    "useMid": "주거용건물",
@@ -2270,46 +2297,46 @@
     "source": "국토교통부 실거래가",
     "months": "2026-07~2026-12",
     "scope": "같은 동",
-    "count": 168,
-    "medianPerSqm": 3344075,
-    "medianPerPyeong": 1105.5,
+    "count": 132,
+    "medianPerSqm": 5268866,
+    "medianPerPyeong": 1741.8,
     "examples": [
      {
-      "date": "2026-12-22",
-      "dong": "태평동",
-      "area": 101.73,
-      "price": 420000000
+      "date": "2026-12-21",
+      "dong": "목동",
+      "area": 59.76,
+      "price": 170000000
+     },
+     {
+      "date": "2026-12-20",
+      "dong": "목동",
+      "area": 84.92,
+      "price": 453000000
      },
      {
       "date": "2026-12-19",
-      "dong": "태평동",
-      "area": 84.38,
-      "price": 270000000
-     },
-     {
-      "date": "2026-12-19",
-      "dong": "태평동",
-      "area": 60.76,
-      "price": 168000000
+      "dong": "목동",
+      "area": 84.93,
+      "price": 429500000
      }
     ],
-    "estPrice": 283949470,
-    "share": "N"
+    "estPrice": 223610679,
+    "share": "Y"
    },
    "propertyType": "압류재산",
    "org": "한국자산관리공사",
-   "appraisal": 432000000,
-   "minBid": 302400000,
-   "ratio": 0.7,
+   "appraisal": 212000000,
+   "minBid": 212000000,
+   "ratio": 1.0,
    "failed": 0,
    "bidStart": "202701041400",
    "bidEnd": "202701061700",
    "status": "입찰준비중",
-   "share": "N",
-   "area": 84.9112,
-   "landArea": 44.2999,
-   "thumb": "https://www.onbid.co.kr/op/cm/syc/filemng/filemngprcs/FileMngPrcsController/dnldFile.do?atchFileLstNo=17111232&atchSn=2&hashCrpsNo=APJAONJNCNOIBNOKBHAJOOGOFIBJHGFBLDFCINIKIFNAOCEPJJPBNHFOIINCDDGN&downloadImageKind=THNL_NM",
-   "detailUrl": "https://www.onbid.co.kr/op/cltrpbancinf/cltrdtl/CltrDtlController/mvmnCltrDtl.do?onbidCltrno=2026168&onbidPbancNo=909192&pbctNo=10096505&pbctCdtnNo=6239844"
+   "share": "Y",
+   "area": 42.44,
+   "landArea": 25.8701,
+   "thumb": "https://www.onbid.co.kr/op/cm/syc/filemng/filemngprcs/FileMngPrcsController/dnldFile.do?atchFileLstNo=17126789&atchSn=2&hashCrpsNo=APJAONJNCNOIBNOKBHAJOOGOFIBJHGFBLDFCINIKIFNAOCEPJJPBNHFOIINCDDGN&downloadImageKind=THNL_NM",
+   "detailUrl": "https://www.onbid.co.kr/op/cltrpbancinf/cltrdtl/CltrDtlController/mvmnCltrDtl.do?onbidCltrno=2031363&onbidPbancNo=913421&pbctNo=10096505&pbctCdtnNo=6275444"
   },
   {
    "id": "2026-15656-001",
@@ -2689,9 +2716,9 @@
     "source": "국토교통부 실거래가",
     "months": "2026-07~2026-12",
     "scope": "시군구 전체",
-    "count": 52,
-    "medianPerSqm": 2779361,
-    "medianPerPyeong": 918.8,
+    "count": 53,
+    "medianPerSqm": 2733864,
+    "medianPerPyeong": 903.8,
     "examples": [
      {
       "date": "2026-12-18",
@@ -2712,7 +2739,7 @@
       "price": 140000000
      }
     ],
-    "estPrice": 129657214,
+    "estPrice": 127534767,
     "share": "N"
    },
    "propertyType": "압류재산",
@@ -2828,30 +2855,30 @@
     "source": "국토교통부 실거래가",
     "months": "2026-07~2026-12",
     "scope": "시군구 전체",
-    "count": 283,
-    "medianPerSqm": 4520000,
-    "medianPerPyeong": 1494.2,
+    "count": 289,
+    "medianPerSqm": 4543333,
+    "medianPerPyeong": 1501.9,
     "examples": [
      {
-      "date": "2026-12-21",
-      "dong": "충신동",
-      "area": 6.6,
-      "price": 65000000
+      "date": "2026-12-22",
+      "dong": "부암동",
+      "area": 14.0,
+      "price": 63330000
      },
      {
-      "date": "2026-12-15",
-      "dong": "가회동",
-      "area": 5.7,
-      "price": 67660000
+      "date": "2026-12-22",
+      "dong": "부암동",
+      "area": 7.0,
+      "price": 31670000
      },
      {
-      "date": "2026-12-09",
-      "dong": "구기동",
-      "area": 99.0,
-      "price": 102900000
+      "date": "2026-12-22",
+      "dong": "부암동",
+      "area": 89.0,
+      "price": 405000000
      }
     ],
-    "estPrice": 31188000,
+    "estPrice": 31349000,
     "share": "N"
    },
    "propertyType": "압류재산",
@@ -2940,30 +2967,30 @@
     "source": "국토교통부 실거래가",
     "months": "2026-07~2026-12",
     "scope": "같은 동",
-    "count": 11,
-    "medianPerSqm": 2674000,
-    "medianPerPyeong": 884.0,
+    "count": 14,
+    "medianPerSqm": 3636363,
+    "medianPerPyeong": 1202.1,
     "examples": [
      {
-      "date": "2026-11-17",
+      "date": "2026-12-22",
       "dong": "부암동",
-      "area": 10.23,
-      "price": 8000000
+      "area": 14.0,
+      "price": 63330000
      },
      {
-      "date": "2026-11-10",
-      "dong": "부암동",
-      "area": 11.0,
-      "price": 23100000
-     },
-     {
-      "date": "2026-10-16",
+      "date": "2026-12-22",
       "dong": "부암동",
       "area": 7.0,
-      "price": 14550000
+      "price": 31670000
+     },
+     {
+      "date": "2026-12-22",
+      "dong": "부암동",
+      "area": 89.0,
+      "price": 405000000
      }
     ],
-    "estPrice": 2660630000,
+    "estPrice": 3618181818,
     "share": "N"
    },
    "propertyType": "압류재산",
@@ -3110,7 +3137,7 @@
    "appraisal": 380000000,
    "minBid": 208000000,
    "ratio": 0.547,
-   "failed": 7,
+   "failed": 8,
    "bidStart": "202612281000",
    "bidEnd": "202612281700",
    "status": "입찰준비중",
@@ -3137,7 +3164,7 @@
    "appraisal": 380000000,
    "minBid": 208000000,
    "ratio": 0.547,
-   "failed": 7,
+   "failed": 8,
    "bidStart": "202612281000",
    "bidEnd": "202612281700",
    "status": "입찰준비중",
@@ -3164,7 +3191,7 @@
    "appraisal": 234000000,
    "minBid": 128000000,
    "ratio": 0.547,
-   "failed": 7,
+   "failed": 8,
    "bidStart": "202612281000",
    "bidEnd": "202612281700",
    "status": "입찰준비중",
@@ -3245,30 +3272,30 @@
     "source": "국토교통부 실거래가",
     "months": "2026-07~2026-12",
     "scope": "시군구 전체",
-    "count": 1106,
-    "medianPerSqm": 140884,
-    "medianPerPyeong": 46.6,
+    "count": 1114,
+    "medianPerSqm": 141207,
+    "medianPerPyeong": 46.7,
     "examples": [
      {
       "date": "2026-12-22",
-      "dong": "전의면 유천리",
-      "area": 1660.0,
-      "price": 155200000
+      "dong": "금남면 영치리",
+      "area": 4893.0,
+      "price": 518000000
      },
      {
       "date": "2026-12-22",
-      "dong": "전의면 유천리",
-      "area": 661.0,
-      "price": 61800000
+      "dong": "장군면 송문리",
+      "area": 200.0,
+      "price": 30000000
      },
      {
-      "date": "2026-12-21",
-      "dong": "소정면 대곡리",
-      "area": 429.0,
-      "price": 51740000
+      "date": "2026-12-22",
+      "dong": "장군면 송문리",
+      "area": 450.0,
+      "price": 260000000
      }
     ],
-    "estPrice": 106226987,
+    "estPrice": 106470131,
     "share": "N"
    },
    "propertyType": "압류재산",
@@ -3301,10 +3328,16 @@
     "source": "국토교통부 실거래가",
     "months": "2026-07~2026-12",
     "scope": "시군구·같은 지목",
-    "count": 157,
-    "medianPerSqm": 96762,
+    "count": 159,
+    "medianPerSqm": 96764,
     "medianPerPyeong": 32.0,
     "examples": [
+     {
+      "date": "2026-12-22",
+      "dong": "금남면 영치리",
+      "area": 4893.0,
+      "price": 518000000
+     },
      {
       "date": "2026-12-22",
       "dong": "전의면 유천리",
@@ -3316,15 +3349,9 @@
       "dong": "전의면 유천리",
       "area": 661.0,
       "price": 61800000
-     },
-     {
-      "date": "2026-12-14",
-      "dong": "연동면 응암리",
-      "area": 2551.9,
-      "price": 230000000
      }
     ],
-    "estPrice": 86473494,
+    "estPrice": 86475385,
     "share": "Y"
    },
    "propertyType": "압류재산",
@@ -3357,27 +3384,27 @@
     "source": "국토교통부 실거래가",
     "months": "2026-07~2026-12",
     "scope": "시군구·같은 지목",
-    "count": 591,
+    "count": 595,
     "medianPerSqm": 141818,
     "medianPerPyeong": 46.9,
     "examples": [
      {
-      "date": "2026-12-21",
-      "dong": "소정면 대곡리",
-      "area": 429.0,
-      "price": 51740000
+      "date": "2026-12-22",
+      "dong": "장군면 송문리",
+      "area": 450.0,
+      "price": 260000000
      },
      {
-      "date": "2026-12-21",
-      "dong": "소정면 대곡리",
-      "area": 168.3,
-      "price": 20300000
+      "date": "2026-12-22",
+      "dong": "장군면 송문리",
+      "area": 60.0,
+      "price": 7000000
      },
      {
-      "date": "2026-12-21",
-      "dong": "소정면 대곡리",
-      "area": 36.3,
-      "price": 4380000
+      "date": "2026-12-22",
+      "dong": "장군면 송문리",
+      "area": 150.0,
+      "price": 23000000
      }
     ],
     "estPrice": 19712727,
@@ -3413,27 +3440,27 @@
     "source": "국토교통부 실거래가",
     "months": "2026-07~2026-12",
     "scope": "시군구·같은 지목",
-    "count": 591,
+    "count": 595,
     "medianPerSqm": 141818,
     "medianPerPyeong": 46.9,
     "examples": [
      {
-      "date": "2026-12-21",
-      "dong": "소정면 대곡리",
-      "area": 429.0,
-      "price": 51740000
+      "date": "2026-12-22",
+      "dong": "장군면 송문리",
+      "area": 450.0,
+      "price": 260000000
      },
      {
-      "date": "2026-12-21",
-      "dong": "소정면 대곡리",
-      "area": 168.3,
-      "price": 20300000
+      "date": "2026-12-22",
+      "dong": "장군면 송문리",
+      "area": 60.0,
+      "price": 7000000
      },
      {
-      "date": "2026-12-21",
-      "dong": "소정면 대곡리",
-      "area": 36.3,
-      "price": 4380000
+      "date": "2026-12-22",
+      "dong": "장군면 송문리",
+      "area": 150.0,
+      "price": 23000000
      }
     ],
     "estPrice": 43396363,
@@ -3525,30 +3552,30 @@
     "source": "국토교통부 실거래가",
     "months": "2026-07~2026-12",
     "scope": "시군구·같은 지목",
-    "count": 353,
-    "medianPerSqm": 148484,
-    "medianPerPyeong": 49.1,
+    "count": 383,
+    "medianPerSqm": 120971,
+    "medianPerPyeong": 40.0,
     "examples": [
      {
-      "date": "2026-12-18",
-      "dong": "서생면 진하리",
-      "area": 1641.89,
-      "price": 32500000
-     },
-     {
-      "date": "2026-12-17",
-      "dong": "서생면 진하리",
-      "area": 1641.89,
+      "date": "2026-12-24",
+      "dong": "상북면 등억알프스리",
+      "area": 402.69,
       "price": 30000000
      },
      {
-      "date": "2026-12-17",
-      "dong": "서생면 진하리",
-      "area": 1641.89,
-      "price": 20000000
+      "date": "2026-12-24",
+      "dong": "상북면 등억알프스리",
+      "area": 1378.67,
+      "price": 125000000
+     },
+     {
+      "date": "2026-12-24",
+      "dong": "언양읍 대곡리",
+      "area": 15153.0,
+      "price": 26800000
      }
     ],
-    "estPrice": 204013549,
+    "estPrice": 166210455,
     "share": "Y"
    },
    "propertyType": "압류재산",
@@ -3581,30 +3608,30 @@
     "source": "국토교통부 실거래가",
     "months": "2026-07~2026-12",
     "scope": "시군구·같은 지목",
-    "count": 115,
-    "medianPerSqm": 287206,
-    "medianPerPyeong": 94.9,
+    "count": 119,
+    "medianPerSqm": 285794,
+    "medianPerPyeong": 94.5,
     "examples": [
      {
-      "date": "2026-12-14",
-      "dong": "상북면 덕현리",
-      "area": 157.0,
-      "price": 32900000
+      "date": "2026-12-24",
+      "dong": "상북면 이천리",
+      "area": 1290.0,
+      "price": 46830000
      },
      {
-      "date": "2026-12-09",
-      "dong": "범서읍 구영리",
-      "area": 428.0,
-      "price": 21930000
+      "date": "2026-12-24",
+      "dong": "상북면 이천리",
+      "area": 229.0,
+      "price": 9910000
      },
      {
-      "date": "2026-12-08",
-      "dong": "청량읍 덕하리",
-      "area": 331.0,
-      "price": 64000000
+      "date": "2026-12-24",
+      "dong": "상북면 이천리",
+      "area": 1455.0,
+      "price": 52820000
      }
     ],
-    "estPrice": 24699738,
+    "estPrice": 24578299,
     "share": "N"
    },
    "propertyType": "압류재산",
@@ -3637,30 +3664,30 @@
     "source": "국토교통부 실거래가",
     "months": "2026-07~2026-12",
     "scope": "시군구·같은 지목",
-    "count": 115,
-    "medianPerSqm": 287206,
-    "medianPerPyeong": 94.9,
+    "count": 119,
+    "medianPerSqm": 285794,
+    "medianPerPyeong": 94.5,
     "examples": [
      {
-      "date": "2026-12-14",
-      "dong": "상북면 덕현리",
-      "area": 157.0,
-      "price": 32900000
+      "date": "2026-12-24",
+      "dong": "상북면 이천리",
+      "area": 1290.0,
+      "price": 46830000
      },
      {
-      "date": "2026-12-09",
-      "dong": "범서읍 구영리",
-      "area": 428.0,
-      "price": 21930000
+      "date": "2026-12-24",
+      "dong": "상북면 이천리",
+      "area": 229.0,
+      "price": 9910000
      },
      {
-      "date": "2026-12-08",
-      "dong": "청량읍 덕하리",
-      "area": 331.0,
-      "price": 64000000
+      "date": "2026-12-24",
+      "dong": "상북면 이천리",
+      "area": 1455.0,
+      "price": 52820000
      }
     ],
-    "estPrice": 140156657,
+    "estPrice": 139467561,
     "share": "N"
    },
    "propertyType": "압류재산",
@@ -3679,62 +3706,6 @@
    "detailUrl": "https://www.onbid.co.kr/op/cltrpbancinf/cltrdtl/CltrDtlController/mvmnCltrDtl.do?onbidCltrno=2034499&onbidPbancNo=909230&pbctNo=10096460&pbctCdtnNo=6240589"
   },
   {
-   "id": "2026-15138-001",
-   "pbctCdtnNo": 6205086,
-   "name": "울산광역시 중구 반구동 701-1  ",
-   "region": "울산광역시",
-   "district": "중구",
-   "dong": "반구동",
-   "lawd": "31110",
-   "use": "대지",
-   "useMid": "토지",
-   "useMidId": "10100",
-   "market": {
-    "source": "국토교통부 실거래가",
-    "months": "2026-07~2026-12",
-    "scope": "같은 동",
-    "count": 3,
-    "medianPerSqm": 1952969,
-    "medianPerPyeong": 645.6,
-    "examples": [
-     {
-      "date": "2026-12-02",
-      "dong": "반구동",
-      "area": 203.0,
-      "price": 534000000
-     },
-     {
-      "date": "2026-11-02",
-      "dong": "반구동",
-      "area": 250.9,
-      "price": 490000000
-     },
-     {
-      "date": "2026-09-17",
-      "dong": "반구동",
-      "area": 21.78,
-      "price": 16000000
-     }
-    ],
-    "estPrice": 6509832,
-    "share": "Y"
-   },
-   "propertyType": "압류재산",
-   "org": "한국자산관리공사",
-   "appraisal": 7659000,
-   "minBid": 2298000,
-   "ratio": 0.3,
-   "failed": 0,
-   "bidStart": "202701041400",
-   "bidEnd": "202701061700",
-   "status": "입찰준비중",
-   "share": "Y",
-   "area": 0,
-   "landArea": 3.3333,
-   "thumb": "https://www.onbid.co.kr/op/cm/syc/filemng/filemngprcs/FileMngPrcsController/dnldFile.do?atchFileLstNo=17093172&atchSn=2&hashCrpsNo=APJAONJNCNOIBNOKBHAJOOGOFIBJHGFBLDFCINIKIFNAOCEPJJPBNHFOIINCDDGN&downloadImageKind=THNL_NM",
-   "detailUrl": "https://www.onbid.co.kr/op/cltrpbancinf/cltrdtl/CltrDtlController/mvmnCltrDtl.do?onbidCltrno=2036087&onbidPbancNo=905818&pbctNo=10096460&pbctCdtnNo=6205086"
-  },
-  {
    "id": "2026-01954-001",
    "pbctCdtnNo": 6205059,
    "name": "울산광역시 울주군 웅촌면 대대리 산164-2  ",
@@ -3749,30 +3720,30 @@
     "source": "국토교통부 실거래가",
     "months": "2026-07~2026-12",
     "scope": "시군구·같은 지목",
-    "count": 353,
-    "medianPerSqm": 148484,
-    "medianPerPyeong": 49.1,
+    "count": 383,
+    "medianPerSqm": 120971,
+    "medianPerPyeong": 40.0,
     "examples": [
      {
-      "date": "2026-12-18",
-      "dong": "서생면 진하리",
-      "area": 1641.89,
-      "price": 32500000
-     },
-     {
-      "date": "2026-12-17",
-      "dong": "서생면 진하리",
-      "area": 1641.89,
+      "date": "2026-12-24",
+      "dong": "상북면 등억알프스리",
+      "area": 402.69,
       "price": 30000000
      },
      {
-      "date": "2026-12-17",
-      "dong": "서생면 진하리",
-      "area": 1641.89,
-      "price": 20000000
+      "date": "2026-12-24",
+      "dong": "상북면 등억알프스리",
+      "area": 1378.67,
+      "price": 125000000
+     },
+     {
+      "date": "2026-12-24",
+      "dong": "언양읍 대곡리",
+      "area": 15153.0,
+      "price": 26800000
      }
     ],
-    "estPrice": 27153424,
+    "estPrice": 22121976,
     "share": "Y"
    },
    "propertyType": "압류재산",
@@ -3847,6 +3818,62 @@
    "detailUrl": "https://www.onbid.co.kr/op/cltrpbancinf/cltrdtl/CltrDtlController/mvmnCltrDtl.do?onbidCltrno=2052761&onbidPbancNo=905818&pbctNo=10096460&pbctCdtnNo=6205150"
   },
   {
+   "id": "2026-14748-001",
+   "pbctCdtnNo": 6205082,
+   "name": "울산광역시 울주군 범서읍 두산리 754-1 ",
+   "region": "울산광역시",
+   "district": "울주군",
+   "dong": "범서읍",
+   "lawd": "31710",
+   "use": "답",
+   "useMid": "토지",
+   "useMidId": "10100",
+   "market": {
+    "source": "국토교통부 실거래가",
+    "months": "2026-07~2026-12",
+    "scope": "시군구·같은 지목",
+    "count": 337,
+    "medianPerSqm": 108259,
+    "medianPerPyeong": 35.8,
+    "examples": [
+     {
+      "date": "2026-12-24",
+      "dong": "두서면 전읍리",
+      "area": 2932.0,
+      "price": 211100000
+     },
+     {
+      "date": "2026-12-24",
+      "dong": "두서면 전읍리",
+      "area": 1336.0,
+      "price": 101540000
+     },
+     {
+      "date": "2026-12-24",
+      "dong": "두서면 전읍리",
+      "area": 1154.0,
+      "price": 81930000
+     }
+    ],
+    "estPrice": 39947874,
+    "share": "N"
+   },
+   "propertyType": "압류재산",
+   "org": "한국자산관리공사",
+   "appraisal": 130995000,
+   "minBid": 39299000,
+   "ratio": 0.3,
+   "failed": 0,
+   "bidStart": "202701041400",
+   "bidEnd": "202701061700",
+   "status": "입찰준비중",
+   "share": "N",
+   "area": 0,
+   "landArea": 369,
+   "thumb": "https://www.onbid.co.kr/op/cm/syc/filemng/filemngprcs/FileMngPrcsController/dnldFile.do?atchFileLstNo=17093282&atchSn=2&hashCrpsNo=APJAONJNCNOIBNOKBHAJOOGOFIBJHGFBLDFCINIKIFNAOCEPJJPBNHFOIINCDDGN&downloadImageKind=THNL_NM",
+   "detailUrl": "https://www.onbid.co.kr/op/cltrpbancinf/cltrdtl/CltrDtlController/mvmnCltrDtl.do?onbidCltrno=2035411&onbidPbancNo=905818&pbctNo=10096460&pbctCdtnNo=6205082"
+  },
+  {
    "id": "2026-09567-001",
    "pbctCdtnNo": 6224878,
    "name": "울산광역시 남구 신정동 1874 동문아뮤티 제4층 제416호",
@@ -3861,10 +3888,16 @@
     "source": "국토교통부 실거래가",
     "months": "2026-07~2026-12",
     "scope": "같은 동",
-    "count": 340,
-    "medianPerSqm": 6248801,
-    "medianPerPyeong": 2065.7,
+    "count": 343,
+    "medianPerSqm": 6244477,
+    "medianPerPyeong": 2064.3,
     "examples": [
+     {
+      "date": "2026-12-23",
+      "dong": "신정동",
+      "area": 135.61,
+      "price": 730000000
+     },
      {
       "date": "2026-12-22",
       "dong": "신정동",
@@ -3876,15 +3909,9 @@
       "dong": "신정동",
       "area": 128.15,
       "price": 590000000
-     },
-     {
-      "date": "2026-12-21",
-      "dong": "신정동",
-      "area": 120.6604,
-      "price": 515000000
      }
     ],
-    "estPrice": 392739072,
+    "estPrice": 392467263,
     "share": "N"
    },
    "propertyType": "압류재산",
@@ -3971,21 +3998,21 @@
     "source": "국토교통부 실거래가",
     "months": "2026-07~2026-12",
     "scope": "시군구·같은 지목",
-    "count": 72,
-    "medianPerSqm": 95993,
-    "medianPerPyeong": 31.7,
+    "count": 75,
+    "medianPerSqm": 93750,
+    "medianPerPyeong": 31.0,
     "examples": [
      {
-      "date": "2026-12-16",
-      "dong": "북도면 신도리",
-      "area": 790.0,
-      "price": 55000000
+      "date": "2026-12-23",
+      "dong": "덕적면 문갑리",
+      "area": 706.0,
+      "price": 28000000
      },
      {
-      "date": "2026-12-16",
-      "dong": "북도면 신도리",
-      "area": 998.0,
-      "price": 40000000
+      "date": "2026-12-23",
+      "dong": "덕적면 문갑리",
+      "area": 8926.0,
+      "price": 18000000
      },
      {
       "date": "2026-12-16",
@@ -3994,7 +4021,7 @@
       "price": 55000000
      }
     ],
-    "estPrice": 79338535,
+    "estPrice": 77484375,
     "share": "Y"
    },
    "propertyType": "압류재산",
@@ -4139,21 +4166,21 @@
     "source": "국토교통부 실거래가",
     "months": "2026-07~2026-12",
     "scope": "시군구·같은 지목",
-    "count": 72,
-    "medianPerSqm": 95993,
-    "medianPerPyeong": 31.7,
+    "count": 75,
+    "medianPerSqm": 93750,
+    "medianPerPyeong": 31.0,
     "examples": [
      {
-      "date": "2026-12-16",
-      "dong": "북도면 신도리",
-      "area": 790.0,
-      "price": 55000000
+      "date": "2026-12-23",
+      "dong": "덕적면 문갑리",
+      "area": 706.0,
+      "price": 28000000
      },
      {
-      "date": "2026-12-16",
-      "dong": "북도면 신도리",
-      "area": 998.0,
-      "price": 40000000
+      "date": "2026-12-23",
+      "dong": "덕적면 문갑리",
+      "area": 8926.0,
+      "price": 18000000
      },
      {
       "date": "2026-12-16",
@@ -4162,7 +4189,7 @@
       "price": 55000000
      }
     ],
-    "estPrice": 114136138,
+    "estPrice": 111468750,
     "share": "Y"
    },
    "propertyType": "압류재산",
@@ -4309,7 +4336,7 @@
    "appraisal": 244000000,
    "minBid": 140000000,
    "ratio": 0.574,
-   "failed": 24,
+   "failed": 25,
    "bidStart": "202612301000",
    "bidEnd": "202612301700",
    "status": "입찰준비중",
@@ -4336,7 +4363,7 @@
    "appraisal": 91000000,
    "minBid": 53000000,
    "ratio": 0.582,
-   "failed": 6,
+   "failed": 7,
    "bidStart": "202612301000",
    "bidEnd": "202612301700",
    "status": "입찰준비중",
@@ -4500,10 +4527,16 @@
     "source": "국토교통부 실거래가",
     "months": "2026-07~2026-12",
     "scope": "시군구·같은 지목",
-    "count": 46,
-    "medianPerSqm": 4810,
-    "medianPerPyeong": 1.6,
+    "count": 47,
+    "medianPerSqm": 4583,
+    "medianPerPyeong": 1.5,
     "examples": [
+     {
+      "date": "2026-12-22",
+      "dong": "마산면 냉천리",
+      "area": 60.0,
+      "price": 270000
+     },
      {
       "date": "2026-12-19",
       "dong": "토지면 구산리",
@@ -4515,15 +4548,9 @@
       "dong": "구례읍 봉서리",
       "area": 656.0,
       "price": 14800000
-     },
-     {
-      "date": "2026-12-10",
-      "dong": "토지면 파도리",
-      "area": 223.0,
-      "price": 5000000
      }
     ],
-    "estPrice": 39693229,
+    "estPrice": 37818700,
     "share": "Y"
    },
    "propertyType": "압류재산",
@@ -4556,30 +4583,30 @@
     "source": "국토교통부 실거래가",
     "months": "2026-07~2026-12",
     "scope": "시군구·같은 지목",
-    "count": 140,
-    "medianPerSqm": 11202,
-    "medianPerPyeong": 3.7,
+    "count": 144,
+    "medianPerSqm": 11546,
+    "medianPerPyeong": 3.8,
     "examples": [
+     {
+      "date": "2026-12-18",
+      "dong": "고금면 도남리",
+      "area": 1190.0,
+      "price": 34000000
+     },
+     {
+      "date": "2026-12-17",
+      "dong": "보길면 부황리",
+      "area": 1003.4,
+      "price": 45000000
+     },
      {
       "date": "2026-12-15",
       "dong": "금당면 육산리",
       "area": 604.0,
       "price": 4030000
-     },
-     {
-      "date": "2026-12-14",
-      "dong": "금일읍 사동리",
-      "area": 1633.0,
-      "price": 18000000
-     },
-     {
-      "date": "2026-12-10",
-      "dong": "신지면 대곡리",
-      "area": 684.0,
-      "price": 12750000
      }
     ],
-    "estPrice": 2409264,
+    "estPrice": 2483131,
     "share": "Y"
    },
    "propertyType": "압류재산",
@@ -4612,30 +4639,30 @@
     "source": "국토교통부 실거래가",
     "months": "2026-07~2026-12",
     "scope": "시군구·같은 지목",
-    "count": 294,
-    "medianPerSqm": 45338,
-    "medianPerPyeong": 15.0,
+    "count": 300,
+    "medianPerSqm": 44874,
+    "medianPerPyeong": 14.8,
     "examples": [
      {
-      "date": "2026-12-23",
-      "dong": "낙안면 평촌리",
-      "area": 2000.0,
-      "price": 92000000
+      "date": "2026-12-24",
+      "dong": "월등면 갈평리",
+      "area": 893.0,
+      "price": 27000000
      },
      {
-      "date": "2026-12-22",
-      "dong": "안풍동",
-      "area": 1759.0,
-      "price": 112580000
+      "date": "2026-12-24",
+      "dong": "월등면 갈평리",
+      "area": 543.0,
+      "price": 16400000
      },
      {
-      "date": "2026-12-22",
-      "dong": "안풍동",
-      "area": 3250.0,
-      "price": 208000000
+      "date": "2026-12-24",
+      "dong": "별량면 죽산리",
+      "area": 1651.0,
+      "price": 75000000
      }
     ],
-    "estPrice": 37374040,
+    "estPrice": 36991939,
     "share": "Y"
    },
    "propertyType": "압류재산",
@@ -4668,9 +4695,9 @@
     "source": "국토교통부 실거래가",
     "months": "2026-07~2026-12",
     "scope": "시군구·같은 지목",
-    "count": 183,
-    "medianPerSqm": 20755,
-    "medianPerPyeong": 6.9,
+    "count": 185,
+    "medianPerSqm": 20581,
+    "medianPerPyeong": 6.8,
     "examples": [
      {
       "date": "2026-12-21",
@@ -4691,7 +4718,7 @@
       "price": 7200000
      }
     ],
-    "estPrice": 16739310,
+    "estPrice": 16599204,
     "share": "Y"
    },
    "propertyType": "압류재산",
@@ -4726,7 +4753,7 @@
    "appraisal": 393000000,
    "minBid": 219000000,
    "ratio": 0.557,
-   "failed": 14,
+   "failed": 15,
    "bidStart": "202612281000",
    "bidEnd": "202612281200",
    "status": "입찰준비중",
@@ -4753,7 +4780,7 @@
    "appraisal": 393000000,
    "minBid": 219000000,
    "ratio": 0.557,
-   "failed": 14,
+   "failed": 15,
    "bidStart": "202612281000",
    "bidEnd": "202612281200",
    "status": "입찰준비중",
@@ -4780,7 +4807,7 @@
    "appraisal": 401000000,
    "minBid": 225000000,
    "ratio": 0.561,
-   "failed": 14,
+   "failed": 15,
    "bidStart": "202612281000",
    "bidEnd": "202612281200",
    "status": "입찰준비중",
@@ -4805,9 +4832,9 @@
     "source": "국토교통부 실거래가",
     "months": "2026-07~2026-12",
     "scope": "시군구·같은 지목",
-    "count": 435,
-    "medianPerSqm": 45418,
-    "medianPerPyeong": 15.0,
+    "count": 436,
+    "medianPerSqm": 45735,
+    "medianPerPyeong": 15.1,
     "examples": [
      {
       "date": "2026-12-21",
@@ -4828,7 +4855,7 @@
       "price": 57340000
      }
     ],
-    "estPrice": 1388097,
+    "estPrice": 1397787,
     "share": "Y"
    },
    "propertyType": "압류재산",
@@ -4861,27 +4888,27 @@
     "source": "국토교통부 실거래가",
     "months": "2026-07~2026-12",
     "scope": "시군구 전체",
-    "count": 483,
+    "count": 505,
     "medianPerSqm": 19243,
     "medianPerPyeong": 6.4,
     "examples": [
      {
-      "date": "2026-12-23",
-      "dong": "쌍치면 옥산리",
-      "area": 1435.0,
-      "price": 29300000
+      "date": "2026-12-24",
+      "dong": "복흥면 금월리",
+      "area": 889.0,
+      "price": 7000000
      },
      {
-      "date": "2026-12-23",
-      "dong": "팔덕면 광암리",
-      "area": 486.0,
-      "price": 10000000
+      "date": "2026-12-24",
+      "dong": "팔덕면 장안리",
+      "area": 893.0,
+      "price": 19430000
      },
      {
-      "date": "2026-12-23",
-      "dong": "동계면 유산리",
-      "area": 2034.0,
-      "price": 29000000
+      "date": "2026-12-24",
+      "dong": "팔덕면 장안리",
+      "area": 19.06,
+      "price": 140000
      }
     ],
     "estPrice": 3443232,
@@ -4917,30 +4944,30 @@
     "source": "국토교통부 실거래가",
     "months": "2026-07~2026-12",
     "scope": "시군구 전체",
-    "count": 1288,
+    "count": 1302,
     "medianPerSqm": 21176,
     "medianPerPyeong": 7.0,
     "examples": [
      {
       "date": "2026-12-23",
+      "dong": "상하면 검산리",
+      "area": 159.0,
+      "price": 4000000
+     },
+     {
+      "date": "2026-12-23",
+      "dong": "부안면 용산리",
+      "area": 147.0,
+      "price": 3000000
+     },
+     {
+      "date": "2026-12-23",
       "dong": "상하면 자룡리",
       "area": 741.0,
       "price": 20000000
-     },
-     {
-      "date": "2026-12-23",
-      "dong": "공음면 예전리",
-      "area": 2860.8,
-      "price": 44000000
-     },
-     {
-      "date": "2026-12-23",
-      "dong": "공음면 예전리",
-      "area": 1708.6,
-      "price": 26000000
      }
     ],
-    "estPrice": 6225746,
+    "estPrice": 6225844,
     "share": "N"
    },
    "propertyType": "압류재산",
@@ -5029,30 +5056,30 @@
     "source": "국토교통부 실거래가",
     "months": "2026-07~2026-12",
     "scope": "시군구·같은 지목",
-    "count": 119,
-    "medianPerSqm": 13614,
+    "count": 123,
+    "medianPerSqm": 13630,
     "medianPerPyeong": 4.5,
     "examples": [
      {
-      "date": "2026-12-23",
-      "dong": "쌍치면 옥산리",
-      "area": 56.0,
-      "price": 1180000
+      "date": "2026-12-24",
+      "dong": "복흥면 금월리",
+      "area": 889.0,
+      "price": 7000000
      },
      {
-      "date": "2026-12-23",
-      "dong": "쌍치면 옥산리",
-      "area": 350.0,
-      "price": 7410000
+      "date": "2026-12-24",
+      "dong": "인계면 가성리",
+      "area": 1750.0,
+      "price": 40000000
      },
      {
-      "date": "2026-12-21",
-      "dong": "동계면 구미리",
-      "area": 469.0,
-      "price": 10000000
+      "date": "2026-12-24",
+      "dong": "인계면 가성리",
+      "area": 1750.0,
+      "price": 40000000
      }
     ],
-    "estPrice": 10683110,
+    "estPrice": 10695456,
     "share": "Y"
    },
    "propertyType": "압류재산",
@@ -5085,9 +5112,9 @@
     "source": "국토교통부 실거래가",
     "months": "2026-07~2026-12",
     "scope": "시군구·같은 지목",
-    "count": 435,
-    "medianPerSqm": 45418,
-    "medianPerPyeong": 15.0,
+    "count": 436,
+    "medianPerSqm": 45735,
+    "medianPerPyeong": 15.1,
     "examples": [
      {
       "date": "2026-12-21",
@@ -5108,7 +5135,7 @@
       "price": 57340000
      }
     ],
-    "estPrice": 7093774,
+    "estPrice": 7143295,
     "share": "Y"
    },
    "propertyType": "압류재산",
@@ -5222,30 +5249,30 @@
     "source": "국토교통부 실거래가",
     "months": "2026-07~2026-12",
     "scope": "시군구·같은 지목",
-    "count": 292,
-    "medianPerSqm": 94330,
-    "medianPerPyeong": 31.2,
+    "count": 302,
+    "medianPerSqm": 91106,
+    "medianPerPyeong": 30.1,
     "examples": [
      {
-      "date": "2026-12-21",
-      "dong": "성산읍 수산리",
-      "area": 348.6,
-      "price": 130000000
+      "date": "2026-12-24",
+      "dong": "성산읍 신풍리",
+      "area": 3313.0,
+      "price": 201200000
      },
      {
-      "date": "2026-12-17",
-      "dong": "동홍동",
-      "area": 1564.0,
-      "price": 1182700000
+      "date": "2026-12-24",
+      "dong": "성산읍 신풍리",
+      "area": 7679.0,
+      "price": 222690000
      },
      {
-      "date": "2026-12-17",
-      "dong": "동홍동",
-      "area": 618.0,
-      "price": 467300000
+      "date": "2026-12-23",
+      "dong": "대정읍 가파리",
+      "area": 661.0,
+      "price": 35000000
      }
     ],
-    "estPrice": 12640271,
+    "estPrice": 12208300,
     "share": "Y"
    },
    "propertyType": "압류재산",
@@ -5278,30 +5305,30 @@
     "source": "국토교통부 실거래가",
     "months": "2026-07~2026-12",
     "scope": "시군구·같은 지목",
-    "count": 327,
-    "medianPerSqm": 90743,
-    "medianPerPyeong": 30.0,
+    "count": 334,
+    "medianPerSqm": 93396,
+    "medianPerPyeong": 30.9,
     "examples": [
+     {
+      "date": "2026-12-24",
+      "dong": "호근동",
+      "area": 661.0,
+      "price": 5000000
+     },
+     {
+      "date": "2026-12-23",
+      "dong": "표선면 하천리",
+      "area": 212.0,
+      "price": 77260000
+     },
      {
       "date": "2026-12-23",
       "dong": "성산읍 시흥리",
       "area": 400.0,
       "price": 200000000
-     },
-     {
-      "date": "2026-12-22",
-      "dong": "남원읍 한남리",
-      "area": 175.0,
-      "price": 11660000
-     },
-     {
-      "date": "2026-12-18",
-      "dong": "대정읍 영락리",
-      "area": 413.0,
-      "price": 75000000
      }
     ],
-    "estPrice": 100725619,
+    "estPrice": 103669991,
     "share": "Y"
    },
    "propertyType": "압류재산",
@@ -5334,30 +5361,30 @@
     "source": "국토교통부 실거래가",
     "months": "2026-07~2026-12",
     "scope": "시군구·같은 지목",
-    "count": 327,
-    "medianPerSqm": 90743,
-    "medianPerPyeong": 30.0,
+    "count": 334,
+    "medianPerSqm": 93396,
+    "medianPerPyeong": 30.9,
     "examples": [
+     {
+      "date": "2026-12-24",
+      "dong": "호근동",
+      "area": 661.0,
+      "price": 5000000
+     },
+     {
+      "date": "2026-12-23",
+      "dong": "표선면 하천리",
+      "area": 212.0,
+      "price": 77260000
+     },
      {
       "date": "2026-12-23",
       "dong": "성산읍 시흥리",
       "area": 400.0,
       "price": 200000000
-     },
-     {
-      "date": "2026-12-22",
-      "dong": "남원읍 한남리",
-      "area": 175.0,
-      "price": 11660000
-     },
-     {
-      "date": "2026-12-18",
-      "dong": "대정읍 영락리",
-      "area": 413.0,
-      "price": 75000000
      }
     ],
-    "estPrice": 135117520,
+    "estPrice": 139067223,
     "share": "N"
    },
    "propertyType": "압류재산",
@@ -5390,30 +5417,30 @@
     "source": "국토교통부 실거래가",
     "months": "2026-07~2026-12",
     "scope": "시군구·같은 지목",
-    "count": 327,
-    "medianPerSqm": 90743,
-    "medianPerPyeong": 30.0,
+    "count": 334,
+    "medianPerSqm": 93396,
+    "medianPerPyeong": 30.9,
     "examples": [
+     {
+      "date": "2026-12-24",
+      "dong": "호근동",
+      "area": 661.0,
+      "price": 5000000
+     },
+     {
+      "date": "2026-12-23",
+      "dong": "표선면 하천리",
+      "area": 212.0,
+      "price": 77260000
+     },
      {
       "date": "2026-12-23",
       "dong": "성산읍 시흥리",
       "area": 400.0,
       "price": 200000000
-     },
-     {
-      "date": "2026-12-22",
-      "dong": "남원읍 한남리",
-      "area": 175.0,
-      "price": 11660000
-     },
-     {
-      "date": "2026-12-18",
-      "dong": "대정읍 영락리",
-      "area": 413.0,
-      "price": 75000000
      }
     ],
-    "estPrice": 52510416,
+    "estPrice": 54045380,
     "share": "Y"
    },
    "propertyType": "압류재산",
@@ -5446,30 +5473,30 @@
     "source": "국토교통부 실거래가",
     "months": "2026-07~2026-12",
     "scope": "시군구·같은 지목",
-    "count": 327,
-    "medianPerSqm": 90743,
-    "medianPerPyeong": 30.0,
+    "count": 334,
+    "medianPerSqm": 93396,
+    "medianPerPyeong": 30.9,
     "examples": [
+     {
+      "date": "2026-12-24",
+      "dong": "호근동",
+      "area": 661.0,
+      "price": 5000000
+     },
+     {
+      "date": "2026-12-23",
+      "dong": "표선면 하천리",
+      "area": 212.0,
+      "price": 77260000
+     },
      {
       "date": "2026-12-23",
       "dong": "성산읍 시흥리",
       "area": 400.0,
       "price": 200000000
-     },
-     {
-      "date": "2026-12-22",
-      "dong": "남원읍 한남리",
-      "area": 175.0,
-      "price": 11660000
-     },
-     {
-      "date": "2026-12-18",
-      "dong": "대정읍 영락리",
-      "area": 413.0,
-      "price": 75000000
      }
     ],
-    "estPrice": 5989090,
+    "estPrice": 6164161,
     "share": "Y"
    },
    "propertyType": "압류재산",
@@ -5502,30 +5529,30 @@
     "source": "국토교통부 실거래가",
     "months": "2026-07~2026-12",
     "scope": "시군구·같은 지목",
-    "count": 327,
-    "medianPerSqm": 90743,
-    "medianPerPyeong": 30.0,
+    "count": 334,
+    "medianPerSqm": 93396,
+    "medianPerPyeong": 30.9,
     "examples": [
+     {
+      "date": "2026-12-24",
+      "dong": "호근동",
+      "area": 661.0,
+      "price": 5000000
+     },
+     {
+      "date": "2026-12-23",
+      "dong": "표선면 하천리",
+      "area": 212.0,
+      "price": 77260000
+     },
      {
       "date": "2026-12-23",
       "dong": "성산읍 시흥리",
       "area": 400.0,
       "price": 200000000
-     },
-     {
-      "date": "2026-12-22",
-      "dong": "남원읍 한남리",
-      "area": 175.0,
-      "price": 11660000
-     },
-     {
-      "date": "2026-12-18",
-      "dong": "대정읍 영락리",
-      "area": 413.0,
-      "price": 75000000
      }
     ],
-    "estPrice": 91016033,
+    "estPrice": 93676578,
     "share": "N"
    },
    "propertyType": "압류재산",
@@ -5560,7 +5587,7 @@
    "appraisal": 58700000,
    "minBid": 31500000,
    "ratio": 0.537,
-   "failed": 11,
+   "failed": 12,
    "bidStart": "202612281000",
    "bidEnd": "202612281600",
    "status": "입찰준비중",
@@ -5587,7 +5614,7 @@
    "appraisal": 55900000,
    "minBid": 31800000,
    "ratio": 0.569,
-   "failed": 11,
+   "failed": 12,
    "bidStart": "202612281000",
    "bidEnd": "202612281600",
    "status": "입찰준비중",
@@ -5614,7 +5641,7 @@
    "appraisal": 52600000,
    "minBid": 31900000,
    "ratio": 0.606,
-   "failed": 11,
+   "failed": 12,
    "bidStart": "202612281000",
    "bidEnd": "202612281600",
    "status": "입찰준비중",
@@ -5639,30 +5666,30 @@
     "source": "국토교통부 실거래가",
     "months": "2026-07~2026-12",
     "scope": "시군구·같은 지목",
-    "count": 91,
-    "medianPerSqm": 35112,
-    "medianPerPyeong": 11.6,
+    "count": 93,
+    "medianPerSqm": 36023,
+    "medianPerPyeong": 11.9,
     "examples": [
+     {
+      "date": "2026-12-24",
+      "dong": "덕산면 대동리",
+      "area": 987.0,
+      "price": 109500000
+     },
+     {
+      "date": "2026-12-24",
+      "dong": "덕산면 대동리",
+      "area": 5.0,
+      "price": 500000
+     },
      {
       "date": "2026-12-18",
       "dong": "광시면 마사리",
       "area": 1488.0,
       "price": 50000000
-     },
-     {
-      "date": "2026-12-14",
-      "dong": "응봉면 주령리",
-      "area": 1071.0,
-      "price": 12920000
-     },
-     {
-      "date": "2026-12-08",
-      "dong": "광시면 마사리",
-      "area": 3145.0,
-      "price": 25000000
      }
     ],
-    "estPrice": 15063442,
+    "estPrice": 15453890,
     "share": "N"
    },
    "propertyType": "압류재산",
@@ -5695,27 +5722,27 @@
     "source": "국토교통부 실거래가",
     "months": "2026-07~2026-12",
     "scope": "시군구·같은 지목",
-    "count": 377,
+    "count": 384,
     "medianPerSqm": 195675,
     "medianPerPyeong": 64.7,
     "examples": [
      {
       "date": "2026-12-23",
+      "dong": "음봉면 신휴리",
+      "area": 516.0,
+      "price": 54700000
+     },
+     {
+      "date": "2026-12-23",
+      "dong": "음봉면 신휴리",
+      "area": 1001.0,
+      "price": 106070000
+     },
+     {
+      "date": "2026-12-23",
       "dong": "도고면 향산리",
       "area": 448.4,
       "price": 31280000
-     },
-     {
-      "date": "2026-12-23",
-      "dong": "도고면 향산리",
-      "area": 386.4,
-      "price": 26920000
-     },
-     {
-      "date": "2026-12-23",
-      "dong": "도고면 향산리",
-      "area": 175.8,
-      "price": 12300000
      }
     ],
     "estPrice": 47418732,
@@ -5751,27 +5778,27 @@
     "source": "국토교통부 실거래가",
     "months": "2026-07~2026-12",
     "scope": "시군구·같은 지목",
-    "count": 377,
+    "count": 384,
     "medianPerSqm": 195675,
     "medianPerPyeong": 64.7,
     "examples": [
      {
       "date": "2026-12-23",
+      "dong": "음봉면 신휴리",
+      "area": 516.0,
+      "price": 54700000
+     },
+     {
+      "date": "2026-12-23",
+      "dong": "음봉면 신휴리",
+      "area": 1001.0,
+      "price": 106070000
+     },
+     {
+      "date": "2026-12-23",
       "dong": "도고면 향산리",
       "area": 448.4,
       "price": 31280000
-     },
-     {
-      "date": "2026-12-23",
-      "dong": "도고면 향산리",
-      "area": 386.4,
-      "price": 26920000
-     },
-     {
-      "date": "2026-12-23",
-      "dong": "도고면 향산리",
-      "area": 175.8,
-      "price": 12300000
      }
     ],
     "estPrice": 50223429,
@@ -5793,125 +5820,125 @@
    "detailUrl": "https://www.onbid.co.kr/op/cltrpbancinf/cltrdtl/CltrDtlController/mvmnCltrDtl.do?onbidCltrno=2021016&onbidPbancNo=907406&pbctNo=10096505&pbctCdtnNo=6222338"
   },
   {
-   "id": "2025-10864-003",
-   "pbctCdtnNo": 6251876,
-   "name": "충청남도 당진시 석문면 교로리 784-3  ",
+   "id": "2026-08245-001",
+   "pbctCdtnNo": 6251884,
+   "name": "충청남도 당진시 합덕읍 석우리 956  ",
    "region": "충청남도",
    "district": "당진시",
-   "dong": "석문면",
+   "dong": "합덕읍",
    "lawd": "44270",
-   "use": "임야",
+   "use": "대지",
    "useMid": "토지",
    "useMidId": "10100",
    "market": {
     "source": "국토교통부 실거래가",
     "months": "2026-07~2026-12",
-    "scope": "시군구·같은 지목",
-    "count": 818,
-    "medianPerSqm": 225811,
-    "medianPerPyeong": 74.6,
+    "scope": "시군구 전체",
+    "count": 2382,
+    "medianPerSqm": 57600,
+    "medianPerPyeong": 19.0,
     "examples": [
      {
-      "date": "2026-12-23",
-      "dong": "정미면 도산리",
-      "area": 1270.0,
-      "price": 13500000
+      "date": "2026-12-24",
+      "dong": "신평면 남산리",
+      "area": 379.0,
+      "price": 119200000
      },
      {
-      "date": "2026-12-22",
-      "dong": "송산면 금암리",
-      "area": 1553.67,
-      "price": 45000000
+      "date": "2026-12-24",
+      "dong": "신평면 남산리",
+      "area": 1.54,
+      "price": 100000
      },
      {
-      "date": "2026-12-22",
-      "dong": "송산면 금암리",
-      "area": 2909.0,
-      "price": 85000000
+      "date": "2026-12-24",
+      "dong": "신평면 남산리",
+      "area": 1.7,
+      "price": 100000
      }
     ],
-    "estPrice": 31968436,
+    "estPrice": 6825682,
     "share": "Y"
    },
    "propertyType": "압류재산",
    "org": "한국자산관리공사",
-   "appraisal": 21660420,
-   "minBid": 10831000,
+   "appraisal": 10783500,
+   "minBid": 5392000,
    "ratio": 0.5,
-   "failed": 0,
+   "failed": 1,
    "bidStart": "202701041400",
    "bidEnd": "202701061700",
    "status": "입찰준비중",
    "share": "Y",
    "area": 0,
-   "landArea": 141.5714,
-   "thumb": null,
-   "detailUrl": "https://www.onbid.co.kr/op/cltrpbancinf/cltrdtl/CltrDtlController/mvmnCltrDtl.do?onbidCltrno=2020121&onbidPbancNo=910199&pbctNo=10096505&pbctCdtnNo=6251876"
+   "landArea": 118.5,
+   "thumb": "https://www.onbid.co.kr/op/cm/syc/filemng/filemngprcs/FileMngPrcsController/dnldFile.do?atchFileLstNo=17115255&atchSn=2&hashCrpsNo=APJAONJNCNOIBNOKBHAJOOGOFIBJHGFBLDFCINIKIFNAOCEPJJPBNHFOIINCDDGN&downloadImageKind=THNL_NM",
+   "detailUrl": "https://www.onbid.co.kr/op/cltrpbancinf/cltrdtl/CltrDtlController/mvmnCltrDtl.do?onbidCltrno=2038150&onbidPbancNo=910199&pbctNo=10096505&pbctCdtnNo=6251884"
   },
   {
-   "id": "2025-10864-004",
-   "pbctCdtnNo": 6251877,
-   "name": "충청남도 당진시 석문면 교로리 784-4  ",
+   "id": "2026-15382-001",
+   "pbctCdtnNo": 6251898,
+   "name": "충청남도 공주시 정안면 고성리 111-1  ",
    "region": "충청남도",
-   "district": "당진시",
-   "dong": "석문면",
-   "lawd": "44270",
-   "use": "임야",
+   "district": "공주시",
+   "dong": "정안면",
+   "lawd": "44150",
+   "use": "대지",
    "useMid": "토지",
    "useMidId": "10100",
    "market": {
     "source": "국토교통부 실거래가",
     "months": "2026-07~2026-12",
-    "scope": "시군구·같은 지목",
-    "count": 818,
-    "medianPerSqm": 225811,
-    "medianPerPyeong": 74.6,
+    "scope": "시군구 전체",
+    "count": 1224,
+    "medianPerSqm": 45371,
+    "medianPerPyeong": 15.0,
     "examples": [
      {
+      "date": "2026-12-24",
+      "dong": "탄천면 운곡리",
+      "area": 3652.1,
+      "price": 99000000
+     },
+     {
       "date": "2026-12-23",
-      "dong": "정미면 도산리",
-      "area": 1270.0,
-      "price": 13500000
+      "dong": "신풍면 입동리",
+      "area": 929.0,
+      "price": 6000000
      },
      {
       "date": "2026-12-22",
-      "dong": "송산면 금암리",
-      "area": 1553.67,
-      "price": 45000000
-     },
-     {
-      "date": "2026-12-22",
-      "dong": "송산면 금암리",
-      "area": 2909.0,
-      "price": 85000000
+      "dong": "반포면 온천리",
+      "area": 132.5,
+      "price": 14000000
      }
     ],
-    "estPrice": 31968436,
-    "share": "Y"
+    "estPrice": 19101304,
+    "share": "N"
    },
    "propertyType": "압류재산",
    "org": "한국자산관리공사",
-   "appraisal": 21660420,
-   "minBid": 10831000,
+   "appraisal": 25681000,
+   "minBid": 12841000,
    "ratio": 0.5,
    "failed": 0,
    "bidStart": "202701041400",
    "bidEnd": "202701061700",
    "status": "입찰준비중",
-   "share": "Y",
+   "share": "N",
    "area": 0,
-   "landArea": 141.5714,
-   "thumb": null,
-   "detailUrl": "https://www.onbid.co.kr/op/cltrpbancinf/cltrdtl/CltrDtlController/mvmnCltrDtl.do?onbidCltrno=2020124&onbidPbancNo=910199&pbctNo=10096505&pbctCdtnNo=6251877"
+   "landArea": 421,
+   "thumb": "https://www.onbid.co.kr/op/cm/syc/filemng/filemngprcs/FileMngPrcsController/dnldFile.do?atchFileLstNo=17115275&atchSn=2&hashCrpsNo=APJAONJNCNOIBNOKBHAJOOGOFIBJHGFBLDFCINIKIFNAOCEPJJPBNHFOIINCDDGN&downloadImageKind=THNL_NM",
+   "detailUrl": "https://www.onbid.co.kr/op/cltrpbancinf/cltrdtl/CltrDtlController/mvmnCltrDtl.do?onbidCltrno=2061330&onbidPbancNo=910199&pbctNo=10096505&pbctCdtnNo=6251898"
   },
   {
-   "id": "2025-10864-005",
-   "pbctCdtnNo": 6251878,
-   "name": "충청남도 당진시 석문면 교로리 784-5  ",
+   "id": "2026-07862-001",
+   "pbctCdtnNo": 6251883,
+   "name": "충청남도 서산시 대산읍 기은리 459-6  ",
    "region": "충청남도",
-   "district": "당진시",
-   "dong": "석문면",
-   "lawd": "44270",
+   "district": "서산시",
+   "dong": "대산읍",
+   "lawd": "44210",
    "use": "임야",
    "useMid": "토지",
    "useMidId": "10100",
@@ -5919,36 +5946,36 @@
     "source": "국토교통부 실거래가",
     "months": "2026-07~2026-12",
     "scope": "시군구·같은 지목",
-    "count": 818,
-    "medianPerSqm": 225811,
-    "medianPerPyeong": 74.6,
+    "count": 292,
+    "medianPerSqm": 52211,
+    "medianPerPyeong": 17.3,
     "examples": [
      {
-      "date": "2026-12-23",
-      "dong": "정미면 도산리",
-      "area": 1270.0,
-      "price": 13500000
+      "date": "2026-12-21",
+      "dong": "음암면 탑곡리",
+      "area": 2160.0,
+      "price": 60000000
      },
      {
-      "date": "2026-12-22",
-      "dong": "송산면 금암리",
-      "area": 1553.67,
-      "price": 45000000
+      "date": "2026-12-20",
+      "dong": "부석면 월계리",
+      "area": 1090.0,
+      "price": 24300000
      },
      {
-      "date": "2026-12-22",
-      "dong": "송산면 금암리",
-      "area": 2909.0,
-      "price": 85000000
+      "date": "2026-12-17",
+      "dong": "오남동",
+      "area": 4734.0,
+      "price": 379600000
      }
     ],
-    "estPrice": 31968436,
+    "estPrice": 34511781,
     "share": "Y"
    },
    "propertyType": "압류재산",
    "org": "한국자산관리공사",
-   "appraisal": 21660420,
-   "minBid": 10831000,
+   "appraisal": 35033000,
+   "minBid": 17517000,
    "ratio": 0.5,
    "failed": 0,
    "bidStart": "202701041400",
@@ -5956,9 +5983,9 @@
    "status": "입찰준비중",
    "share": "Y",
    "area": 0,
-   "landArea": 141.5714,
-   "thumb": null,
-   "detailUrl": "https://www.onbid.co.kr/op/cltrpbancinf/cltrdtl/CltrDtlController/mvmnCltrDtl.do?onbidCltrno=2020126&onbidPbancNo=910199&pbctNo=10096505&pbctCdtnNo=6251878"
+   "landArea": 661,
+   "thumb": "https://www.onbid.co.kr/op/cm/syc/filemng/filemngprcs/FileMngPrcsController/dnldFile.do?atchFileLstNo=17115263&atchSn=2&hashCrpsNo=APJAONJNCNOIBNOKBHAJOOGOFIBJHGFBLDFCINIKIFNAOCEPJJPBNHFOIINCDDGN&downloadImageKind=THNL_NM",
+   "detailUrl": "https://www.onbid.co.kr/op/cltrpbancinf/cltrdtl/CltrDtlController/mvmnCltrDtl.do?onbidCltrno=2020178&onbidPbancNo=910199&pbctNo=10096505&pbctCdtnNo=6251883"
   },
   {
    "id": "2026-1200-070692",
@@ -5988,6 +6015,33 @@
    "detailUrl": "https://www.onbid.co.kr/op/cltrpbancinf/cltrdtl/CltrDtlController/mvmnCltrDtl.do?onbidCltrno=2091617&onbidPbancNo=919989&pbctNo=10132549&pbctCdtnNo=6328303"
   },
   {
+   "id": "2025-1100-079508",
+   "pbctCdtnNo": 6300124,
+   "name": "충청남도 보령시 오천면 원산도리 193 외 토지 및 건물",
+   "region": "충청남도",
+   "district": "보령시",
+   "dong": "오천면",
+   "lawd": "44180",
+   "use": "단독주택",
+   "useMid": "주거용건물",
+   "useMidId": "10200",
+   "market": null,
+   "propertyType": "기타일반재산",
+   "org": "주식회사 하나자산신탁",
+   "appraisal": 1006447200,
+   "minBid": 681000000,
+   "ratio": 0.677,
+   "failed": 7,
+   "bidStart": "202612290900",
+   "bidEnd": "202701051700",
+   "status": "입찰준비중",
+   "share": "N",
+   "area": 322.59,
+   "landArea": 426,
+   "thumb": "https://www.onbid.co.kr/op/cm/syc/filemng/filemngprcs/FileMngPrcsController/dnldFile.do?atchFileLstNo=16578637&atchSn=1&hashCrpsNo=GAEMLEOJHMODJCDJDKMBGDGDKMOEGLJGMGNOENCHJFGGONFONJJBABDEJMABODPB&downloadImageKind=THNL_NM",
+   "detailUrl": "https://www.onbid.co.kr/op/cltrpbancinf/cltrdtl/CltrDtlController/mvmnCltrDtl.do?onbidCltrno=1944793&onbidPbancNo=916041&pbctNo=10124337&pbctCdtnNo=6300124"
+  },
+  {
    "id": "2024-05660-003",
    "pbctCdtnNo": 6239813,
    "name": "충청남도 천안시 동남구 성황동 8-27 , 8-27 제1호",
@@ -6015,89 +6069,6 @@
    "detailUrl": "https://www.onbid.co.kr/op/cltrpbancinf/cltrdtl/CltrDtlController/mvmnCltrDtl.do?onbidCltrno=2021303&onbidPbancNo=909192&pbctNo=10096505&pbctCdtnNo=6239813"
   },
   {
-   "id": "2026-05737-006",
-   "pbctCdtnNo": 6239834,
-   "name": "충청남도 청양군 정산면 해남리 239 ",
-   "region": "충청남도",
-   "district": "청양군",
-   "dong": "정산면",
-   "lawd": "44790",
-   "use": "단독주택",
-   "useMid": "주거용건물",
-   "useMidId": "10200",
-   "market": null,
-   "propertyType": "압류재산",
-   "org": "한국자산관리공사",
-   "appraisal": 36779200,
-   "minBid": 25746000,
-   "ratio": 0.7,
-   "failed": 0,
-   "bidStart": "202701041400",
-   "bidEnd": "202701061700",
-   "status": "입찰준비중",
-   "share": "Y",
-   "area": 30.6066,
-   "landArea": 220,
-   "thumb": "https://www.onbid.co.kr/op/cm/syc/filemng/filemngprcs/FileMngPrcsController/dnldFile.do?atchFileLstNo=17111238&atchSn=2&hashCrpsNo=APJAONJNCNOIBNOKBHAJOOGOFIBJHGFBLDFCINIKIFNAOCEPJJPBNHFOIINCDDGN&downloadImageKind=THNL_NM",
-   "detailUrl": "https://www.onbid.co.kr/op/cltrpbancinf/cltrdtl/CltrDtlController/mvmnCltrDtl.do?onbidCltrno=2033226&onbidPbancNo=909192&pbctNo=10096505&pbctCdtnNo=6239834"
-  },
-  {
-   "id": "2025-0400-019903",
-   "pbctCdtnNo": 6269912,
-   "name": "충청북도 제천시 봉양읍 삼거리 산 190-1 임야",
-   "region": "충청북도",
-   "district": "제천시",
-   "dong": "봉양읍",
-   "lawd": "43150",
-   "use": "임야",
-   "useMid": "토지",
-   "useMidId": "10100",
-   "market": {
-    "source": "국토교통부 실거래가",
-    "months": "2026-07~2026-12",
-    "scope": "시군구·같은 지목",
-    "count": 113,
-    "medianPerSqm": 7853,
-    "medianPerPyeong": 2.6,
-    "examples": [
-     {
-      "date": "2026-12-23",
-      "dong": "수산면 괴곡리",
-      "area": 1068.0,
-      "price": 1000000
-     },
-     {
-      "date": "2026-12-18",
-      "dong": "백운면 원월리",
-      "area": 568.0,
-      "price": 8600000
-     },
-     {
-      "date": "2026-12-11",
-      "dong": "신월동",
-      "area": 116.0,
-      "price": 10500000
-     }
-    ],
-    "estPrice": 155772047,
-    "share": "N"
-   },
-   "propertyType": "기타일반재산",
-   "org": "옥천군산림조합",
-   "appraisal": 1158534600,
-   "minBid": 615692786,
-   "ratio": 0.531,
-   "failed": 49,
-   "bidStart": "202612211000",
-   "bidEnd": "202612241600",
-   "status": "입찰진행중",
-   "share": "N",
-   "area": null,
-   "landArea": 19835,
-   "thumb": "https://www.onbid.co.kr/op/cm/syc/filemng/filemngprcs/FileMngPrcsController/dnldFile.do?atchFileLstNo=15960905&atchSn=2&hashCrpsNo=CFIIOFHFPCPHAACHDKHABFAMAFHKFJILOMNFLEPBEIJJBBODIODFMFPKMJKABLPE&downloadImageKind=THNL_NM",
-   "detailUrl": "https://www.onbid.co.kr/op/cltrpbancinf/cltrdtl/CltrDtlController/mvmnCltrDtl.do?onbidCltrno=1871534&onbidPbancNo=912214&pbctNo=10115955&pbctCdtnNo=6269912"
-  },
-  {
    "id": "2026-12734-001",
    "pbctCdtnNo": 6254567,
    "name": "충청북도 충주시 살미면 세성리 산30-1  ",
@@ -6112,10 +6083,16 @@
     "source": "국토교통부 실거래가",
     "months": "2026-07~2026-12",
     "scope": "시군구·같은 지목",
-    "count": 121,
-    "medianPerSqm": 19005,
+    "count": 125,
+    "medianPerSqm": 19022,
     "medianPerPyeong": 6.3,
     "examples": [
+     {
+      "date": "2026-12-22",
+      "dong": "수안보면 사문리",
+      "area": 6744.0,
+      "price": 12000000
+     },
      {
       "date": "2026-12-18",
       "dong": "동량면 대전리",
@@ -6127,15 +6104,9 @@
       "dong": "동량면 대전리",
       "area": 1427.0,
       "price": 4380000
-     },
-     {
-      "date": "2026-12-16",
-      "dong": "중앙탑면 용전리",
-      "area": 1427.0,
-      "price": 214050000
      }
     ],
-    "estPrice": 51885964,
+    "estPrice": 51932045,
     "share": "Y"
    },
    "propertyType": "압류재산",
@@ -6280,30 +6251,30 @@
     "source": "국토교통부 실거래가",
     "months": "2026-07~2026-12",
     "scope": "시군구·같은 지목",
-    "count": 164,
-    "medianPerSqm": 88159,
-    "medianPerPyeong": 29.1,
+    "count": 172,
+    "medianPerSqm": 90723,
+    "medianPerPyeong": 30.0,
     "examples": [
      {
-      "date": "2026-12-18",
-      "dong": "생극면 차평리",
-      "area": 23557.0,
-      "price": 70000000
+      "date": "2026-12-23",
+      "dong": "대소읍 수태리",
+      "area": 62.24,
+      "price": 6060000
      },
      {
-      "date": "2026-12-18",
-      "dong": "생극면 차평리",
-      "area": 1526.0,
-      "price": 5000000
+      "date": "2026-12-23",
+      "dong": "대소읍 수태리",
+      "area": 81.19,
+      "price": 7900000
      },
      {
-      "date": "2026-12-18",
-      "dong": "생극면 차평리",
-      "area": 6221.0,
-      "price": 30000000
+      "date": "2026-12-23",
+      "dong": "대소읍 수태리",
+      "area": 12.67,
+      "price": 1230000
      }
     ],
-    "estPrice": 835584660,
+    "estPrice": 859888243,
     "share": "Y"
    },
    "propertyType": "압류재산",
@@ -6322,6 +6293,33 @@
    "detailUrl": "https://www.onbid.co.kr/op/cltrpbancinf/cltrdtl/CltrDtlController/mvmnCltrDtl.do?onbidCltrno=1939591&onbidPbancNo=920767&pbctNo=10113726&pbctCdtnNo=6332268"
   },
   {
+   "id": "2026-0300-006845",
+   "pbctCdtnNo": 6323767,
+   "name": "충청북도 청주시 상당구 수동 87-2 대지",
+   "region": "충청북도",
+   "district": "청주시 상당구",
+   "dong": "수동",
+   "lawd": null,
+   "use": "대지",
+   "useMid": "토지",
+   "useMidId": "10100",
+   "market": null,
+   "propertyType": "기타일반재산",
+   "org": "조은새마을금고",
+   "appraisal": 323055000,
+   "minBid": 193833000,
+   "ratio": 0.6,
+   "failed": 5,
+   "bidStart": "202612291000",
+   "bidEnd": "202612311700",
+   "status": "입찰준비중",
+   "share": "N",
+   "area": null,
+   "landArea": 239.3,
+   "thumb": "https://www.onbid.co.kr/op/cm/syc/filemng/filemngprcs/FileMngPrcsController/dnldFile.do?atchFileLstNo=16957404&atchSn=1&hashCrpsNo=JFDAGEDFACAAHEDOBOOOIKIEAKMCMFJJBJGEFMILCFJCNOKEELOLHIOLBOOIPCLH&downloadImageKind=THNL_NM",
+   "detailUrl": "https://www.onbid.co.kr/op/cltrpbancinf/cltrdtl/CltrDtlController/mvmnCltrDtl.do?onbidCltrno=1983731&onbidPbancNo=919269&pbctNo=10131071&pbctCdtnNo=6323767"
+  },
+  {
    "id": "2024-17496-007",
    "pbctCdtnNo": 6332265,
    "name": "충청북도 진천군 덕산읍 용몽리 331-8  ",
@@ -6336,10 +6334,16 @@
     "source": "국토교통부 실거래가",
     "months": "2026-07~2026-12",
     "scope": "시군구·같은 지목",
-    "count": 186,
+    "count": 188,
     "medianPerSqm": 50000,
     "medianPerPyeong": 16.5,
     "examples": [
+     {
+      "date": "2026-12-23",
+      "dong": "덕산읍 산수리",
+      "area": 4078.8,
+      "price": 214000000
+     },
      {
       "date": "2026-12-22",
       "dong": "초평면 중석리",
@@ -6351,12 +6355,6 @@
       "dong": "이월면 사곡리",
       "area": 1536.0,
       "price": 55680000
-     },
-     {
-      "date": "2026-12-17",
-      "dong": "진천읍 사석리",
-      "area": 73.0,
-      "price": 4500000
      }
     ],
     "estPrice": 4300000,
@@ -6392,30 +6390,30 @@
     "source": "국토교통부 실거래가",
     "months": "2026-07~2026-12",
     "scope": "시군구 전체",
-    "count": 366,
-    "medianPerSqm": 1534399,
-    "medianPerPyeong": 507.2,
+    "count": 372,
+    "medianPerSqm": 1523761,
+    "medianPerPyeong": 503.7,
     "examples": [
+     {
+      "date": "2026-12-24",
+      "dong": "대소읍 태생리",
+      "area": 40.8,
+      "price": 51000000
+     },
+     {
+      "date": "2026-12-24",
+      "dong": "금왕읍 금석리",
+      "area": 84.9345,
+      "price": 180000000
+     },
      {
       "date": "2026-12-23",
       "dong": "금왕읍 금석리",
       "area": 84.9879,
       "price": 227000000
-     },
-     {
-      "date": "2026-12-21",
-      "dong": "대소읍 태생리",
-      "area": 59.94,
-      "price": 57000000
-     },
-     {
-      "date": "2026-12-21",
-      "dong": "대소읍 소석리",
-      "area": 74.8524,
-      "price": 155000000
      }
     ],
-    "estPrice": 74670029,
+    "estPrice": 74152348,
     "share": "N"
    },
    "propertyType": "압류재산",
@@ -6448,30 +6446,30 @@
     "source": "국토교통부 실거래가",
     "months": "2026-07~2026-12",
     "scope": "시군구 전체",
-    "count": 366,
-    "medianPerSqm": 1534399,
-    "medianPerPyeong": 507.2,
+    "count": 372,
+    "medianPerSqm": 1523761,
+    "medianPerPyeong": 503.7,
     "examples": [
+     {
+      "date": "2026-12-24",
+      "dong": "대소읍 태생리",
+      "area": 40.8,
+      "price": 51000000
+     },
+     {
+      "date": "2026-12-24",
+      "dong": "금왕읍 금석리",
+      "area": 84.9345,
+      "price": 180000000
+     },
      {
       "date": "2026-12-23",
       "dong": "금왕읍 금석리",
       "area": 84.9879,
       "price": 227000000
-     },
-     {
-      "date": "2026-12-21",
-      "dong": "대소읍 태생리",
-      "area": 59.94,
-      "price": 57000000
-     },
-     {
-      "date": "2026-12-21",
-      "dong": "대소읍 소석리",
-      "area": 74.8524,
-      "price": 155000000
      }
     ],
-    "estPrice": 74670029,
+    "estPrice": 74152348,
     "share": "N"
    },
    "propertyType": "압류재산",
@@ -6504,30 +6502,30 @@
     "source": "국토교통부 실거래가",
     "months": "2026-07~2026-12",
     "scope": "시군구 전체",
-    "count": 366,
-    "medianPerSqm": 1534399,
-    "medianPerPyeong": 507.2,
+    "count": 372,
+    "medianPerSqm": 1523761,
+    "medianPerPyeong": 503.7,
     "examples": [
+     {
+      "date": "2026-12-24",
+      "dong": "대소읍 태생리",
+      "area": 40.8,
+      "price": 51000000
+     },
+     {
+      "date": "2026-12-24",
+      "dong": "금왕읍 금석리",
+      "area": 84.9345,
+      "price": 180000000
+     },
      {
       "date": "2026-12-23",
       "dong": "금왕읍 금석리",
       "area": 84.9879,
       "price": 227000000
-     },
-     {
-      "date": "2026-12-21",
-      "dong": "대소읍 태생리",
-      "area": 59.94,
-      "price": 57000000
-     },
-     {
-      "date": "2026-12-21",
-      "dong": "대소읍 소석리",
-      "area": 74.8524,
-      "price": 155000000
      }
     ],
-    "estPrice": 74670029,
+    "estPrice": 74152348,
     "share": "N"
    },
    "propertyType": "압류재산",
@@ -6548,112 +6546,112 @@
  ],
  "excludedExamples": [
   {
-   "id": "2026-1200-069462",
-   "pbctCdtnNo": 6320557,
-   "name": "부산광역시 수영구 남천동 323 119호 , 120호 근린생활시설",
-   "region": "부산광역시",
-   "district": "수영구",
-   "dong": "남천동",
-   "lawd": "26500",
+   "id": "2026-0100-101525",
+   "pbctCdtnNo": 6328634,
+   "name": "인천광역시 서구 봉오대로 270, 301동 106호 (가정동, 루원시티2차 SK Leaders' VIEW)",
+   "region": "인천광역시",
+   "district": "서해구",
+   "dong": "가정동",
+   "lawd": "28260",
    "use": "근린생활시설",
    "useMid": "상가용및업무용건물",
    "useMidId": "10300",
    "market": null,
    "propertyType": "기타일반재산",
-   "org": "주식회사 코람코자산신탁",
-   "appraisal": null,
-   "minBid": 1456218000,
-   "ratio": null,
-   "failed": 1,
-   "bidStart": "202612241000",
-   "bidEnd": "202612241100",
+   "org": "신영부동산신탁(주)",
+   "appraisal": 501000000,
+   "minBid": 405000000,
+   "ratio": 0.808,
+   "failed": 33,
+   "bidStart": "202612280900",
+   "bidEnd": "202612280930",
    "status": "입찰준비중",
    "share": "N",
-   "area": 122.46,
+   "area": 39.77,
    "landArea": null,
-   "thumb": "https://www.onbid.co.kr/op/cm/syc/filemng/filemngprcs/FileMngPrcsController/dnldFile.do?atchFileLstNo=17144463&atchSn=1&hashCrpsNo=MBKNMAEJMGJPEBBHBCMPJIKHFBIAKOPEKJHBFBLHIBIFDPJDHKHGMMBNKJIHHHHN&downloadImageKind=THNL_NM",
-   "detailUrl": "https://www.onbid.co.kr/op/cltrpbancinf/cltrdtl/CltrDtlController/mvmnCltrDtl.do?onbidCltrno=2089908&onbidPbancNo=918697&pbctNo=10129863&pbctCdtnNo=6320557"
+   "thumb": "https://www.onbid.co.kr/op/cm/syc/filemng/filemngprcs/FileMngPrcsController/dnldFile.do?atchFileLstNo=16803990&atchSn=1&hashCrpsNo=DEMCOHNNDKLKFLLKFHLPAKPNFJLCPKJBDPLGOKBMAMNFBMIMCDOFLNICLNKHALAJ&downloadImageKind=THNL_NM",
+   "detailUrl": "https://www.onbid.co.kr/op/cltrpbancinf/cltrdtl/CltrDtlController/mvmnCltrDtl.do?onbidCltrno=1968541&onbidPbancNo=920113&pbctNo=10132781&pbctCdtnNo=6328634"
   },
   {
-   "id": "2026-1000-059191",
-   "pbctCdtnNo": 6262378,
-   "name": "부산광역시 사하구 하단동 618-11 외 902호 오피스텔",
-   "region": "부산광역시",
-   "district": "사하구",
-   "dong": "하단동",
+   "id": "2026-1100-065920",
+   "pbctCdtnNo": 6311582,
+   "name": "강원특별자치도 원주시 우산동 86-1 원주퍼스티지더올림 701호 오피스텔",
+   "region": "강원특별자치도",
+   "district": "원주시",
+   "dong": "우산동",
    "lawd": null,
    "use": "오피스텔",
    "useMid": "용도복합용건물",
    "useMidId": "10500",
    "market": null,
    "propertyType": "기타일반재산",
-   "org": "주식회사 무궁화신탁",
-   "appraisal": 351000000,
-   "minBid": 225800000,
-   "ratio": 0.643,
-   "failed": 5,
-   "bidStart": "202612241000",
-   "bidEnd": "202612241600",
+   "org": "주식회사 코람코자산신탁",
+   "appraisal": 89000000,
+   "minBid": 91548800,
+   "ratio": 1.029,
+   "failed": 3,
+   "bidStart": "202612280900",
+   "bidEnd": "202612281100",
    "status": "입찰준비중",
    "share": "N",
-   "area": 64.38,
-   "landArea": null,
-   "thumb": "https://www.onbid.co.kr/op/cm/syc/filemng/filemngprcs/FileMngPrcsController/dnldFile.do?atchFileLstNo=17120014&atchSn=1&hashCrpsNo=JDEBHIPAJJEIOFGKJBHGOBOCJHAFPALIJBKMKEOPGPLMOFLHAFINBFKBMMBFEPDA&downloadImageKind=THNL_NM",
-   "detailUrl": "https://www.onbid.co.kr/op/cltrpbancinf/cltrdtl/CltrDtlController/mvmnCltrDtl.do?onbidCltrno=2074172&onbidPbancNo=911496&pbctNo=10114252&pbctCdtnNo=6262378"
+   "area": 19.91,
+   "landArea": 4.8859,
+   "thumb": "https://www.onbid.co.kr/op/cm/syc/filemng/filemngprcs/FileMngPrcsController/dnldFile.do?atchFileLstNo=17136778&atchSn=1&hashCrpsNo=BAEGNILOJIIOJHLKHNOFMPCHGILIHBJFDCKGNJPIJEBOCNIOGGAJCPBOKGGFNOPP&downloadImageKind=THNL_NM",
+   "detailUrl": "https://www.onbid.co.kr/op/cltrpbancinf/cltrdtl/CltrDtlController/mvmnCltrDtl.do?onbidCltrno=2085245&onbidPbancNo=916816&pbctNo=10127286&pbctCdtnNo=6311582"
   },
   {
-   "id": "2026-1200-069445",
-   "pbctCdtnNo": 6320508,
-   "name": "부산광역시 해운대구 우동 545-1 토지",
-   "region": "부산광역시",
-   "district": "해운대구",
-   "dong": "우동",
+   "id": "2024-0300-019763",
+   "pbctCdtnNo": 6302599,
+   "name": "전라남도 여수시 웅천동 1868-6",
+   "region": "전남광주통합특별시",
+   "district": "여수시",
+   "dong": "웅천동",
    "lawd": null,
-   "use": "주차장",
+   "use": "대지",
    "useMid": "토지",
    "useMidId": "10100",
    "market": null,
    "propertyType": "기타일반재산",
-   "org": "대신자산신탁 주식회사",
-   "appraisal": 0,
-   "minBid": 102905000000,
-   "ratio": null,
-   "failed": 1,
-   "bidStart": "202612240900",
-   "bidEnd": "202612241100",
+   "org": "신영부동산신탁(주)",
+   "appraisal": 19818625000,
+   "minBid": 16790000000,
+   "ratio": 0.847,
+   "failed": 16,
+   "bidStart": "202612280900",
+   "bidEnd": "202612281000",
    "status": "입찰준비중",
    "share": "N",
    "area": null,
-   "landArea": 331.2,
-   "thumb": "https://www.onbid.co.kr/op/cm/syc/filemng/filemngprcs/FileMngPrcsController/dnldFile.do?atchFileLstNo=17144373&atchSn=1&hashCrpsNo=FOOJCBDCAHKCIEAEGOFGJIJEPBBJLOEKKADPPIEJHMAJIFCPGMFDKEFBGGPINPEL&downloadImageKind=THNL_NM",
-   "detailUrl": "https://www.onbid.co.kr/op/cltrpbancinf/cltrdtl/CltrDtlController/mvmnCltrDtl.do?onbidCltrno=2089882&onbidPbancNo=918641&pbctNo=10129771&pbctCdtnNo=6320508"
+   "landArea": 4137.5,
+   "thumb": "https://www.onbid.co.kr/op/cm/syc/filemng/filemngprcs/FileMngPrcsController/dnldFile.do?atchFileLstNo=14891427&atchSn=3&hashCrpsNo=JPLDDBMJILIJLDHINIGFAKGDODFNKJEJKNHDNAKPOJBOLNFEBLIHEPPNOKDPFNGI&downloadImageKind=THNL_NM",
+   "detailUrl": "https://www.onbid.co.kr/op/cltrpbancinf/cltrdtl/CltrDtlController/mvmnCltrDtl.do?onbidCltrno=1758487&onbidPbancNo=916383&pbctNo=10124981&pbctCdtnNo=6302599"
   },
   {
-   "id": "2026-1200-067954",
-   "pbctCdtnNo": 6322587,
-   "name": "서울특별시 구로구 고척동 85-15 지상 하이큐브구로 18층 공장시설",
-   "region": "서울특별시",
-   "district": "구로구",
-   "dong": "고척동",
+   "id": "2026-1000-056466",
+   "pbctCdtnNo": 6302276,
+   "name": "충청남도 서산시 성연면 일람리 1103 제5층 제501호 주차장",
+   "region": "충청남도",
+   "district": "서산시",
+   "dong": "성연면",
    "lawd": null,
-   "use": "공장시설",
+   "use": "자동차관련시설",
    "useMid": "산업용및기타특수용건물",
    "useMidId": "10400",
    "market": null,
    "propertyType": "기타일반재산",
-   "org": "신한자산신탁 주식회사",
-   "appraisal": 10658000000,
-   "minBid": 9294400000,
-   "ratio": 0.872,
-   "failed": 4,
-   "bidStart": "202612241000",
-   "bidEnd": "202612241600",
+   "org": "교보자산신탁(주)",
+   "appraisal": 1968000000,
+   "minBid": 1040000000,
+   "ratio": 0.528,
+   "failed": 7,
+   "bidStart": "202612281000",
+   "bidEnd": "202612281700",
    "status": "입찰준비중",
    "share": "N",
-   "area": 775.11,
-   "landArea": null,
-   "thumb": "https://www.onbid.co.kr/op/cm/syc/filemng/filemngprcs/FileMngPrcsController/dnldFile.do?atchFileLstNo=17140594&atchSn=1&hashCrpsNo=LFEDHMEAIMPBEHHBAPJOLDBMJABDLCNBCKOJEAHONJCCAHBLKAJCMLLGACMKOGFE&downloadImageKind=THNL_NM",
-   "detailUrl": "https://www.onbid.co.kr/op/cltrpbancinf/cltrdtl/CltrDtlController/mvmnCltrDtl.do?onbidCltrno=2087946&onbidPbancNo=919098&pbctNo=10130756&pbctCdtnNo=6322587"
+   "area": 510.21,
+   "landArea": 182.6556,
+   "thumb": null,
+   "detailUrl": "https://www.onbid.co.kr/op/cltrpbancinf/cltrdtl/CltrDtlController/mvmnCltrDtl.do?onbidCltrno=2068896&onbidPbancNo=916240&pbctNo=10124747&pbctCdtnNo=6302276"
   }
  ]
 }
