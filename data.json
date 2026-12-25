@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-25",
+ "fetchedAt": "2026-12-26",
  "source": "온비드 부동산 물건목록 OpenAPI (공공데이터포털 15157207)",
  "candidates": [
   {
@@ -2297,9 +2297,9 @@
     "source": "국토교통부 실거래가",
     "months": "2026-07~2026-12",
     "scope": "같은 동",
-    "count": 132,
-    "medianPerSqm": 5268866,
-    "medianPerPyeong": 1741.8,
+    "count": 131,
+    "medianPerSqm": 5285099,
+    "medianPerPyeong": 1747.1,
     "examples": [
      {
       "date": "2026-12-21",
@@ -2320,7 +2320,7 @@
       "price": 429500000
      }
     ],
-    "estPrice": 223610679,
+    "estPrice": 224299624,
     "share": "Y"
    },
    "propertyType": "압류재산",
