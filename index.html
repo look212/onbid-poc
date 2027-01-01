@@ -176,6 +176,28 @@ dialog::backdrop{background:rgba(12,20,14,.55);backdrop-filter:blur(2px)}
   .sortwrap{margin-left:0}
   .stat{min-width:calc(50% - 6px)}
 }
+
+/* ---------- signup ---------- */
+.signup{margin-bottom:22px;border:1.5px solid #a7c796;background:linear-gradient(180deg,#f2f8ea,#fff)}
+.signup h2{font-size:19px;margin:0 0 6px}
+.signup .lead2{font-size:14px;color:#454b40;line-height:1.65;margin:0 0 18px}
+.signup fieldset{border:none;margin:0 0 18px;padding:0}
+.signup legend{font-size:13px;font-weight:750;color:var(--muted);margin-bottom:9px;padding:0}
+.chips2{display:flex;flex-wrap:wrap;gap:8px}
+.chips2 label{display:inline-flex;align-items:center;gap:7px;border:1px solid var(--line);background:#fff;
+  border-radius:999px;padding:8px 14px;font-size:14px;font-weight:600;cursor:pointer;user-select:none}
+.chips2 input{accent-color:var(--green2);width:16px;height:16px;margin:0}
+.chips2 label:has(input:checked){border-color:var(--green2);background:#e7f5d8;color:var(--green)}
+.signup .contact{width:100%;max-width:420px;padding:12px 14px;border:1px solid var(--line);border-radius:11px;
+  font:inherit;font-size:15px;background:#fff;color:var(--ink)}
+.signup .contact:focus{outline:2px solid #bbf7d0;border-color:var(--green2)}
+.signup .consent{display:flex;gap:10px;align-items:flex-start;font-size:13.5px;line-height:1.6;color:#454b40;cursor:pointer}
+.signup .consent input{width:18px;height:18px;flex:none;margin-top:2px;accent-color:var(--green2)}
+.signup .submit{margin-top:18px;border:none;cursor:pointer;font:inherit}
+.signup .submit:disabled{opacity:.55;cursor:default}
+.signup .msg{margin-top:14px;font-size:14.5px;font-weight:700;line-height:1.6;display:none}
+.signup .msg.ok{display:block;color:var(--green)}
+.signup .msg.err{display:block;color:var(--red)}
 </style>
 </head>
 <body>
@@ -210,6 +232,69 @@ dialog::backdrop{background:rgba(12,20,14,.55);backdrop-filter:blur(2px)}
 </div>
 
 <main class="wrap">
+  <section class="panel signup" aria-label="주간 후보 알림 사전신청">
+    <h2>주간 후보 알림 사전신청</h2>
+    <p class="lead2">내 조건에 맞는 공매 후보를 매주 정리해 보내드릴 예정입니다. 지역·자본·지분 여부를 알려주시면 조건에 맞는 후보만 추려서 안내합니다.</p>
+    <form id="signupForm" novalidate>
+      <fieldset>
+        <legend>지역 (복수 선택 가능)</legend>
+        <div class="chips2">
+        <label><input type="checkbox" name="suRegion" value="전국"> 전국</label>
+        <label><input type="checkbox" name="suRegion" value="서울특별시"> 서울특별시</label>
+        <label><input type="checkbox" name="suRegion" value="부산광역시"> 부산광역시</label>
+        <label><input type="checkbox" name="suRegion" value="대구광역시"> 대구광역시</label>
+        <label><input type="checkbox" name="suRegion" value="인천광역시"> 인천광역시</label>
+        <label><input type="checkbox" name="suRegion" value="광주광역시"> 광주광역시</label>
+        <label><input type="checkbox" name="suRegion" value="대전광역시"> 대전광역시</label>
+        <label><input type="checkbox" name="suRegion" value="울산광역시"> 울산광역시</label>
+        <label><input type="checkbox" name="suRegion" value="세종특별자치시"> 세종특별자치시</label>
+        <label><input type="checkbox" name="suRegion" value="경기도"> 경기도</label>
+        <label><input type="checkbox" name="suRegion" value="강원특별자치도"> 강원특별자치도</label>
+        <label><input type="checkbox" name="suRegion" value="충청북도"> 충청북도</label>
+        <label><input type="checkbox" name="suRegion" value="충청남도"> 충청남도</label>
+        <label><input type="checkbox" name="suRegion" value="전북특별자치도"> 전북특별자치도</label>
+        <label><input type="checkbox" name="suRegion" value="전라남도"> 전라남도</label>
+        <label><input type="checkbox" name="suRegion" value="경상북도"> 경상북도</label>
+        <label><input type="checkbox" name="suRegion" value="경상남도"> 경상남도</label>
+        <label><input type="checkbox" name="suRegion" value="제주특별자치도"> 제주특별자치도</label>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>자본 구간</legend>
+        <div class="chips2">
+          <label><input type="radio" name="suCapital" value="under-10m"> 1천만 원 이하</label>
+          <label><input type="radio" name="suCapital" value="10-30m"> 1~3천만 원</label>
+          <label><input type="radio" name="suCapital" value="30-50m"> 3~5천만 원</label>
+          <label><input type="radio" name="suCapital" value="50-100m"> 5천만~1억 원</label>
+          <label><input type="radio" name="suCapital" value="over-100m"> 1억 원 이상</label>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>지분 여부</legend>
+        <div class="chips2">
+          <label><input type="radio" name="suShare" value="share-ok"> 지분 가능</label>
+          <label><input type="radio" name="suShare" value="solo-only"> 단독만</label>
+          <label><input type="radio" name="suShare" value="any"> 상관없음</label>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>관심 유형</legend>
+        <div class="chips2">
+          <label><input type="radio" name="suType" value="land"> 토지</label>
+          <label><input type="radio" name="suType" value="home"> 주거</label>
+          <label><input type="radio" name="suType" value="both"> 둘 다</label>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>연락처 (이메일 또는 휴대폰 번호)</legend>
+        <input class="contact" type="text" id="suContact" inputmode="email" autocomplete="email" placeholder="예: name@example.com 또는 010-0000-0000" maxlength="60">
+      </fieldset>
+      <label class="consent"><input type="checkbox" id="suConsent"> 개인정보 수집·이용에 동의합니다. 수집 항목은 연락처와 선택한 조건이며, 목적은 후보 알림 안내입니다. 서비스 종료 또는 동의 철회 시까지 보관합니다.</label>
+      <button class="btn submit" type="submit" id="suSubmit">사전신청하기</button>
+      <p class="msg" id="suMsg" role="status"></p>
+    </form>
+  </section>
+
   <section class="panel" aria-label="조건 설정">
     <h2>내 조건</h2>
     <div class="filters">
@@ -608,6 +693,45 @@ async function init(){
   }
 }
 init();
+
+// ---------- 사전신청 폼 ----------
+$("signupForm").addEventListener("submit",async e=>{
+  e.preventDefault();
+  const msg=$("suMsg"),btn=$("suSubmit");
+  const show=(text,ok)=>{msg.textContent=text;msg.className="msg "+(ok?"ok":"err")};
+  const regions=[...document.querySelectorAll('input[name="suRegion"]:checked')].map(x=>x.value);
+  const capital=document.querySelector('input[name="suCapital"]:checked')?.value;
+  const sharePref=document.querySelector('input[name="suShare"]:checked')?.value;
+  const type=document.querySelector('input[name="suType"]:checked')?.value;
+  const contact=$("suContact").value.trim();
+  const consent=$("suConsent").checked;
+  if(!regions.length)return show("지역을 하나 이상 선택해 주세요.",false);
+  if(!capital)return show("자본 구간을 선택해 주세요.",false);
+  if(!sharePref)return show("지분 여부를 선택해 주세요.",false);
+  if(!type)return show("관심 유형을 선택해 주세요.",false);
+  if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(contact)&&!/^01[016789]-?\d{3,4}-?\d{4}$/.test(contact))
+    return show("연락처는 이메일 또는 휴대폰 번호로 입력해 주세요.",false);
+  if(!consent)return show("개인정보 수집·이용 동의가 필요합니다.",false);
+  btn.disabled=true;btn.textContent="신청 중…";
+  try{
+    const res=await fetch("https://onbid-signup.jobong212.workers.dev/signup",{
+      method:"POST",headers:{"Content-Type":"application/json"},
+      body:JSON.stringify({regions,capital,sharePref,
+        types:type==="both"?["land","home"]:[type],contact,consent})
+    });
+    const data=await res.json().catch(()=>({}));
+    if(res.ok&&data.ok){
+      show("사전신청이 접수됐습니다. 알림이 시작되면 입력하신 연락처로 안내드릴게요.",true);
+      e.target.reset();
+    }else{
+      show(data.error||"신청에 실패했습니다. 잠시 뒤 다시 시도해 주세요.",false);
+    }
+  }catch(err){
+    show("신청에 실패했습니다. 네트워크를 확인하고 다시 시도해 주세요.",false);
+  }finally{
+    btn.disabled=false;btn.textContent="사전신청하기";
+  }
+});
 </script>
 </body>
 </html>
